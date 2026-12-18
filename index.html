@@ -25,9 +25,9 @@
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       background-color: #0b132b;
       background-image:
-        radial-gradient(circle at 15% 6%, rgba(185, 28, 28, 0.22) 0%, transparent 40%),
-        radial-gradient(circle at 85% 10%, rgba(21, 128, 61, 0.20) 0%, transparent 42%),
-        radial-gradient(circle at 50% 35%, rgba(245, 158, 11, 0.10) 0%, transparent 48%),
+        radial-gradient(circle at 15% 6%, rgba(185, 28, 28, 0.24) 0%, transparent 40%),
+        radial-gradient(circle at 85% 10%, rgba(21, 128, 61, 0.22) 0%, transparent 42%),
+        radial-gradient(circle at 50% 35%, rgba(245, 158, 11, 0.11) 0%, transparent 48%),
         linear-gradient(180deg, #0b132b 0%, #14213d 55%, #090f24 100%);
       color: #f8fafc;
       margin: 0;
@@ -48,7 +48,7 @@
 
     /* Frosted Snow & Holiday Glass Surfaces */
     .holiday-glass {
-      background: rgba(11, 19, 43, 0.88);
+      background: rgba(11, 19, 43, 0.90);
       backdrop-filter: blur(22px);
       -webkit-backdrop-filter: blur(22px);
     }
@@ -58,19 +58,19 @@
       box-shadow: 0 10px 28px -8px rgba(0, 0, 0, 0.6);
     }
     .card-crimson-gold {
-      background: linear-gradient(145deg, rgba(185, 28, 28, 0.34), rgba(20, 33, 61, 0.94));
-      border: 1px solid rgba(245, 158, 11, 0.48);
-      box-shadow: 0 10px 28px -8px rgba(185, 28, 28, 0.3);
+      background: linear-gradient(145deg, rgba(185, 28, 28, 0.36), rgba(20, 33, 61, 0.94));
+      border: 1px solid rgba(245, 158, 11, 0.50);
+      box-shadow: 0 10px 28px -8px rgba(185, 28, 28, 0.32);
     }
     .card-holly-gold {
-      background: linear-gradient(145deg, rgba(21, 128, 61, 0.30), rgba(20, 33, 61, 0.94));
-      border: 1px solid rgba(253, 230, 138, 0.42);
-      box-shadow: 0 10px 28px -8px rgba(21, 128, 61, 0.28);
+      background: linear-gradient(145deg, rgba(21, 128, 61, 0.32), rgba(20, 33, 61, 0.94));
+      border: 1px solid rgba(253, 230, 138, 0.44);
+      box-shadow: 0 10px 28px -8px rgba(21, 128, 61, 0.30);
     }
     .card-champagne {
-      background: linear-gradient(145deg, rgba(120, 53, 15, 0.44), rgba(20, 33, 61, 0.95));
-      border: 1px solid rgba(253, 230, 138, 0.55);
-      box-shadow: 0 10px 28px -8px rgba(245, 158, 11, 0.25);
+      background: linear-gradient(145deg, rgba(120, 53, 15, 0.46), rgba(20, 33, 61, 0.95));
+      border: 1px solid rgba(253, 230, 138, 0.56);
+      box-shadow: 0 10px 28px -8px rgba(245, 158, 11, 0.28);
     }
 
     /* Candy Cane Striped Progress Bar */
@@ -100,7 +100,7 @@
       background: linear-gradient(90deg, #b91c1c, #f59e0b, #15803d, #fde68a, #b91c1c, #15803d, #f59e0b);
     }
 
-    /* Twinkling Pixie Dust & Snowflakes */
+    /* Twinkling Pixie Dust Stars */
     @keyframes twinkle {
       0%, 100% { opacity: 0.25; transform: scale(0.8); }
       50% { opacity: 1; transform: scale(1.25); }
@@ -137,7 +137,7 @@
       padding-bottom: calc(var(--safe-bottom) + 8px);
     }
     .content-pad {
-      padding-bottom: calc(var(--safe-bottom) + 102px);
+      padding-bottom: calc(var(--safe-bottom) + 104px);
     }
   </style>
 </head>
@@ -163,7 +163,7 @@
 
       <!-- Left: Cinderella Castle with Mickey Christmas Wreath -->
       <div class="flex items-center gap-3 min-w-0">
-        <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-red-900/60 via-blue-950 to-emerald-900/50 border border-amber-300/45 flex items-center justify-center shrink-0 shadow-lg shadow-amber-500/15">
+        <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-red-900/65 via-blue-950 to-emerald-900/55 border border-amber-300/45 flex items-center justify-center shrink-0 shadow-lg shadow-amber-500/15">
           <svg class="w-9 h-9" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
             <!-- Pixie Dust Arch -->
             <path d="M7 36C14 13 50 13 57 36" stroke="#fde68a" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="2.5 3"/>
@@ -201,14 +201,14 @@
             <span class="text-[10px] font-bold text-emerald-300">Dec 25–29</span>
           </div>
           <h1 class="font-disney text-base sm:text-lg font-extrabold tracking-wide text-white truncate">Lopez Orlando '26</h1>
-          <p class="text-[10px] text-amber-100/80 truncate">Adam • Sarah • Aden • Brooklyn • Wesley • Elijah</p>
+          <p class="text-[10px] text-amber-100/80 truncate">Adam • Sarah • Brooklyn • Aden • Wesley • Elijah</p>
         </div>
       </div>
 
-      <!-- Right: Snow Toggle & Party of 6 Ornament -->
+      <!-- Right: Snow Toggle & Crew of 6 Ornament -->
       <div class="flex flex-col items-end gap-1 shrink-0">
         <button onclick="toggleSnow()" id="snow-btn"
-          class="tap-scale inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-red-900/60 border border-amber-300/40 text-[10px] font-bold text-amber-200 shadow-sm">
+          class="tap-scale inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-red-900/65 border border-amber-300/45 text-[10px] font-bold text-amber-200 shadow-sm">
           <span>❄️</span>
           <span id="snow-label">Snow On</span>
         </button>
@@ -253,7 +253,7 @@
   </div>
 
   <!-- Fixed Bottom Disney Holiday Navigation Bar -->
-  <nav class="fixed bottom-0 inset-x-0 z-40 holiday-glass border-t border-amber-300/25 nav-pad pt-2 px-2">
+  <nav class="fixed bottom-0 inset-x-0 z-40 holiday-glass border-t border-amber-300/25 nav-pad pt-2 px-1.5">
     <div class="max-w-lg mx-auto grid grid-cols-4 gap-1">
       <button onclick="switchTab('itinerary')" id="tab-itinerary" class="tap-scale flex flex-col items-center justify-center py-1.5 rounded-2xl text-amber-300">
         <!-- Castle / Calendar Icon -->
@@ -276,15 +276,15 @@
         <svg class="w-6 h-6 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M7 11h10l-1.2 9.2A2 2 0 0113.82 22h-3.64a2 2 0 01-1.98-1.8L7 11zm2-3c0-1.5 1.5-2.5 3-2.5s3 1 3 2.5M12 2v3.5m4-2.5l-1.5 2.5"/>
         </svg>
-        <span class="text-[11px] font-bold">Snacks</span>
+        <span class="text-[10.5px] font-bold">Snacks &amp; Food</span>
       </button>
 
       <button onclick="switchTab('vault')" id="tab-vault" class="tap-scale flex flex-col items-center justify-center py-1.5 rounded-2xl text-slate-400">
-        <!-- Holiday Gift / Vault Shield Icon -->
+        <!-- Holiday Gift / Logistics Vault Icon -->
         <svg class="w-6 h-6 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7"/>
         </svg>
-        <span class="text-[11px] font-bold">Vault &amp; Battery</span>
+        <span class="text-[10.5px] font-bold">Prep &amp; Logistics</span>
       </button>
     </div>
   </nav>
@@ -294,41 +294,41 @@
     // PARK & HOLIDAY BADGE PALETTE
     // =========================================================================
     const PARK_STYLES = {
-      EP: { label: 'EPCOT', pill: 'bg-purple-500/25 text-purple-200 border-purple-400/45' },
-      HS: { label: 'Hollywood Studios', pill: 'bg-rose-500/25 text-rose-200 border-rose-400/45' },
       AK: { label: 'Animal Kingdom', pill: 'bg-emerald-500/25 text-emerald-200 border-emerald-400/45' },
+      HS: { label: 'Hollywood Studios', pill: 'bg-rose-500/25 text-rose-200 border-rose-400/45' },
+      EP: { label: 'EPCOT', pill: 'bg-purple-500/25 text-purple-200 border-purple-400/45' },
       MK: { label: 'Magic Kingdom', pill: 'bg-blue-500/25 text-blue-200 border-blue-400/45' },
-      USF: { label: 'Universal Diagon Alley', pill: 'bg-amber-500/25 text-amber-200 border-amber-400/45' },
-      RESORT: { label: 'All-Star Music (2 Rooms)', pill: 'bg-indigo-500/25 text-indigo-200 border-indigo-400/45' },
-      TRAVEL: { label: 'Holiday Travel', pill: 'bg-red-500/25 text-red-200 border-red-400/45' }
+      USF: { label: 'Universal Studios FL', pill: 'bg-amber-500/25 text-amber-200 border-amber-400/45' },
+      RESORT: { label: 'All-Star Music (2 Joined Rooms)', pill: 'bg-indigo-500/25 text-indigo-200 border-indigo-400/45' },
+      TRAVEL: { label: 'Flight / Transit', pill: 'bg-red-500/25 text-red-200 border-red-400/45' }
     };
 
     // =========================================================================
-    // 1. ITINERARY DATA (DEC 25–29, 2026)
+    // 1. EXACT VERIFIED ITINERARY DATA (DEC 25–29, 2026)
     // =========================================================================
     const ITINERARY_DAYS = [
       {
         id: 'dec25',
         pill: 'Dec 25 • Fri',
-        title: 'Fri, Dec 25 — Christmas Road Trip',
-        subtitle: 'San Antonio → Houston (IAH) Airport Stay',
+        title: 'Fri, Dec 25 — Christmas Road Trip to IAH',
+        subtitle: 'San Antonio → Houston (IAH Area Overnight)',
         outfit: 'Cozy Christmas Travel Clothes',
-        holidayHighlight: '🎄 Christmas afternoon departure on I-10 East after family presents & breakfast',
+        holidayHighlight: '🎄 Afternoon drive east on I-10 to sleep 5–10 mins from Terminal A Valet',
         events: [
           {
             id: 'd25-1',
             time: 'Afternoon',
             park: 'TRAVEL',
-            title: 'Drive San Antonio to Houston (IAH)',
-            detail: 'Load all 6 carry-on bags (zero checked luggage!) and cruise east to Houston.',
+            title: 'Drive from San Antonio to Houston (IAH Area)',
+            detail: 'Pack all 6 carry-on bags (zero checked bags) and drive east to Houston on Christmas afternoon.',
             badge: 'I-10 East'
           },
           {
             id: 'd25-2',
             time: 'Evening',
             park: 'TRAVEL',
-            title: 'Overnight Stay 5–10 Mins from IAH',
-            detail: 'Stage carry-ons by the door, prep IAH Terminal A Valet info, charge all 6 phones, and set 3:00 AM wake-up alarms.',
+            title: 'Overnight Stay Near IAH (5–10 Mins from Terminal A)',
+            detail: 'Sleep 5 to 10 minutes from Terminal A Valet so tomorrow morning’s airport drop is effortless.',
             badge: 'Airport Hotel'
           }
         ]
@@ -336,237 +336,247 @@
       {
         id: 'dec26',
         pill: 'Dec 26 • Sat',
-        title: 'Sat, Dec 26 — Orlando Arrival & Diagon Alley',
-        subtitle: 'IAH → MCO → All-Star Music (2 Joined Rooms) → Universal',
+        title: 'Sat, Dec 26 — MCO Arrival, Diagon Alley & Springs',
+        subtitle: 'MCO → Turo Caravan → Universal → All-Star Music → Disney Springs',
         outfit: '⚡ Matching Harry Potter Shirts',
-        holidayHighlight: '🪄 Diagon Alley holiday garlands, Gringotts & warm/frozen Butterbeer',
+        holidayHighlight: '🪄 Walk straight back to London & Diagon Alley for Gringotts & frozen Butterbeers',
         events: [
           {
             id: 'd26-1',
-            time: 'Morning',
+            time: '8:24 AM – 9:30 AM',
             park: 'TRAVEL',
-            title: 'IAH Terminal A Valet & Flight to MCO',
-            detail: 'Curbside drop at Terminal A Valet, breeze through security with carry-ons only, and fly nonstop to Orlando (MCO).',
-            badge: 'Fly to MCO'
+            title: 'Land at MCO & Pick Up Turo Dodge Grand Caravan',
+            detail: 'Land at MCO at 8:24 AM, take the airport shuttle to the Turo lot (~9:15 AM), pick up the Dodge Grand Caravan, and stash all 6 carry-ons out of sight.',
+            badge: 'Turo ~9:15 AM'
           },
           {
             id: 'd26-2',
-            time: 'Midday',
-            park: 'RESORT',
-            title: "Turo Van Pickup & Disney's All-Star Music Check-In",
-            detail: 'Pick up Turo family vehicle and check into your Two Connecting Rooms (Joined, 2 full bathrooms—confirm connecting door at front desk!).',
-            badge: '2 Joined Rooms'
+            time: '10:15 AM – 1:45 PM',
+            park: 'USF',
+            title: 'Universal Studios Florida — Diagon Alley',
+            detail: 'Walk straight back to London & Diagon Alley: ride Harry Potter and the Escape from Gringotts, grab frozen Butterbeers, explore Knockturn Alley, and test interactive wands.',
+            badge: 'Harry Potter'
           },
           {
             id: 'd26-3',
-            time: 'Afternoon / Eve',
-            park: 'USF',
-            title: 'Universal Studios Florida & Diagon Alley Holiday Stroll',
-            detail: 'Mellow, low-stress afternoon in Harry Potter shirts: Escape from Gringotts, Knockturn Alley, interactive wands, Butterbeer & festive London/Diagon Alley lights.',
-            badge: 'Wizarding World'
+            time: '2:15 PM – 5:30 PM',
+            park: 'RESORT',
+            title: "Disney's All-Star Music Resort — Nap & Recharge",
+            detail: 'Use Direct-to-Room online check-in to head straight to your Two Connecting Rooms (Joined) and let everyone nap and recharge.',
+            badge: '2 Joined Rooms'
+          },
+          {
+            id: 'd26-4',
+            time: '6:00 PM – 9:30 PM',
+            park: 'RESORT',
+            title: 'Disney Springs Dinner & Evening Stroll',
+            detail: 'Hop on the free Disney resort bus to Disney Springs for dinner and an easy holiday evening stroll.',
+            badge: 'Free Resort Bus'
           }
         ]
       },
       {
         id: 'dec27',
         pill: 'Dec 27 • Sun',
-        title: 'Sun, Dec 27 — Disney Hop Day 1',
-        subtitle: 'EPCOT (Guardians LL) + Hollywood Studios',
-        outfit: '🧶 Custom Etsy Matching Holiday Sweaters',
-        holidayHighlight: '❄️ EPCOT World Showcase Holiday Storytellers & Sunset Seasons Greetings',
+        title: 'Sun, Dec 27 — 4-Park Marathon (Open to Close)',
+        subtitle: 'AK → HS → EPCOT → AK at Dusk → Magic Kingdom (11:00 PM Close)',
+        outfit: '🧶 Custom Matching Etsy Holiday Sweaters',
+        holidayHighlight: '✨ All 4 Disney Parks in 1 Day: Pandora in full dark (5:36 PM sunset) & 8:00 PM Fireworks',
         events: [
           {
             id: 'd27-1',
-            time: 'Early Entry',
-            park: 'EP',
-            title: 'Rope Drop EPCOT & World Showcase Holiday Magic',
-            detail: "Early Entry rope drop for Remy's Ratatouille Adventure & Frozen Ever After, plus World Showcase Holiday Storytellers & Refreshment Outpost Dole Whip.",
-            badge: 'Early Entry'
+            time: '6:45 AM – 10:15 AM',
+            park: 'AK',
+            title: 'Animal Kingdom (7:30 AM Early Entry • 6:45 AM Bus)',
+            detail: 'Catch the 6:45 AM bus for 7:30 AM Early Entry. Rope drop Avatar Flight of Passage, optional bonus Expedition Everest* (Yeti), and Starbucks #1 at Creature Comforts.',
+            badge: 'Early Entry 7:30'
           },
           {
             id: 'd27-2',
-            time: 'LL Window',
-            park: 'EP',
-            title: 'Guardians of the Galaxy: Cosmic Rewind (Single Pass)',
-            detail: 'Tap in with Adam & Sarah’s MagicBands and the kids’ MDE phones for the #1 family thrill coaster.',
-            badge: '⚡ Lightning Lane'
+            time: '10:45 AM – 1:30 PM',
+            park: 'HS',
+            title: 'Hollywood Studios (9:45 AM Direct Park-to-Park Bus)',
+            detail: 'Grab Popcorn Refill #1 near the center hub, ride Star Wars: Rise of the Resistance, plus optional bonuses Slinky Dog Dash* or Tower of Terror* if waits allow.',
+            badge: '9:45 AM Bus'
           },
           {
             id: 'd27-3',
-            time: 'Afternoon / Eve',
-            park: 'HS',
-            title: "Hop to Disney's Hollywood Studios",
-            detail: 'Star Wars: Rise of the Resistance, Slinky Dog Dash, Tower of Terror, Toy Story Mania, and Sunset Seasons Greetings holiday projections on Tower of Terror.',
-            badge: 'Park Hop'
+            time: '1:50 PM – 4:45 PM',
+            park: 'EP',
+            title: 'EPCOT (1:20 PM Skyliner via Caribbean Beach)',
+            detail: "Ride the Skyliner via Caribbean Beach to International Gateway: Remy's Ratatouille Adventure, Fish & Chips at Yorkshire County Fish Shop (UK pavilion), Soarin' Around the World, and Spaceship Earth.",
+            badge: '1:20 PM Skyliner'
+          },
+          {
+            id: 'd27-4',
+            time: '5:15 PM – 6:15 PM',
+            park: 'AK',
+            title: 'Animal Kingdom at Dusk (4:50 PM Bus • 5:36 PM Sunset)',
+            detail: "Take the 4:50 PM bus back to Animal Kingdom (sunset is 5:36 PM) to walk Pandora's bioluminescent trails in full dark.",
+            badge: 'Pandora at Dark'
+          },
+          {
+            id: 'd27-5',
+            time: '6:45 PM – 11:00 PM',
+            park: 'MK',
+            title: 'Magic Kingdom (6:20 PM Direct Bus • 11:00 PM Close)',
+            detail: "Catch the 6:20 PM direct bus to MK: Minnie's Wonderful Christmastime Fireworks (8:00 PM), Haunted Mansion right after, shareable dinner at Cosmic Ray's Starlight Cafe, and late-night rides until 11:00 PM close (Space Mountain / Seven Dwarfs Mine Train).",
+            badge: 'Fireworks 8:00 PM'
           }
         ]
       },
       {
         id: 'dec28',
         pill: 'Dec 28 • Mon',
-        title: 'Mon, Dec 28 — Disney Hop Day 2',
-        subtitle: 'Animal Kingdom Early Entry + Magic Kingdom Finale',
-        outfit: '🎅 Adam & Sarah: Matching Disney Holiday Spirit Jerseys | Kids: Disney Tees',
-        holidayHighlight: "📸 Brooklyn's Castle Senior Photos in Holiday Decor & Candlelight Processional",
+        title: 'Mon, Dec 28 — Studios, Castle Pics & EPCOT Finale',
+        subtitle: 'Hollywood Studios → Magic Kingdom → EPCOT (9:00 PM Ride Cutoff)',
+        outfit: '🎅 Adam & Sarah: Disney Holiday Spirit Jerseys | Kids: Disney Graphic Tees',
+        holidayHighlight: "📸 Brooklyn's Castle Senior Pics, Dole Whips, Guardians LL & 6:30 PM Candlelight Processional",
         events: [
           {
             id: 'd28-1',
-            time: 'Early Entry',
-            park: 'AK',
-            title: 'Animal Kingdom Early Entry & Tamu Tamu Dole Whip',
-            detail: "Rope drop Avatar Flight of Passage, ride Na'vi River Journey & Kilimanjaro Safaris, and grab a morning Dole Whip at Tamu Tamu Refreshments.",
-            badge: 'Early Entry'
+            time: '7:15 AM – 10:30 AM',
+            park: 'HS',
+            title: 'Hollywood Studios (8:00 AM Early Entry • 7:15 AM Bus)',
+            detail: "Catch the 7:15 AM bus for 8:00 AM Early Entry: rope drop Rock 'n' Roller Coaster Starring The Muppets, clean up any missed Sunday ride, and Starbucks #2 at The Trolley Car Café.",
+            badge: 'Early Entry 8:00'
           },
           {
             id: 'd28-2',
-            time: 'Afternoon',
+            time: '11:00 AM – 4:15 PM',
             park: 'MK',
-            title: "Magic Kingdom Headliners & Brooklyn's Senior Photos",
-            detail: "Tron Lightcycle Run, Seven Dwarfs Mine Train, Haunted Mansion, Pirates, Space Mountain, plus 20-min senior photo session for Brooklyn in front of Cinderella Castle's holiday decor.",
-            badge: 'Castle Photos'
+            title: 'Magic Kingdom (10:20 AM Direct Bus • Castle Photos 2:00 PM)',
+            detail: "Pirates of the Caribbean, Seven Dwarfs Mine Train, Dole Whips at Aloha Isle, Casey's Corner lunch, Popcorn Refill #2, Starbucks #3 at Main Street Bakery, 20-min senior photos for Brooklyn in front of Cinderella Castle (2:00–2:45 PM), optional bonus Carousel of Progress*, and Space Mountain.",
+            badge: 'Castle Pics & Dole Whip'
           },
           {
             id: 'd28-3',
-            time: 'Treat & Show',
-            park: 'MK',
-            title: 'Aloha Isle Dole Whips & Holiday Fireworks / Processional',
-            detail: 'Mobile Order Dole Whips at Aloha Isle or Sunshine Tree Terrace. Stand behind the seating area for Candlelight Processional (zero line wait!) & catch the holiday fireworks.',
-            badge: 'Holiday Finale'
+            time: '4:45 PM – 9:30 PM',
+            park: 'EP',
+            title: 'EPCOT Finale (4:05 PM Monorail • 9:00 PM Ride Cutoff)',
+            detail: 'Take 4:05 PM Express Monorail to TTC + EPCOT Monorail: Guardians of the Galaxy: Cosmic Rewind (Lightning Lane Single Pass), dinner at Les Halles Boulangerie-Patisserie (French Bakery), 6:30 PM Candlelight Processional w/ Eva Longoria (stand on World Showcase promenade behind seating area—zero line), Popcorn Refill #3 near Creations Shop, optional bonus Test Track* & Living with the Land Glimmering Greenhouses Christmas lights before 9:00 PM cutoff, and Luminous fireworks at 9:15 PM.',
+            badge: 'Guardians LL & Luminous'
           }
         ]
       },
       {
         id: 'dec29',
         pill: 'Dec 29 • Tue',
-        title: 'Tue, Dec 29 — Homeward Bound',
-        subtitle: 'All-Star Music → MCO → IAH → San Antonio',
+        title: 'Tue, Dec 29 — Journey Home to San Antonio',
+        subtitle: 'All-Star Music → MCO Flight 1417 → IAH Valet → San Antonio',
         outfit: 'Comfy Travel Clothes',
-        holidayHighlight: '🏡 Safe trip home with 6 carry-ons and a camera roll full of Disney Christmas memories',
+        holidayHighlight: '✈️ Frontier Flight 1417 (10:15 AM) → Terminal A Valet before 1:00 PM → Home ~4:00 PM',
         events: [
           {
             id: 'd29-1',
-            time: 'Morning',
+            time: '7:15 AM – 8:30 AM',
             park: 'RESORT',
-            title: 'Check Out of All-Star Music Connecting Rooms & Return Turo',
-            detail: 'Pack up both joined rooms, top off fuel near MCO, and return the Turo vehicle before heading to the terminal.',
-            badge: 'Checkout'
+            title: 'Leave All-Star Music & Return Turo Caravan',
+            detail: 'Load all 6 carry-ons, leave All-Star Music by 7:15 AM, top off gas near MCO, and return the Turo Dodge Grand Caravan by 8:30 AM.',
+            badge: 'Return Turo 8:30'
           },
           {
             id: 'd29-2',
-            time: 'Midday',
+            time: '10:15 AM – 12:11 PM',
             park: 'TRAVEL',
-            title: 'Fly Orlando (MCO) to Houston (IAH)',
-            detail: 'Carry-ons only—walk right off the plane to Terminal A Valet pickup.',
-            badge: 'Flight Home'
+            title: 'Frontier Flight 1417 (MCO → IAH Terminal A)',
+            detail: 'Depart MCO at 10:15 AM on Frontier Flight 1417 and land at IAH Terminal A at 12:11 PM (carry-ons only—no baggage claim!).',
+            badge: 'Flight 1417'
           },
           {
             id: 'd29-3',
-            time: 'Afternoon',
+            time: '12:35 PM – 4:00 PM',
             park: 'TRAVEL',
-            title: 'Drive Home to San Antonio',
-            detail: 'Pick up the family vehicle curbside at IAH Terminal A Valet and drive west on I-10 home to San Antonio.',
-            badge: 'Home Sweet Home'
+            title: 'IAH Terminal A Valet & Drive Home to San Antonio',
+            detail: 'Pick up family vehicle from Terminal A Valet before 1:00 PM, hop onto I-10 West, and arrive home in San Antonio around 4:00 PM.',
+            badge: 'Home ~4:00 PM'
           }
         ]
       }
     ];
 
     // =========================================================================
-    // 2. RIDES CHECKLIST DATA (GROUPED BY PARK: MUST-DO VS. BONUS)
+    // 2. EXACT VERIFIED RIDES & EXPERIENCES (MUST-DO VS. OPTIONAL BONUS *)
     // =========================================================================
     const PARK_RIDES = [
       {
-        parkId: 'ep',
-        parkName: 'EPCOT',
-        accent: 'text-purple-300',
-        border: 'border-purple-400/35',
+        parkId: 'usf',
+        parkName: 'Universal Studios Florida',
+        accent: 'text-amber-300',
         mustDo: [
-          { id: 'ep-gotg', name: 'Guardians of the Galaxy: Cosmic Rewind', note: '⚡ Lightning Lane Single Pass (Book Sat Dec 19 @ 6 AM CST)' },
-          { id: 'ep-remy', name: "Remy's Ratatouille Adventure", note: 'Early Entry Rope Drop Target' },
-          { id: 'ep-frozen', name: 'Frozen Ever After', note: 'Norway Pavilion Headliner' },
-          { id: 'ep-story', name: 'World Showcase Holiday Storytellers', note: 'Festive International Traditions' }
+          { id: 'usf-gringotts', name: 'Harry Potter and the Escape from Gringotts', note: 'Sat Morning • Walk straight back to London & Diagon Alley' },
+          { id: 'usf-diagon', name: 'Diagon Alley, Knockturn Alley & Interactive Wands', note: 'Sat Morning • Explore & grab frozen Butterbeers' }
+        ],
+        bonus: []
+      },
+      {
+        parkId: 'ak',
+        parkName: "Disney's Animal Kingdom",
+        accent: 'text-emerald-300',
+        mustDo: [
+          { id: 'ak-fop', name: 'Avatar Flight of Passage', note: 'Sun 7:30 AM Early Entry Rope Drop (Catch 6:45 AM bus)' },
+          { id: 'ak-pandora-dark', name: 'Pandora Bioluminescent Trails at Dark', note: 'Sun 5:15–6:15 PM (Sunset at 5:36 PM)' }
         ],
         bonus: [
-          { id: 'ep-soarin', name: "Soarin' Around the World", note: 'Bonus if standby fits' },
-          { id: 'ep-lwtl', name: 'Living with the Land — Glimmering Greenhouses', note: 'Bonus Holiday Lights Overlay' },
-          { id: 'ep-se', name: 'Spaceship Earth', note: 'Bonus Classic' }
+          { id: 'ak-everest', name: 'Expedition Everest (Yeti Ride)*', note: 'Sun Morning • Optional bonus if standby/Single Rider allows' }
         ]
       },
       {
         parkId: 'hs',
         parkName: "Disney's Hollywood Studios",
         accent: 'text-rose-300',
-        border: 'border-rose-400/35',
         mustDo: [
-          { id: 'hs-rise', name: 'Star Wars: Rise of the Resistance', note: 'Must-Do Headliner' },
-          { id: 'hs-slinky', name: 'Slinky Dog Dash', note: 'Toy Story Land Coaster' },
-          { id: 'hs-tot', name: 'The Twilight Zone Tower of Terror', note: 'Sunset Blvd Thrill' },
-          { id: 'hs-tsm', name: 'Toy Story Mania!', note: 'Family Score Showdown' },
-          { id: 'hs-sunset', name: 'Sunset Seasons Greetings', note: 'Holiday Tower Projections & Snow' }
+          { id: 'hs-rise', name: 'Star Wars: Rise of the Resistance', note: 'Sun Midday (10:45 AM – 1:30 PM)' },
+          { id: 'hs-rnr-muppets', name: "Rock 'n' Roller Coaster Starring The Muppets", note: 'Mon 8:00 AM Early Entry Rope Drop (Catch 7:15 AM bus)' }
         ],
         bonus: [
-          { id: 'hs-rnr', name: "Rock 'n' Roller Coaster", note: 'Bonus Thrill Ride' },
-          { id: 'hs-mmrr', name: "Mickey & Minnie's Runaway Railway", note: 'Bonus Family Ride' }
+          { id: 'hs-slinky', name: 'Slinky Dog Dash*', note: 'Optional bonus if standby waits allow' },
+          { id: 'hs-tot', name: 'The Twilight Zone Tower of Terror*', note: 'Optional bonus if standby waits allow' }
         ]
       },
       {
-        parkId: 'ak',
-        parkName: "Disney's Animal Kingdom",
-        accent: 'text-emerald-300',
-        border: 'border-emerald-400/35',
+        parkId: 'ep',
+        parkName: 'EPCOT',
+        accent: 'text-purple-300',
         mustDo: [
-          { id: 'ak-fop', name: 'Avatar Flight of Passage', note: 'Early Entry Rope Drop #1' },
-          { id: 'ak-navi', name: "Na'vi River Journey", note: 'Pandora Boat Ride' },
-          { id: 'ak-safari', name: 'Kilimanjaro Safaris', note: 'Best Animal Activity in Morning' }
+          { id: 'ep-remy', name: "Remy's Ratatouille Adventure", note: 'Sun Afternoon (Enter via 1:20 PM Skyliner)' },
+          { id: 'ep-soarin', name: "Soarin' Around the World", note: 'Sun Afternoon' },
+          { id: 'ep-se', name: 'Spaceship Earth', note: 'Sun Afternoon' },
+          { id: 'ep-gotg', name: 'Guardians of the Galaxy: Cosmic Rewind', note: 'Mon Evening • Lightning Lane Single Pass' },
+          { id: 'ep-lwtl', name: 'Living with the Land — Glimmering Greenhouses Christmas Lights', note: 'Mon Evening • Ride before 9:00 PM cutoff' },
+          { id: 'ep-candlelight', name: 'Candlelight Processional w/ Eva Longoria & Luminous', note: 'Mon 6:30 PM Promenade View (Behind seating, zero line) + 9:15 PM Luminous' }
         ],
         bonus: [
-          { id: 'ak-everest', name: 'Expedition Everest', note: 'Bonus Yeti Coaster (Single Rider option)' },
-          { id: 'ak-pandora-night', name: 'Pandora Bioluminescence Walk', note: 'Bonus if visiting at dusk' }
+          { id: 'ep-tt', name: 'Test Track*', note: 'Mon Evening • Standby or Single Rider before 9:00 PM cutoff' }
         ]
       },
       {
         parkId: 'mk',
         parkName: 'Magic Kingdom',
         accent: 'text-blue-300',
-        border: 'border-blue-400/35',
         mustDo: [
-          { id: 'mk-tron', name: 'TRON Lightcycle / Run', note: 'Tomorrowland Headliner' },
-          { id: 'mk-7dmt', name: 'Seven Dwarfs Mine Train', note: 'Fantasyland Family Coaster' },
-          { id: 'mk-hm', name: 'Haunted Mansion', note: 'Liberty Square Classic' },
-          { id: 'mk-pirates', name: 'Pirates of the Caribbean', note: 'Adventureland Classic' },
-          { id: 'mk-space', name: 'Space Mountain', note: 'Tomorrowland Thrill' },
-          { id: 'mk-photos', name: "Brooklyn's Castle Senior Photos", note: 'Cinderella Castle Holiday Decor (20 mins)' },
-          { id: 'mk-fireworks', name: 'Holiday Fireworks / Candlelight Promenade View', note: 'Stand behind seating area — no line wait' }
+          { id: 'mk-fireworks', name: "Minnie's Wonderful Christmastime Fireworks", note: 'Sun 8:00 PM (Main St / Plaza Hub)' },
+          { id: 'mk-hm', name: 'Haunted Mansion', note: 'Sun right after 8:00 PM fireworks' },
+          { id: 'mk-pirates', name: 'Pirates of the Caribbean', note: 'Mon Midday' },
+          { id: 'mk-7dmt', name: 'Seven Dwarfs Mine Train', note: 'Sun Late Night (until 11:00 PM) or Mon' },
+          { id: 'mk-space', name: 'Space Mountain', note: 'Sun Late Night (until 11:00 PM) or Mon' },
+          { id: 'mk-castle-pics', name: "Brooklyn's 20-Min Castle Senior Pictures", note: 'Mon 2:00 PM – 2:45 PM at Cinderella Castle' }
         ],
         bonus: [
-          { id: 'mk-jc', name: 'Jingle Cruise', note: 'Bonus Holiday Overlay' },
-          { id: 'mk-cop', name: "Walt Disney's Carousel of Progress", note: 'Bonus A/C Rest Break' }
-        ]
-      },
-      {
-        parkId: 'usf',
-        parkName: 'Universal Studios Florida — Diagon Alley',
-        accent: 'text-amber-300',
-        border: 'border-amber-400/35',
-        mustDo: [
-          { id: 'usf-gringotts', name: 'Harry Potter and the Escape from Gringotts', note: 'Diagon Alley Headliner' },
-          { id: 'usf-diagon', name: 'Diagon Alley & Knockturn Alley Holiday Stroll', note: 'Interactive Wands & Butterbeer' }
-        ],
-        bonus: [
-          { id: 'usf-he', name: 'Hogwarts Express (King’s Cross)', note: 'Bonus if Park-to-Park ticket' },
-          { id: 'usf-bourne', name: 'The Bourne Stuntacular', note: 'Bonus Indoor Show' }
+          { id: 'mk-cop', name: "Walt Disney's Carousel of Progress*", note: 'Mon Afternoon • Optional A/C rest break' }
         ]
       }
     ];
 
     // =========================================================================
-    // 3. DOLE WHIP & HOLIDAY SNACK DATA
+    // 3. SNACKS & FOOD DATA
     // =========================================================================
     const SNACK_COUNTERS = [
       {
         key: 'dolewhips',
-        title: 'Dole Whips & Holiday Floats',
-        subtitle: 'Aloha Isle • Sunshine Tree • Tamu Tamu • Outpost',
+        title: 'Dole Whips & Floats',
+        subtitle: 'Aloha Isle in Magic Kingdom (Mon Midday)',
+        targetLabel: 'Must-Have Treat',
         emoji: '🍍',
         featured: true,
         accent: 'text-amber-300'
@@ -574,137 +584,128 @@
       {
         key: 'popcorn',
         title: 'Popcorn Bucket Refills',
-        subtitle: 'Queue fuel across all 4 Disney parks',
+        subtitle: '#1 HS Hub (Sun) • #2 MK Main St (Mon) • #3 EPCOT Creations (Mon)',
+        targetLabel: 'Target: 3 Refills',
         emoji: '🍿',
         featured: false,
         accent: 'text-yellow-300'
       },
       {
         key: 'starbucks',
-        title: 'Starbucks Holiday Coffees',
-        subtitle: 'Main St Bakery • Trolley Car • Creature Comforts',
+        title: 'Starbucks Coffee Stops',
+        subtitle: '#1 Creature Comforts (Sun) • #2 Trolley Car (Mon) • #3 Main St Bakery (Mon)',
+        targetLabel: 'Target: 3 Stops',
         emoji: '☕',
         featured: false,
         accent: 'text-emerald-300'
       },
       {
         key: 'butterbeer',
-        title: 'Universal Butterbeers',
-        subtitle: 'Frozen, Cold, or Hot in Diagon Alley',
+        title: 'Frozen Butterbeers',
+        subtitle: 'Diagon Alley in Universal Studios Florida (Sat)',
+        targetLabel: 'Sat Morning',
         emoji: '🍺',
         featured: false,
         accent: 'text-amber-400'
-      },
-      {
-        key: 'pretzels',
-        title: 'Mickey Pretzels & Holiday Treats',
-        subtitle: 'Gingerbread, Churros & Festive Snacks',
-        emoji: '🥨',
-        featured: false,
-        accent: 'text-rose-300'
       }
     ];
 
-    const DOLE_WHIP_LOCATIONS = [
+    const MEAL_GUIDE = [
       {
-        spot: 'Aloha Isle',
-        park: 'Adventureland • Magic Kingdom',
-        badgeClass: 'bg-blue-500/20 text-blue-200 border-blue-400/40',
-        menu: 'Classic Pineapple Dole Whip Cup, Pineapple Float & Raspberry/Pineapple Swirl. Tip: Use Mobile Order in MDE!'
+        spot: 'Aloha Isle — Dole Whips',
+        when: 'Mon Midday • Adventureland (Magic Kingdom)',
+        badgeClass: 'bg-amber-500/25 text-amber-200 border-amber-400/45',
+        detail: 'Classic Pineapple Dole Whip cups & floats—use Mobile Order in My Disney Experience to skip the standby line.'
       },
       {
-        spot: 'Sunshine Tree Terrace',
-        park: 'Adventureland • Magic Kingdom',
-        badgeClass: 'bg-blue-500/20 text-blue-200 border-blue-400/40',
-        menu: 'Orange Dole Whip, Citrus Swirl & I Lava You Float right near Jungle Cruise / Jingle Cruise.'
-      },
-      {
-        spot: 'Tamu Tamu Refreshments',
-        park: 'Africa • Animal Kingdom',
-        badgeClass: 'bg-emerald-500/20 text-emerald-200 border-emerald-400/40',
-        menu: 'Classic Pineapple Dole Whip & Simba Sunset (Pineapple Dole Whip topped with watermelon, strawberry & coconut syrup).'
-      },
-      {
-        spot: 'Refreshment Outpost',
-        park: 'World Showcase • EPCOT',
+        spot: 'Yorkshire County Fish Shop',
+        when: 'Sun 1:50–4:45 PM • UK Pavilion (EPCOT)',
         badgeClass: 'bg-purple-500/20 text-purple-200 border-purple-400/40',
-        menu: 'Seasonal Pineapple & Holiday Swirl Dole Whip cups between China and Germany pavilions.'
+        detail: 'Hot, shareable Fish & Chips on the go right along World Showcase (restrooms tucked right behind the Rose & Crown).'
+      },
+      {
+        spot: "Cosmic Ray's Starlight Cafe",
+        when: 'Sun After 8:00 PM Fireworks • Tomorrowland (MK)',
+        badgeClass: 'bg-blue-500/20 text-blue-200 border-blue-400/40',
+        detail: 'Shareable late-night dinner open until 11:00 PM (burgers, chicken strips, fries & indoor restrooms).'
+      },
+      {
+        spot: "Casey's Corner",
+        when: 'Mon 11:00 AM–2:00 PM • Main Street, U.S.A. (MK)',
+        badgeClass: 'bg-blue-500/20 text-blue-200 border-blue-400/40',
+        detail: 'Shareable hot dogs, corn dog nuggets, and fries right before Popcorn Refill #2 and Main Street Bakery Starbucks #3.'
+      },
+      {
+        spot: 'Les Halles Boulangerie-Patisserie',
+        when: 'Mon 4:45–6:15 PM • France Pavilion (EPCOT)',
+        badgeClass: 'bg-purple-500/20 text-purple-200 border-purple-400/40',
+        detail: 'Fresh baguette sandwiches, ham & cheese croissants, quiche, and French pastries right before the 6:30 PM Candlelight Processional.'
       }
     ];
 
     // =========================================================================
-    // 4. VAULT & BATTERY PROTOCOL DATA (ZERO GOPRO REFERENCES)
+    // 4. PREP & LOGISTICS DATA (ZERO GOPRO REFERENCES)
     // =========================================================================
-    const VAULT_CARDS = [
-      {
-        title: "Disney's All-Star Music — 2 Connecting Rooms",
-        detail: 'Dec 26–29 • Two joined rooms (2 full bathrooms) • Request joined interior door at front desk • Early Entry + Free Buses',
-        copy: "Disney's All-Star Music Resort (Dec 26–29) — 2 Connecting Rooms (Request Joined Doors)"
-      },
-      {
-        title: 'Frontier Airlines — Carry-On Only (Party of 6)',
-        detail: 'Outbound Dec 26 (IAH → MCO) • Return Dec 29 (MCO → IAH) • 6 Carry-Ons Included',
-        copy: 'Frontier Airlines IAH <-> MCO • Party of 6 (Carry-On Bags Only)'
-      },
-      {
-        title: 'IAH Terminal A Valet Parking',
-        detail: 'Dec 26–29 • Curbside drop & pickup directly at Terminal A',
-        copy: 'IAH Terminal A Valet Reservation (Dec 26–29)'
-      },
-      {
-        title: 'IAH Overnight Hotel (Christmas Night)',
-        detail: 'Fri, Dec 25 • 5–10 mins from Houston Intercontinental (IAH)',
-        copy: 'IAH Airport Hotel Overnight Stay (Fri, Dec 25)'
-      },
-      {
-        title: 'Turo Family Vehicle (Orlando)',
-        detail: 'Dec 26–29 • Offsite airport shuttle pickup • Seats 6 + 6 carry-ons',
-        copy: 'Turo Family Vehicle Reservation (MCO Dec 26–29)'
-      },
-      {
-        title: 'Disney Tickets, MagicBands & MDE Linked',
-        detail: 'All 6 profiles linked in My Disney Experience • MagicBands for Adam & Sarah; MDE apps on kids’ phones',
-        copy: 'Walt Disney World Park Hopper Tickets • All 6 Linked in MDE'
-      },
-      {
-        title: 'Universal Studios Florida Tickets',
-        detail: 'Sat, Dec 26 • Universal Studios Florida (Diagon Alley)',
-        copy: 'Universal Studios Florida Tickets (Sat, Dec 26 — Party of 6)'
-      }
-    ];
-
     const BATTERY_CHECKLIST = [
       {
         id: 'bat-lpm',
-        title: 'Turn on Low Power Mode at 100% at Rope Drop',
-        detail: 'Pauses background app refresh and mail fetch without reducing photo or video camera quality.'
+        title: 'Turn on Low Power Mode at 100% at rope drop',
+        detail: 'Stops background app refresh and mail fetching without lowering photo or video camera quality.'
       },
       {
         id: 'bat-lte',
-        title: 'Switch Cellular Voice & Data from 5G to LTE',
-        detail: 'Settings > Cellular > Cellular Data Options > Voice & Data > LTE. Prevents massive battery drain from 5G tower hunting in packed parks.'
+        title: 'Switch Cellular Data from 5G to LTE',
+        detail: 'Settings > Cellular > Cellular Data Options > Voice & Data > LTE (prevents battery drain on congested park towers).'
       },
       {
         id: 'bat-aod',
-        title: 'Turn Off Always On Display',
+        title: 'Toggle off Always On Display',
         detail: 'Settings > Display & Brightness > Always On Display > Off so your screen stays completely dark in your pocket.'
       },
       {
         id: 'bat-mb',
-        title: 'Use MagicBands & Kids’ Phones for App Checks',
-        detail: 'Adam & Sarah tap in with MagicBands for park entry & Guardians LL; let the kids refresh wait times on their MDE apps so your iPhone stays locked until photo time & Brooklyn’s castle shoot.'
+        title: "Let Adam & Sarah's MagicBands handle tap-ins & kids check wait times",
+        detail: 'Use MagicBands for park entry & Guardians LL tap-ins, and let the kids refresh MDE wait times on their phones so your iPhone stays locked until photo time & Brooklyn’s Castle shoot.'
       },
       {
         id: 'bat-pack',
-        title: 'Carry Slim MagSafe Battery Pack / FuelRod Swap',
-        detail: 'Snap on a cord-free MagSafe pack during long queues or swap a pre-bought FuelRod for free at kiosks in all 4 Disney parks.'
+        title: 'Pack MagSafe battery pack or FuelRod for free park kiosk swaps',
+        detail: 'Snap on a compact cord-free MagSafe battery pack in queues or swap a pre-bought FuelRod for free at kiosks inside all four Disney parks.'
+      }
+    ];
+
+    const LOGISTICS_CARDS = [
+      {
+        title: 'Pre-Trip Alert: Sat, Dec 19 at 5:55 AM CT',
+        detail: '6:00 AM CT / 7:00 AM ET drop — Book Guardians of the Galaxy: Cosmic Rewind Lightning Lane Single Pass for Mon, Dec 28 for all 6 linked profiles.',
+        copy: 'Sat Dec 19 @ 5:55 AM CT (6:00 AM CT Drop): Book Guardians Lightning Lane Single Pass for Mon Dec 28 (All 6 Profiles)'
+      },
+      {
+        title: "Resort: Disney's All-Star Music Resort",
+        detail: 'Dec 26–29 • Two Connecting Rooms (Joined) • Direct-to-Room check-in + 30-min Early Entry + Free Disney Buses.',
+        copy: "Disney's All-Star Music Resort (Dec 26–29) — Two Connecting Rooms (Joined), Direct-to-Room Check-In"
+      },
+      {
+        title: 'Flights & Parking: Frontier 1417 & IAH Valet',
+        detail: 'Frontier Flight 1417 (MCO → IAH 10:15 AM – 12:11 PM Tue, Dec 29) & IAH Terminal A Valet (pick up vehicle before 1:00 PM Tue).',
+        copy: 'Frontier Flight 1417 (MCO 10:15 AM -> IAH 12:11 PM Tue Dec 29) | IAH Terminal A Valet (Pick up before 1:00 PM)'
+      },
+      {
+        title: 'Rental: Turo Dodge Grand Caravan',
+        detail: 'Pick up ~9:15 AM Sat, Dec 26 (MCO shuttle lot) • Top off gas near MCO & return by 8:30 AM Tue, Dec 29.',
+        copy: 'Turo Dodge Grand Caravan: Pick up ~9:15 AM Sat Dec 26 | Return by 8:30 AM Tue Dec 29'
+      },
+      {
+        title: 'Daily Coordinated Outfits',
+        detail: 'Sat = Harry Potter shirts | Sun = Custom Etsy matching sweaters | Mon = Adam & Sarah in Holiday Spirit Jerseys, kids in Disney graphic tees.',
+        copy: 'Outfits: Sat = Harry Potter | Sun = Custom Etsy Sweaters | Mon = Holiday Spirit Jerseys (Adam & Sarah) + Disney Tees (Kids)'
       }
     ];
 
     // =========================================================================
     // LOCALSTORAGE PERSISTENCE
     // =========================================================================
-    const STORAGE_KEY = 'lopez_orlando_26_holiday_v3';
+    const STORAGE_KEY = 'lopez_orlando_26_verified_v4';
 
     let state = {
       activeTab: 'itinerary',
@@ -717,8 +718,7 @@
         dolewhips: 0,
         popcorn: 0,
         starbucks: 0,
-        butterbeer: 0,
-        pretzels: 0
+        butterbeer: 0
       }
     };
 
@@ -750,7 +750,6 @@
     // GENTLE FALLING SNOW ANIMATION
     // =========================================================================
     let snowflakes = [];
-    let snowAnimId = null;
 
     function initSnow() {
       const canvas = document.getElementById('snow-canvas');
@@ -763,8 +762,7 @@
       resize();
       window.addEventListener('resize', resize);
 
-      const count = 34;
-      snowflakes = Array.from({ length: count }, () => ({
+      snowflakes = Array.from({ length: 34 }, () => ({
         x: Math.random() * canvas.width,
         y: Math.random() * canvas.height,
         r: Math.random() * 2.2 + 0.9,
@@ -792,7 +790,7 @@
             if (f.x < -5) f.x = canvas.width + 5;
           }
         }
-        snowAnimId = requestAnimationFrame(loop);
+        requestAnimationFrame(loop);
       }
       loop();
     }
@@ -996,8 +994,8 @@
               ⚡
             </div>
             <div class="min-w-0">
-              <div class="text-[10px] font-extrabold uppercase tracking-wider text-amber-300">Sat, Dec 19 @ 6:00 AM CST Window</div>
-              <p class="text-xs text-white font-semibold leading-snug">Book Guardians of the Galaxy Lightning Lane Single Pass (only LL purchase!)</p>
+              <div class="text-[10px] font-extrabold uppercase tracking-wider text-amber-300">Sat, Dec 19 @ 5:55 AM CT (6:00 AM CT Drop)</div>
+              <p class="text-xs text-white font-semibold leading-snug">Book Guardians Lightning Lane Single Pass for Mon evening, Dec 28 (all 6 profiles).</p>
             </div>
           </div>
 
@@ -1027,7 +1025,7 @@
             </div>
           </div>
 
-          ${mickeyDividerHtml('Daily Game Plan • Tap to Check Off')}
+          ${mickeyDividerHtml('Daily Schedule • Tap to Check Off')}
 
           <!-- Timeline Events -->
           <div class="space-y-3">
@@ -1038,7 +1036,7 @@
     }
 
     // =========================================================================
-    // RENDER TAB 2: RIDES (WITH CANDY-CANE PROGRESS BAR)
+    // RENDER TAB 2: RIDES (MUST-DO VS. OPTIONAL BONUS *)
     // =========================================================================
     function renderRides() {
       let totalMust = 0;
@@ -1053,17 +1051,23 @@
         const done = !!state.ridesDone[ride.id];
         return `
           <div onclick="toggleRide('${ride.id}')"
-            class="tap-scale ${isBonus ? 'card-frosted opacity-90' : 'card-frosted'} rounded-2xl p-3.5 flex items-center gap-3 cursor-pointer ${done ? 'opacity-55' : ''}">
-            <div class="w-6 h-6 rounded-full flex items-center justify-center shrink-0 border-2 transition-colors ${
+            class="tap-scale ${isBonus ? 'card-frosted opacity-90' : 'card-frosted'} rounded-2xl p-3.5 flex items-start gap-3 cursor-pointer ${done ? 'opacity-55' : ''}">
+            <div class="mt-0.5 w-6 h-6 rounded-full flex items-center justify-center shrink-0 border-2 transition-colors ${
               done
                 ? 'bg-emerald-500 border-emerald-300 text-slate-950'
                 : isBonus
                   ? 'border-slate-500 bg-slate-950/60'
-                  : 'border-amber-300/70 bg-slate-950/70'
+                  : 'border-amber-300/75 bg-slate-950/70'
             }">
               ${done ? '<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>' : ''}
             </div>
             <div class="flex-1 min-w-0">
+              <div class="flex items-center gap-1.5 flex-wrap mb-1">
+                ${isBonus
+                  ? '<span class="px-2 py-0.5 rounded-md text-[9.5px] font-extrabold uppercase tracking-wider bg-slate-800 text-emerald-300 border border-emerald-400/35">OPTIONAL BONUS (*)</span>'
+                  : '<span class="px-2 py-0.5 rounded-md text-[9.5px] font-extrabold uppercase tracking-wider bg-red-900/80 text-amber-200 border border-amber-300/45">MUST-DO</span>'
+                }
+              </div>
               <div class="text-sm font-bold text-white leading-snug ${done ? 'line-through text-slate-400' : ''}">${ride.name}</div>
               <div class="text-[11px] ${isBonus ? 'text-slate-400' : 'text-amber-200/85'} mt-0.5">${ride.note}</div>
             </div>
@@ -1085,13 +1089,8 @@
           </div>
 
           ${park.bonus.length ? `
-            <div class="pt-1">
-              <div class="text-[10px] font-extrabold uppercase tracking-wider text-emerald-300/90 px-1 mb-1.5">
-                🎁 Bonus / If Time Allows
-              </div>
-              <div class="space-y-2">
-                ${park.bonus.map(r => renderRideItem(r, true)).join('')}
-              </div>
+            <div class="space-y-2 pt-0.5">
+              ${park.bonus.map(r => renderRideItem(r, true)).join('')}
             </div>
           ` : ''}
         </div>
@@ -1111,7 +1110,7 @@
             <div class="w-full h-3.5 rounded-full bg-slate-950/90 overflow-hidden p-0.5 border border-amber-300/45">
               <div class="h-full rounded-full candy-cane-bar transition-all duration-300" style="width: ${pct}%"></div>
             </div>
-            <p class="text-[11px] text-amber-100/80 mt-2">Tap any attraction to check it off—saves automatically on your phone.</p>
+            <p class="text-[11px] text-amber-100/80 mt-2">*Optional bonus attractions—easy to skip if lines get long so you protect transit &amp; vibe time.</p>
           </div>
 
           ${parksHtml}
@@ -1128,7 +1127,7 @@
     }
 
     // =========================================================================
-    // RENDER TAB 3: SNACKS & DOLE WHIPS
+    // RENDER TAB 3: SNACKS & FOOD
     // =========================================================================
     function renderSnacks() {
       const countersHtml = SNACK_COUNTERS.map(item => {
@@ -1141,9 +1140,9 @@
                 ${item.emoji}
               </div>
               <div class="min-w-0">
-                ${item.featured ? '<span class="inline-block text-[9px] font-extrabold uppercase tracking-widest text-amber-300 mb-0.5">★ Family Priority Treat</span>' : ''}
+                <span class="inline-block text-[9px] font-extrabold uppercase tracking-widest ${item.featured ? 'text-amber-300' : 'text-emerald-300'} mb-0.5">${item.targetLabel}</span>
                 <h3 class="text-sm font-extrabold text-white leading-tight">${item.title}</h3>
-                <p class="text-[11px] text-slate-300 mt-0.5 truncate">${item.subtitle}</p>
+                <p class="text-[11px] text-slate-300 mt-0.5 leading-snug">${item.subtitle}</p>
               </div>
             </div>
             <div class="flex items-center gap-2 shrink-0">
@@ -1161,13 +1160,13 @@
         `;
       }).join('');
 
-      const locationsHtml = DOLE_WHIP_LOCATIONS.map(loc => `
+      const mealsHtml = MEAL_GUIDE.map(m => `
         <div class="p-3 rounded-2xl bg-slate-950/75 border border-amber-300/20 space-y-1">
           <div class="flex items-center justify-between gap-2 flex-wrap">
-            <span class="text-xs font-extrabold text-amber-200">${loc.spot}</span>
-            <span class="px-2 py-0.5 rounded-lg text-[10px] font-bold border ${loc.badgeClass}">${loc.park}</span>
+            <span class="text-xs font-extrabold text-amber-200">${m.spot}</span>
+            <span class="px-2 py-0.5 rounded-lg text-[10px] font-bold border ${m.badgeClass}">${m.when}</span>
           </div>
-          <p class="text-xs text-slate-200 leading-relaxed">${loc.menu}</p>
+          <p class="text-xs text-slate-200 leading-relaxed">${m.detail}</p>
         </div>
       `).join('');
 
@@ -1175,8 +1174,8 @@
         <div class="fade-in space-y-4">
           <div class="flex items-center justify-between px-1">
             <div>
-              <h2 class="font-disney text-sm font-extrabold uppercase tracking-wider text-amber-300">Holiday Treat &amp; Dole Whip Tracker</h2>
-              <p class="text-xs text-slate-300 mt-0.5">Tap +1 every time the crew scores a treat</p>
+              <h2 class="font-disney text-sm font-extrabold uppercase tracking-wider text-amber-300">Snacks &amp; Refill Tracker</h2>
+              <p class="text-xs text-slate-300 mt-0.5">Tap +1 as you check off your planned treats</p>
             </div>
             <span class="text-lg">🍍</span>
           </div>
@@ -1185,19 +1184,19 @@
             ${countersHtml}
           </div>
 
-          ${mickeyDividerHtml('Where to Grab Dole Whips')}
+          ${mickeyDividerHtml('Planned Meals & Dole Whip Spots')}
 
-          <!-- Dole Whip Location Guide -->
+          <!-- Quick Meal & Dole Whip Location Guide -->
           <div class="card-holly-gold rounded-3xl p-4 space-y-3">
             <div class="flex items-center gap-2">
-              <span class="text-xl">🍍</span>
+              <span class="text-xl">🍽️</span>
               <div>
-                <h3 class="font-disney text-sm font-extrabold text-white">Dole Whip Location Guide</h3>
-                <p class="text-[11px] text-emerald-200">Mobile Order in MDE at Aloha Isle to skip the line</p>
+                <h3 class="font-disney text-sm font-extrabold text-white">Itinerary Meal &amp; Treat Stops</h3>
+                <p class="text-[11px] text-emerald-200">Exact quick-service &amp; snack stops on your route</p>
               </div>
             </div>
             <div class="space-y-2.5">
-              ${locationsHtml}
+              ${mealsHtml}
             </div>
           </div>
         </div>
@@ -1205,25 +1204,9 @@
     }
 
     // =========================================================================
-    // RENDER TAB 4: VAULT & BATTERY (NO GOPRO REFERENCES)
+    // RENDER TAB 4: PREP & LOGISTICS (ZERO GOPRO REFERENCES)
     // =========================================================================
     function renderVault() {
-      const vaultHtml = VAULT_CARDS.map((card, i) => `
-        <div class="${i === 0 ? 'card-holly-gold' : 'card-frosted'} rounded-2xl p-3.5 flex items-center justify-between gap-3">
-          <div class="min-w-0">
-            <h4 class="text-xs font-extrabold text-white">${card.title}</h4>
-            <p class="text-[11px] ${i === 0 ? 'text-emerald-100' : 'text-slate-300'} mt-0.5 leading-snug">${card.detail}</p>
-          </div>
-          <button onclick="copyText('${card.copy.replace(/'/g, "\\'")}', '${card.title.replace(/'/g, "\\'")}')"
-            class="tap-scale shrink-0 px-3 py-2 rounded-xl bg-red-950/90 border border-amber-300/40 text-[11px] font-extrabold text-amber-200 flex items-center gap-1">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
-            </svg>
-            <span>Copy</span>
-          </button>
-        </div>
-      `).join('');
-
       const batteryHtml = BATTERY_CHECKLIST.map(b => {
         const done = !!state.batteryDone[b.id];
         return `
@@ -1242,14 +1225,30 @@
         `;
       }).join('');
 
+      const logisticsHtml = LOGISTICS_CARDS.map((card, i) => `
+        <div class="${i === 0 ? 'card-champagne' : i === 1 ? 'card-holly-gold' : 'card-frosted'} rounded-2xl p-3.5 flex items-center justify-between gap-3">
+          <div class="min-w-0">
+            <h4 class="text-xs font-extrabold text-white">${card.title}</h4>
+            <p class="text-[11px] ${i === 0 ? 'text-amber-100' : i === 1 ? 'text-emerald-100' : 'text-slate-300'} mt-0.5 leading-snug">${card.detail}</p>
+          </div>
+          <button onclick="copyText('${card.copy.replace(/'/g, "\\'")}', '${card.title.replace(/'/g, "\\'")}')"
+            class="tap-scale shrink-0 px-3 py-2 rounded-xl bg-red-950/90 border border-amber-300/40 text-[11px] font-extrabold text-amber-200 flex items-center gap-1">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+            </svg>
+            <span>Copy</span>
+          </button>
+        </div>
+      `).join('');
+
       return `
         <div class="fade-in space-y-5">
-          <!-- Phone Battery & Photo Strategy Checklist -->
+          <!-- iPhone & MagicBand All-Day Battery Checklist -->
           <div class="card-champagne rounded-3xl p-4 space-y-3">
             <div class="flex items-center justify-between">
               <div>
-                <span class="text-[10px] font-extrabold uppercase tracking-widest text-amber-300">Rope-Drop iPhone Protocol</span>
-                <h2 class="font-disney text-sm font-extrabold text-white">Battery &amp; Castle Photo Strategy</h2>
+                <span class="text-[10px] font-extrabold uppercase tracking-widest text-amber-300">Open-to-Close Protocol</span>
+                <h2 class="font-disney text-sm font-extrabold text-white">iPhone &amp; MagicBand Battery Checklist</h2>
               </div>
               <span class="text-xl">🔋</span>
             </div>
@@ -1258,11 +1257,11 @@
             </div>
           </div>
 
-          ${mickeyDividerHtml('Trip Confirmation Vault')}
+          ${mickeyDividerHtml('Quick-Reference Logistics')}
 
           <!-- Quick Copy Logistics Vault -->
           <div class="space-y-2.5">
-            ${vaultHtml}
+            ${logisticsHtml}
           </div>
 
           <!-- Install to iPhone Home Screen Instructions -->
