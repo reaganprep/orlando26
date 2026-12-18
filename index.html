@@ -25,10 +25,11 @@
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       background-color: #0b132b;
       background-image:
-        radial-gradient(circle at 14% 5%, rgba(239, 68, 68, 0.25) 0%, transparent 40%),
-        radial-gradient(circle at 86% 9%, rgba(16, 185, 129, 0.22) 0%, transparent 42%),
-        radial-gradient(circle at 50% 35%, rgba(245, 158, 11, 0.12) 0%, transparent 50%),
-        linear-gradient(180deg, #0b132b 0%, #14213d 55%, #090f24 100%);
+        radial-gradient(circle at 12% 4%, rgba(220, 38, 38, 0.36) 0%, transparent 42%),
+        radial-gradient(circle at 88% 7%, rgba(22, 163, 74, 0.32) 0%, transparent 44%),
+        radial-gradient(circle at 20% 65%, rgba(220, 38, 38, 0.18) 0%, transparent 48%),
+        radial-gradient(circle at 82% 72%, rgba(22, 163, 74, 0.18) 0%, transparent 48%),
+        linear-gradient(180deg, #0b132b 0%, #161d38 52%, #090f24 100%);
       color: #f8fafc;
       margin: 0;
       padding: 0;
@@ -46,58 +47,68 @@
       scrollbar-width: none;
     }
 
-    /* Frosted Snow & Holiday Glass Surfaces */
+    /* Festive Holiday Glass & Card Surfaces */
     .holiday-glass {
-      background: rgba(11, 19, 43, 0.92);
+      background: linear-gradient(180deg, rgba(28, 12, 26, 0.95), rgba(11, 19, 43, 0.95));
       backdrop-filter: blur(22px);
       -webkit-backdrop-filter: blur(22px);
     }
     .card-frosted {
-      background: linear-gradient(155deg, rgba(255, 255, 255, 0.10), rgba(20, 33, 61, 0.88));
-      border: 1px solid rgba(253, 230, 138, 0.22);
-      box-shadow: 0 10px 28px -8px rgba(0, 0, 0, 0.6);
+      background: linear-gradient(155deg, rgba(153, 27, 27, 0.22), rgba(20, 33, 61, 0.92) 52%, rgba(20, 83, 45, 0.22));
+      border: 1px solid rgba(250, 204, 21, 0.28);
+      box-shadow: 0 10px 28px -8px rgba(0, 0, 0, 0.65);
     }
     .card-crimson-gold {
-      background: linear-gradient(145deg, rgba(239, 68, 68, 0.34), rgba(20, 33, 61, 0.94));
-      border: 1px solid rgba(251, 191, 36, 0.52);
-      box-shadow: 0 10px 28px -8px rgba(239, 68, 68, 0.30);
+      background: linear-gradient(145deg, rgba(153, 27, 27, 0.65), rgba(20, 33, 61, 0.94) 68%, rgba(20, 83, 45, 0.35));
+      border: 1.5px solid rgba(250, 204, 21, 0.58);
+      box-shadow: 0 10px 28px -8px rgba(220, 38, 38, 0.36);
     }
     .card-holly-gold {
-      background: linear-gradient(145deg, rgba(16, 185, 129, 0.28), rgba(20, 33, 61, 0.94));
-      border: 1px solid rgba(253, 230, 138, 0.44);
-      box-shadow: 0 10px 28px -8px rgba(16, 185, 129, 0.26);
+      background: linear-gradient(145deg, rgba(20, 83, 45, 0.65), rgba(20, 33, 61, 0.94) 68%, rgba(153, 27, 27, 0.30));
+      border: 1.5px solid rgba(74, 222, 128, 0.45);
+      box-shadow: 0 10px 28px -8px rgba(22, 163, 74, 0.32);
     }
     .card-champagne {
-      background: linear-gradient(145deg, rgba(146, 64, 14, 0.45), rgba(20, 33, 61, 0.95));
-      border: 1px solid rgba(251, 191, 36, 0.58);
-      box-shadow: 0 10px 28px -8px rgba(245, 158, 11, 0.28);
+      background: linear-gradient(145deg, rgba(153, 27, 27, 0.52), rgba(20, 33, 61, 0.95) 55%, rgba(20, 83, 45, 0.45));
+      border: 1.5px solid rgba(250, 204, 21, 0.62);
+      box-shadow: 0 10px 28px -8px rgba(250, 204, 21, 0.28);
     }
 
-    /* Candy Cane Striped Progress Bar */
+    /* Candy Cane Progress Bar */
     .candy-cane-bar {
       background-image: repeating-linear-gradient(
         -45deg,
-        #ef4444 0px,
-        #ef4444 10px,
+        #dc2626 0px,
+        #dc2626 10px,
         #ffffff 10px,
         #ffffff 20px,
-        #10b981 20px,
-        #10b981 24px,
-        #ffffff 24px,
-        #ffffff 34px
+        #16a34a 20px,
+        #16a34a 30px,
+        #ffffff 30px,
+        #ffffff 40px
       );
-      background-size: 48px 48px;
+      background-size: 56px 56px;
       animation: barberpole 1.8s linear infinite;
     }
     @keyframes barberpole {
       0% { background-position: 0 0; }
-      100% { background-position: 48px 0; }
+      100% { background-position: 56px 0; }
     }
 
-    /* Festive Holiday Light Garland Top Border */
+    /* Holiday Light Garland Border */
     .holiday-garland {
-      height: 3px;
-      background: linear-gradient(90deg, #ef4444, #f59e0b, #10b981, #fbbf24, #ef4444, #10b981, #f59e0b);
+      height: 4px;
+      background: repeating-linear-gradient(
+        90deg,
+        #dc2626 0px,
+        #dc2626 14px,
+        #facc15 14px,
+        #facc15 20px,
+        #16a34a 20px,
+        #16a34a 34px,
+        #facc15 34px,
+        #facc15 40px
+      );
     }
 
     /* Twinkling Pixie Dust Stars */
@@ -123,14 +134,13 @@
       transform: scale(0.96);
     }
     .fade-in {
-      animation: fadeIn 0.22s ease-out;
+      animation: fadeIn 0.2s ease-out;
     }
     @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(5px); }
+      from { opacity: 0; transform: translateY(4px); }
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* Golden Snitch Flutter */
     @keyframes flutter {
       0%, 100% { transform: translateY(0px) rotate(-4deg); }
       50% { transform: translateY(-4px) rotate(4deg); }
@@ -156,80 +166,90 @@
   <canvas id="snow-canvas"></canvas>
 
   <!-- Sticky Disney Holiday Castle Header -->
-  <header class="sticky top-0 z-30 holiday-glass border-b border-amber-300/25 header-pad">
+  <header class="sticky top-0 z-30 holiday-glass border-b border-amber-300/30 header-pad">
     <div class="holiday-garland w-full absolute top-0 left-0"></div>
-    <div class="max-w-lg mx-auto px-4 pb-3 pt-1 relative flex items-center justify-between gap-2">
+    <div class="max-w-lg mx-auto px-4 pb-2.5 pt-1 relative">
       <!-- Twinkling Golden Pixie Dust -->
       <svg class="pixie-1 absolute top-0 left-36 w-3 h-3 text-amber-300 pointer-events-none" viewBox="0 0 24 24" fill="currentColor">
         <path d="M12 1L14.5 9.5L23 12L14.5 14.5L12 23L9.5 14.5L1 12L9.5 9.5L12 1Z"/>
       </svg>
-      <svg class="pixie-2 absolute bottom-1 left-48 w-2.5 h-2.5 text-yellow-200 pointer-events-none" viewBox="0 0 24 24" fill="currentColor">
+      <svg class="pixie-2 absolute bottom-8 left-48 w-2.5 h-2.5 text-yellow-200 pointer-events-none" viewBox="0 0 24 24" fill="currentColor">
         <path d="M12 1L14.5 9.5L23 12L14.5 14.5L12 23L9.5 14.5L1 12L9.5 9.5L12 1Z"/>
       </svg>
-      <svg class="pixie-3 absolute top-0.5 right-28 w-2.5 h-2.5 text-amber-300 pointer-events-none" viewBox="0 0 24 24" fill="currentColor">
+      <svg class="pixie-3 absolute top-0.5 right-32 w-2.5 h-2.5 text-amber-300 pointer-events-none" viewBox="0 0 24 24" fill="currentColor">
         <path d="M12 1L14.5 9.5L23 12L14.5 14.5L12 23L9.5 14.5L1 12L9.5 9.5L12 1Z"/>
       </svg>
 
-      <!-- Left: Cinderella Castle with Mickey Christmas Wreath -->
-      <div class="flex items-center gap-3 min-w-0">
-        <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-red-900/65 via-blue-950 to-emerald-900/55 border border-amber-300/45 flex items-center justify-center shrink-0 shadow-lg shadow-amber-500/15">
-          <svg class="w-9 h-9" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M7 36C14 13 50 13 57 36" stroke="#fde68a" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="2.5 3"/>
-            <path d="M32 5L29 14H35L32 5Z" fill="#f59e0b"/>
-            <rect x="29.5" y="14" width="5" height="12" fill="#f8fafc"/>
-            <path d="M21 14L18.5 21H23.5L21 14Z" fill="#ef4444"/>
-            <rect x="19" y="21" width="4" height="12" fill="#e2e8f0"/>
-            <path d="M43 14L40.5 21H45.5L43 14Z" fill="#ef4444"/>
-            <rect x="41" y="21" width="4" height="12" fill="#e2e8f0"/>
-            <path d="M12 24L10 29H14L12 24Z" fill="#f59e0b"/>
-            <rect x="10.5" y="29" width="3" height="23" fill="#cbd5e1"/>
-            <path d="M52 24L50 29H54L52 24Z" fill="#f59e0b"/>
-            <rect x="50.5" y="29" width="3" height="23" fill="#cbd5e1"/>
-            <path d="M14 33H50V53H36V44C36 41.7909 34.2091 40 32 40C29.7909 40 28 41.7909 28 44V53H14V33Z" fill="#f8fafc"/>
-            <!-- Mickey Christmas Wreath -->
-            <circle cx="28.3" cy="27.3" r="2.3" fill="#10b981" stroke="#fde68a" stroke-width="0.7"/>
-            <circle cx="35.7" cy="27.3" r="2.3" fill="#10b981" stroke="#fde68a" stroke-width="0.7"/>
-            <circle cx="32" cy="31.2" r="3.8" fill="#10b981" stroke="#fde68a" stroke-width="0.8"/>
-            <circle cx="32" cy="31.2" r="1.4" fill="#0b132b"/>
-            <path d="M30.2 34.6L32 33.4L33.8 34.6L33 36.2L32 35.1L31 36.2L30.2 34.6Z" fill="#ef4444"/>
-            <path d="M9 53H55" stroke="#fde68a" stroke-width="2.2" stroke-linecap="round"/>
-          </svg>
+      <!-- Top Row: Castle Emblem + Title + Diagon Alley, Fireworks & Snow Buttons -->
+      <div class="flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2 min-w-0">
+          <!-- Cinderella Castle with Mickey-Ear Christmas Wreath -->
+          <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-red-900/75 via-slate-900 to-emerald-900/65 border border-amber-300/50 flex items-center justify-center shrink-0 shadow-lg">
+            <svg class="w-7 h-7" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7 36C14 13 50 13 57 36" stroke="#fde68a" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="2.5 3"/>
+              <path d="M32 5L29 14H35L32 5Z" fill="#facc15"/>
+              <rect x="29.5" y="14" width="5" height="12" fill="#f8fafc"/>
+              <path d="M21 14L18.5 21H23.5L21 14Z" fill="#dc2626"/>
+              <rect x="19" y="21" width="4" height="12" fill="#e2e8f0"/>
+              <path d="M43 14L40.5 21H45.5L43 14Z" fill="#dc2626"/>
+              <rect x="41" y="21" width="4" height="12" fill="#e2e8f0"/>
+              <path d="M12 24L10 29H14L12 24Z" fill="#facc15"/>
+              <rect x="10.5" y="29" width="3" height="23" fill="#cbd5e1"/>
+              <path d="M52 24L50 29H54L52 24Z" fill="#facc15"/>
+              <rect x="50.5" y="29" width="3" height="23" fill="#cbd5e1"/>
+              <path d="M14 33H50V53H36V44C36 41.7909 34.2091 40 32 40C29.7909 40 28 41.7909 28 44V53H14V33Z" fill="#f8fafc"/>
+              <!-- Mickey Christmas Wreath -->
+              <circle cx="28.3" cy="27.3" r="2.3" fill="#16a34a" stroke="#fde68a" stroke-width="0.7"/>
+              <circle cx="35.7" cy="27.3" r="2.3" fill="#16a34a" stroke="#fde68a" stroke-width="0.7"/>
+              <circle cx="32" cy="31.2" r="3.8" fill="#16a34a" stroke="#fde68a" stroke-width="0.8"/>
+              <circle cx="32" cy="31.2" r="1.4" fill="#0b132b"/>
+              <path d="M30.2 34.6L32 33.4L33.8 34.6L33 36.2L32 35.1L31 36.2L30.2 34.6Z" fill="#dc2626"/>
+              <path d="M9 53H55" stroke="#fde68a" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <h1 class="font-disney text-sm font-extrabold tracking-wide text-white truncate">Lopez Orlando '26</h1>
+            <p class="text-[10px] font-bold text-amber-300 truncate">Holiday Edition • Dec 25–29</p>
+          </div>
         </div>
 
-        <div class="min-w-0">
-          <div class="flex items-center gap-1.5">
-            <span class="text-[10px] font-extrabold uppercase tracking-widest text-amber-300">Holiday Edition</span>
-            <span class="text-red-400 text-[10px]">❄</span>
-            <span class="text-[10px] font-bold text-emerald-300">Dec 25–29</span>
-          </div>
-          <h1 class="font-disney text-base sm:text-lg font-extrabold tracking-wide text-white truncate">Lopez Orlando '26</h1>
-          <p class="text-[10px] text-amber-100/85 truncate">Adam • Sarah • Aden • Brooklyn • Wesley • Elijah</p>
+        <!-- Right Quick-Launch Buttons -->
+        <div class="flex items-center gap-1 shrink-0">
+          <button onclick="switchTab('potter')"
+            class="tap-scale inline-flex items-center gap-1 px-2 py-1.5 rounded-full bg-gradient-to-r from-amber-600 via-yellow-500 to-red-700 border border-amber-200 text-[10px] font-extrabold text-white shadow-md">
+            <span>⚡</span>
+            <span>Diagon Alley</span>
+          </button>
+          <button onclick="switchTab('fireworks')"
+            class="tap-scale inline-flex items-center gap-1 px-2 py-1.5 rounded-full bg-gradient-to-r from-red-600 via-amber-500 to-emerald-600 border border-amber-200 text-[10px] font-extrabold text-white shadow-md">
+            <span>🎆</span>
+            <span>Fireworks</span>
+          </button>
+          <button onclick="toggleSnow()" id="snow-btn"
+            class="tap-scale inline-flex items-center gap-1 px-2 py-1.5 rounded-full bg-emerald-950/90 border border-emerald-400/50 text-[10px] font-bold text-emerald-200 shadow-sm">
+            <span>❄️</span>
+            <span id="snow-label">On</span>
+          </button>
         </div>
       </div>
 
-      <!-- Right: Snow Toggle & Crew of 6 Ornament -->
-      <div class="flex flex-col items-end gap-1 shrink-0">
-        <button onclick="toggleSnow()" id="snow-btn"
-          class="tap-scale inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-red-900/65 border border-amber-300/45 text-[10px] font-bold text-amber-200 shadow-sm">
-          <span>❄️</span>
-          <span id="snow-label">Snow On</span>
-        </button>
-        <div class="inline-flex items-center gap-1 text-[10px] font-bold text-emerald-300">
-          <svg class="w-3 h-3 text-amber-300" viewBox="0 0 24 24" fill="currentColor">
-            <circle cx="6.2" cy="6.5" r="4.2"/>
-            <circle cx="17.8" cy="6.5" r="4.2"/>
-            <circle cx="12" cy="14.2" r="6.8"/>
+      <!-- Traveler Banner + Accommodations Badge -->
+      <div class="mt-2 pt-2 border-t border-amber-300/20 flex items-center justify-between gap-2 text-[10px]">
+        <div class="inline-flex items-center gap-1 font-extrabold text-amber-200 truncate">
+          <svg class="w-3 h-3 text-red-400 shrink-0" viewBox="0 0 24 24" fill="currentColor">
+            <circle cx="6.2" cy="6.5" r="4.2"/><circle cx="17.8" cy="6.5" r="4.2"/><circle cx="12" cy="14.2" r="6.8"/>
           </svg>
-          <span>Crew of 6</span>
+          <span class="truncate">Adam, Sarah, Aden, Brooklyn, Wesley, Elijah</span>
         </div>
+        <span class="shrink-0 px-2 py-0.5 rounded-full bg-emerald-950/90 border border-emerald-400/40 text-emerald-200 font-bold text-[9.5px]">
+          All-Star Music • 2 Joined Rooms
+        </span>
       </div>
     </div>
   </header>
 
   <!-- Main Content Viewport -->
-  <main id="app-content" class="max-w-lg mx-auto px-4 pt-3.5 content-pad">
-    <!-- Dynamic Tab Content Injected Here -->
-  </main>
+  <main id="app-content" class="max-w-lg mx-auto px-4 pt-3.5 content-pad"></main>
 
   <!-- Toast Banner -->
   <div id="toast" class="fixed left-1/2 -translate-x-1/2 bottom-24 z-50 pointer-events-none opacity-0 transition-all duration-200">
@@ -247,63 +267,78 @@
       </div>
       <h3 class="font-disney text-base font-bold text-white" id="modal-title">Reset Checklist?</h3>
       <p class="text-xs text-slate-200 mt-1.5 leading-relaxed" id="modal-desc">This clears your checked items on this device so you can start fresh.</p>
-      <div class="grid grid-cols-2 gap-2.5 mt-5">
-        <button onclick="closeResetModal()" class="tap-scale py-3 rounded-2xl bg-slate-900/90 text-slate-200 font-semibold text-xs border border-slate-700">Keep Checks</button>
-        <button onclick="confirmModalAction()" class="tap-scale py-3 rounded-2xl bg-red-600 text-white font-bold text-xs shadow-lg shadow-red-950/50">Reset Now</button>
+      <div class="grid grid-cols-2 gap-2.5 mt-4">
+        <button onclick="closeResetModal()" class="tap-scale py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-xs font-extrabold text-slate-200">
+          Cancel
+        </button>
+        <button onclick="confirmModalAction()" class="tap-scale py-2.5 rounded-xl bg-gradient-to-r from-red-600 to-amber-500 text-xs font-extrabold text-white shadow-lg">
+          Reset Now
+        </button>
       </div>
     </div>
   </div>
 
-  <!-- Fixed Bottom 5-Tab Disney Holiday Navigation Bar -->
-  <nav class="fixed bottom-0 inset-x-0 z-40 holiday-glass border-t border-amber-300/25 nav-pad pt-2 px-1">
-    <div class="max-w-lg mx-auto grid grid-cols-5 gap-0.5">
+  <!-- Fixed Bottom 7-Tab Disney & Wizarding Holiday Navigation Bar -->
+  <nav class="fixed bottom-0 inset-x-0 z-40 holiday-glass border-t-2 border-red-500/40 nav-pad pt-2 px-1">
+    <div class="max-w-lg mx-auto grid grid-cols-7 gap-0.5">
       <button onclick="switchTab('plan')" id="tab-plan" class="tap-scale flex flex-col items-center justify-center py-1.5 rounded-2xl text-amber-300">
-        <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <svg class="w-4 h-4 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M5 21V10l3-2 4 3 4-3 3 2v11M9 21v-5a3 3 0 016 0v5M12 3v5m0-5l2 1.5L12 6"/>
         </svg>
-        <span class="text-[10.5px] font-bold">Plan</span>
+        <span class="text-[9.5px] font-bold">Plan</span>
       </button>
 
       <button onclick="switchTab('rides')" id="tab-rides" class="tap-scale flex flex-col items-center justify-center py-1.5 rounded-2xl text-slate-400">
-        <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <svg class="w-4 h-4 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>
         </svg>
-        <span class="text-[10.5px] font-bold">Rides</span>
+        <span class="text-[9.5px] font-bold">Rides</span>
       </button>
 
       <button onclick="switchTab('snacks')" id="tab-snacks" class="tap-scale flex flex-col items-center justify-center py-1.5 rounded-2xl text-slate-400">
-        <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <svg class="w-4 h-4 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M7 11h10l-1.2 9.2A2 2 0 0113.82 22h-3.64a2 2 0 01-1.98-1.8L7 11zm2-3c0-1.5 1.5-2.5 3-2.5s3 1 3 2.5M12 2v3.5m4-2.5l-1.5 2.5"/>
         </svg>
-        <span class="text-[10.5px] font-bold">Snacks</span>
+        <span class="text-[9.5px] font-bold">Snacks</span>
+      </button>
+
+      <button onclick="switchTab('fireworks')" id="tab-fireworks" class="tap-scale flex flex-col items-center justify-center py-1.5 rounded-2xl text-slate-400">
+        <svg class="w-4 h-4 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"/>
+        </svg>
+        <span class="text-[9.5px] font-bold">Fireworks</span>
+      </button>
+
+      <button onclick="switchTab('potter')" id="tab-potter" class="tap-scale flex flex-col items-center justify-center py-1.5 rounded-2xl text-slate-400">
+        <svg class="w-4 h-4 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+        </svg>
+        <span class="text-[9.5px] font-bold">Potter</span>
       </button>
 
       <button onclick="switchTab('games')" id="tab-games" class="tap-scale flex flex-col items-center justify-center py-1.5 rounded-2xl text-slate-400">
-        <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <svg class="w-4 h-4 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/>
           <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
         </svg>
-        <span class="text-[10.5px] font-bold">Games</span>
+        <span class="text-[9.5px] font-bold">Games</span>
       </button>
 
       <button onclick="switchTab('vault')" id="tab-vault" class="tap-scale flex flex-col items-center justify-center py-1.5 rounded-2xl text-slate-400">
-        <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <svg class="w-4 h-4 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7"/>
         </svg>
-        <span class="text-[10.5px] font-bold">Vault</span>
+        <span class="text-[9.5px] font-bold">Vault</span>
       </button>
     </div>
   </nav>
 
   <script>
     // =========================================================================
-    // FAMILY ROSTER (EXACT ORDER EVERYWHERE)
+    // 1. FAMILY ROSTER & PARK BADGE STYLES
     // =========================================================================
     const FAMILY_MEMBERS = ['Adam', 'Sarah', 'Aden', 'Brooklyn', 'Wesley', 'Elijah'];
 
-    // =========================================================================
-    // PARK & HOLIDAY BADGE PALETTE
-    // =========================================================================
     const PARK_STYLES = {
       PRE: { label: 'MDE App Window', pill: 'bg-amber-500/25 text-amber-200 border-amber-400/45' },
       AK: { label: 'Animal Kingdom', pill: 'bg-emerald-500/25 text-emerald-200 border-emerald-400/45' },
@@ -316,7 +351,7 @@
     };
 
     // =========================================================================
-    // 1. EXACT VERIFIED ITINERARY DATA (PRE-TRIP + DEC 25–29, 2026)
+    // 2. COMPLETE VERIFIED ITINERARY (PRE-TRIP + DEC 25–29, 2026)
     // =========================================================================
     const ITINERARY_DAYS = [
       {
@@ -332,7 +367,7 @@
             time: '5:55 AM CT',
             park: 'PRE',
             title: 'Log Into My Disney Experience Before 6:00 AM CT',
-            detail: 'Open the My Disney Experience app at 5:55 AM CT (7:00 AM ET window opens at 6:00 AM CT) and verify all 6 linked profiles: Adam, Sarah, Aden, Brooklyn, Wesley, Elijah.',
+            detail: 'Open My Disney Experience at 5:55 AM CT (7:00 AM ET window opens at 6:00 AM CT) and verify all 6 linked profiles: Adam, Sarah, Aden, Brooklyn, Wesley, Elijah.',
             badge: '5-Min Early Login'
           },
           {
@@ -340,7 +375,7 @@
             time: '6:00 AM CT',
             park: 'EP',
             title: 'Book Guardians of the Galaxy: Cosmic Rewind LL Single Pass',
-            detail: 'Purchase Lightning Lane Single Pass for Monday evening, Dec 28 (aim for a 5:15–6:15 PM or 7:30–8:30 PM return window) for all 6 profiles (MagicBands for Adam & Sarah; MDE app on Aden, Brooklyn, Wesley & Elijah’s phones). Everything else will be pure standby!',
+            detail: 'Purchase Lightning Lane Single Pass for Monday evening, Dec 28 (5:15–6:15 PM or 7:30–8:30 PM return window) for all 6 profiles (MagicBands for Adam & Sarah; MDE app on kids’ phones). Everything else is pure standby!',
             badge: 'Mon Dec 28 Evening'
           }
         ]
@@ -358,7 +393,7 @@
             time: 'Afternoon',
             park: 'TRAVEL',
             title: 'Drive San Antonio to IAH & Prep 6 Carry-Ons',
-            detail: 'Pack all 6 carry-on bags (Adam, Sarah, Aden, Brooklyn, Wesley, Elijah — zero checked bags) and drive east to Houston on Christmas Day.',
+            detail: 'Pack all 6 carry-on bags (Adam, Sarah, Aden, Brooklyn, Wesley, Elijah — zero checked bags) and drive east on I-10 to Houston on Christmas Day.',
             badge: '6 Carry-Ons Only'
           },
           {
@@ -366,7 +401,7 @@
             time: 'Evening',
             park: 'TRAVEL',
             title: 'Stay Near IAH Airport',
-            detail: 'Check into your hotel near IAH (5–10 mins from Terminal A Valet) for an easy morning departure.',
+            detail: 'Check into your hotel near IAH (5–10 mins from Terminal A Valet) for an easy morning flight.',
             badge: 'Near Terminal A'
           }
         ]
@@ -392,7 +427,7 @@
             time: '10:15 AM – 1:45 PM',
             park: 'USF',
             title: 'Universal Studios Florida — Diagon Alley',
-            detail: 'Walk straight back to London and slip into Diagon Alley: ride Harry Potter and the Escape from Gringotts, grab frozen Butterbeers, explore Knockturn Alley, and test interactive wands.',
+            detail: 'Walk straight back to London and slip into Diagon Alley: ride Harry Potter and the Escape from Gringotts, grab frozen Butterbeers, explore Knockturn Alley, and cast interactive wand spells.',
             badge: 'Diagon Alley'
           },
           {
@@ -400,7 +435,7 @@
             time: '2:15 PM – 5:30 PM',
             park: 'RESORT',
             title: "Disney's All-Star Music Resort — Nap & Recharge",
-            detail: 'Use Direct-to-Room check-in to head straight to your Two Connecting (Joined) Rooms and let everyone nap and recharge.',
+            detail: 'Use Direct-to-Room online check-in to head straight to your Two Connecting Rooms (Joined) and let everyone nap and recharge.',
             badge: '2 Joined Rooms'
           },
           {
@@ -450,7 +485,7 @@
             time: '1:50 PM – 4:45 PM',
             park: 'EP',
             title: 'EPCOT (via Skyliner)',
-            detail: "Ride the Skyliner to EPCOT: Remy's Ratatouille Adventure, Fish & Chips at Yorkshire County Fish Shop (UK), Soarin' Around the World, and Spaceship Earth.",
+            detail: "Ride the Disney Skyliner to EPCOT: Remy's Ratatouille Adventure, Fish & Chips at Yorkshire County Fish Shop (UK), Soarin' Around the World, and Spaceship Earth.",
             badge: 'Via Skyliner'
           },
           {
@@ -466,8 +501,8 @@
             time: '6:45 PM – 11:00 PM',
             park: 'MK',
             title: 'Magic Kingdom (via Bus • 11:00 PM Close)',
-            detail: "Grab a Main Street / Hub spot by 7:30 PM (option to scout Main Street Bakery or Confectionery early for Sarah's Mickey-Shaped Gingerbread Cookies!), Minnie's Wonderful Christmastime Fireworks (8:00 PM), Haunted Mansion right after, shareable dinner at Cosmic Ray's Starlight Cafe, and late-night Space Mountain or Seven Dwarfs Mine Train until the 11:00 PM close.",
-            badge: 'Fireworks & Gingerbread'
+            detail: "Grab a Main Street / Hub spot by 7:30 PM, watch Minnie's Wonderful Christmastime Fireworks (8:00 PM), ride Haunted Mansion right after, share dinner at Cosmic Ray's Starlight Cafe, and hit Space Mountain or Seven Dwarfs Mine Train until the 11:00 PM close.",
+            badge: '8:00 PM Fireworks'
           }
         ]
       },
@@ -508,16 +543,16 @@
             time: '2:00 PM – 4:15 PM',
             park: 'MK',
             title: "Starbucks #3, Sarah's Mickey Gingerbread Cookies & Castle Pics",
-            detail: "Pick up Starbucks #3 at Main Street Bakery alongside Sarah's favorite Mickey-Shaped Gingerbread Cookies (Main Street Bakery / Main Street Confectionery—grab early before parade/fireworks crowds sell them out!), take 20 minutes for Brooklyn's senior photos at Cinderella Castle (East Plaza garden lawn), then ride Carousel of Progress* (bonus) and Space Mountain.",
-            badge: '🍪 Gingerbread & Pics'
+            detail: "Pick up Starbucks #3 at Main Street Bakery and Sarah's favorite Mickey-Shaped Gingerbread Cookies on Main Street (Main Street Bakery / Confectionery), take 20 minutes for Brooklyn's senior photos at Cinderella Castle, then ride Carousel of Progress* (bonus) and Space Mountain.",
+            badge: '🍪 Cookies & Pics'
           },
           {
             id: 'd28-4',
             time: '4:45 PM – 9:30 PM',
             park: 'EP',
             title: 'EPCOT (via Monorail • 9:00 PM Ride Cutoff)',
-            detail: 'Guardians of the Galaxy: Cosmic Rewind (LL Single Pass), dinner at Les Halles Boulangerie-Patisserie (France), 6:30 PM Candlelight Processional (Eva Longoria) from walkway behind seating area, Popcorn Refill #3 near Creations Shop, Test Track* (bonus) & Living with the Land Christmas lights before 9:00 PM ride cutoff, and Luminous The Symphony of Us at 9:15 PM.',
-            badge: 'Guardians LL & Luminous'
+            detail: 'Guardians of the Galaxy: Cosmic Rewind (LL Single Pass), dinner at Les Halles Boulangerie-Patisserie (French Bakery), 6:30 PM Candlelight Processional (Eva Longoria) from walkway behind seating area, Popcorn Refill #3, Test Track* (bonus) & Living with the Land Christmas lights before 9:00 PM, and Luminous fireworks at 9:15 PM.',
+            badge: 'Guardians & Luminous'
           }
         ]
       },
@@ -550,7 +585,7 @@
             time: 'Before 1:00 PM – ~4:00 PM',
             park: 'TRAVEL',
             title: 'Terminal A Valet & I-10 West Home to San Antonio',
-            detail: 'Pick up vehicle at Terminal A Valet before 1:00 PM and take I-10 West home to San Antonio (~4:00 PM arrival).',
+            detail: 'Pick up vehicle at Terminal A Valet before 1:00 PM and hop on I-10 West home to San Antonio (~4:00 PM arrival).',
             badge: 'Home ~4:00 PM'
           }
         ]
@@ -558,42 +593,22 @@
     ];
 
     // =========================================================================
-    // 2. EXACT VERIFIED RIDES & EXPERIENCES (MUST-DO VS. OPTIONAL BONUS *)
+    // 3. RIDES & ATTRACTIONS (MUST-DO VS. OPTIONAL BONUS *)
     // =========================================================================
     const PARK_RIDES = [
       {
-        parkId: 'usf',
-        parkName: 'Universal Studios Florida',
-        accent: 'text-amber-300',
+        parkId: 'mk',
+        parkName: 'Magic Kingdom',
+        accent: 'text-blue-300',
         mustDo: [
-          { id: 'usf-gringotts', name: 'Harry Potter and the Escape from Gringotts', note: 'Sat Morning • Diagon Alley' },
-          { id: 'usf-wands', name: 'Ollivanders / Interactive Wand Spells in Diagon Alley & Knockturn Alley', note: 'Sat Morning • Relaxed pace + frozen Butterbeers' }
-        ],
-        bonus: []
-      },
-      {
-        parkId: 'ak',
-        parkName: "Disney's Animal Kingdom",
-        accent: 'text-emerald-300',
-        mustDo: [
-          { id: 'ak-fop', name: 'Avatar Flight of Passage', note: 'Sun 7:30 AM Early Entry Rope Drop' },
-          { id: 'ak-pandora-walk', name: 'Pandora Bioluminescent Night Walk', note: 'Sun 5:15–6:15 PM (Sunset at 5:36 PM)' }
+          { id: 'mk-7dmt', name: 'Seven Dwarfs Mine Train', note: 'Sun Late Night or Mon Midday' },
+          { id: 'mk-space', name: 'Space Mountain', note: 'Sun Late Night or Mon Afternoon' },
+          { id: 'mk-pirates', name: 'Pirates of the Caribbean', note: 'Mon Midday' },
+          { id: 'mk-hm', name: 'Haunted Mansion', note: 'Sun right after 8:00 PM fireworks' },
+          { id: 'mk-fireworks', name: "Minnie's Wonderful Christmastime Fireworks", note: 'Sun 8:00 PM' }
         ],
         bonus: [
-          { id: 'ak-everest', name: 'Expedition Everest*', note: 'Sun Morning • Bonus if time/lines allow' }
-        ]
-      },
-      {
-        parkId: 'hs',
-        parkName: "Disney's Hollywood Studios",
-        accent: 'text-rose-300',
-        mustDo: [
-          { id: 'hs-rise', name: 'Star Wars: Rise of the Resistance', note: 'Sun Midday (10:45 AM–1:30 PM)' },
-          { id: 'hs-rnr-muppets', name: "Rock 'n' Roller Coaster Starring The Muppets", note: 'Mon 8:00 AM Early Entry Rope Drop' }
-        ],
-        bonus: [
-          { id: 'hs-slinky', name: 'Slinky Dog Dash*', note: 'Bonus if standby waits allow' },
-          { id: 'hs-tot', name: 'The Twilight Zone Tower of Terror*', note: 'Bonus if standby waits allow' }
+          { id: 'mk-cop', name: "Walt Disney's Carousel of Progress*", note: 'Mon Afternoon • Bonus A/C break' }
         ]
       },
       {
@@ -612,57 +627,68 @@
         ]
       },
       {
-        parkId: 'mk',
-        parkName: 'Magic Kingdom',
-        accent: 'text-blue-300',
+        parkId: 'hs',
+        parkName: "Disney's Hollywood Studios",
+        accent: 'text-rose-300',
         mustDo: [
-          { id: 'mk-7dmt', name: 'Seven Dwarfs Mine Train', note: 'Sun Late Night or Mon Midday' },
-          { id: 'mk-space', name: 'Space Mountain', note: 'Sun Late Night or Mon Afternoon' },
-          { id: 'mk-pirates', name: 'Pirates of the Caribbean', note: 'Mon Midday' },
-          { id: 'mk-hm', name: 'Haunted Mansion', note: 'Sun right after 8:00 PM fireworks' },
-          { id: 'mk-fireworks', name: "Minnie's Wonderful Christmastime Fireworks", note: 'Sun 8:00 PM' }
+          { id: 'hs-rise', name: 'Star Wars: Rise of the Resistance', note: 'Sun Midday (10:45 AM–1:30 PM)' },
+          { id: 'hs-rnr-muppets', name: "Rock 'n' Roller Coaster Starring The Muppets", note: 'Mon 8:00 AM Early Entry Rope Drop' }
         ],
         bonus: [
-          { id: 'mk-cop', name: "Walt Disney's Carousel of Progress*", note: 'Mon Afternoon • Bonus A/C break' }
+          { id: 'hs-slinky', name: 'Slinky Dog Dash*', note: 'Bonus if standby waits allow' },
+          { id: 'hs-tot', name: 'The Twilight Zone Tower of Terror*', note: 'Bonus if standby waits allow' }
         ]
+      },
+      {
+        parkId: 'ak',
+        parkName: "Disney's Animal Kingdom",
+        accent: 'text-emerald-300',
+        mustDo: [
+          { id: 'ak-fop', name: 'Avatar Flight of Passage', note: 'Sun 7:30 AM Early Entry Rope Drop' },
+          { id: 'ak-pandora-walk', name: 'Pandora Bioluminescent Night Walk', note: 'Sun 5:15–6:15 PM (Sunset at 5:36 PM)' }
+        ],
+        bonus: [
+          { id: 'ak-everest', name: 'Expedition Everest*', note: 'Sun Morning • Bonus if time/lines allow' }
+        ]
+      },
+      {
+        parkId: 'usf',
+        parkName: 'Universal Studios Florida',
+        accent: 'text-amber-300',
+        mustDo: [
+          { id: 'usf-gringotts', name: 'Harry Potter and the Escape from Gringotts', note: 'Sat Morning • Diagon Alley' },
+          { id: 'usf-wands', name: 'Interactive Wand Spells & Knockturn Alley', note: 'Sat Morning • Diagon Alley' }
+        ],
+        bonus: []
       }
     ];
 
     // =========================================================================
-    // 3. SNACKS & QUICK BITES DATA
+    // 4. SNACKS & TREATS COUNTERS
     // =========================================================================
     const SNACK_COUNTERS = [
       {
-        key: 'gingerbread',
-        title: "Sarah's Mickey Gingerbread Cookies",
-        subtitle: 'Main Street Bakery & Main Street Confectionery (MK)',
-        targetLabel: "Sarah's #1 Must-Have",
-        emoji: '🍪',
-        featured: true,
-        accent: 'text-amber-300'
-      },
-      {
         key: 'dolewhips',
-        title: 'Dole Whips & Holiday Floats',
-        subtitle: 'Aloha Isle (MK), Sunshine Tree Terrace (MK), Tamu Tamu (AK)',
+        title: 'Dole Whips & Floats',
+        subtitle: 'Aloha Isle (MK), Sunshine Tree Terrace (MK), Tamu Tamu (AK), Refreshment Outpost (EP)',
         targetLabel: 'Must-Have Treat',
         emoji: '🍍',
         featured: true,
         accent: 'text-amber-300'
       },
       {
-        key: 'butterbeer',
-        title: 'Frozen Butterbeers',
-        subtitle: 'Diagon Alley / Leaky Cauldron / Fountain of Fair Fortune (Sat)',
-        targetLabel: 'Wizarding World',
-        emoji: '🍺',
-        featured: false,
-        accent: 'text-amber-400'
+        key: 'gingerbread',
+        title: "Sarah's Mickey Gingerbread Cookies",
+        subtitle: 'Main Street Bakery & Main Street Confectionery (Magic Kingdom)',
+        targetLabel: "Sarah's Favorite",
+        emoji: '🍪',
+        featured: true,
+        accent: 'text-amber-300'
       },
       {
         key: 'popcorn',
-        title: 'Popcorn Bucket Refills',
-        subtitle: 'Target: 3 refills — HS Hub, MK Main Street, EPCOT Creations Shop',
+        title: 'Popcorn Refills (#1–#3)',
+        subtitle: '#1 HS Hub • #2 MK Main Street • #3 EPCOT Creations Shop',
         targetLabel: 'Target: 3 Refills',
         emoji: '🍿',
         featured: false,
@@ -670,44 +696,26 @@
       },
       {
         key: 'starbucks',
-        title: 'Starbucks Runs',
-        subtitle: 'Target: 3 stops — Creature Comforts AK, Trolley Car Café HS, Main Street Bakery MK',
+        title: 'Starbucks Stops (#1–#3)',
+        subtitle: '#1 Creature Comforts AK • #2 Trolley Car Café HS • #3 Main Street Bakery MK',
         targetLabel: 'Target: 3 Stops',
         emoji: '☕',
         featured: false,
         accent: 'text-emerald-300'
-      }
-    ];
-
-    const QUICK_BITES_LIST = [
-      {
-        id: 'meal-fish',
-        spot: 'Fish & Chips — Yorkshire County Fish Shop (UK Pavilion)',
-        when: 'Sun 1:50–4:45 PM • EPCOT',
-        detail: 'Shareable hot Fish & Chips along World Showcase.'
       },
       {
-        id: 'meal-cosmic',
-        spot: "Cosmic Ray's Starlight Cafe (Tomorrowland)",
-        when: 'Sun After 8:00 PM Fireworks • Magic Kingdom',
-        detail: 'Shareable late-night dinner open until the 11:00 PM park close.'
-      },
-      {
-        id: 'meal-caseys',
-        spot: "Casey's Corner Hot Dogs (Main Street, U.S.A.)",
-        when: 'Mon 11:00 AM–4:15 PM • Magic Kingdom',
-        detail: 'Shareable hot dogs & fries right before Popcorn Refill #2 & Starbucks #3.'
-      },
-      {
-        id: 'meal-leshalles',
-        spot: 'Les Halles Boulangerie-Patisserie (French Bakery)',
-        when: 'Mon 4:45–6:15 PM • EPCOT',
-        detail: 'Baguette sandwiches, croissants, quiche & pastries before 6:30 PM Candlelight Processional.'
+        key: 'butterbeer',
+        title: 'Frozen Butterbeers',
+        subtitle: 'Diagon Alley / Fountain of Fair Fortune / Leaky Cauldron (Sat Dec 26)',
+        targetLabel: 'Wizarding World',
+        emoji: '🍺',
+        featured: false,
+        accent: 'text-amber-400'
       }
     ];
 
     // =========================================================================
-    // 4. STANDBY LINE ARCADE DATA (4 FAMILY GAMES)
+    // 5. STANDBY LINE ARCADE DATA (4 FAMILY GAMES)
     // =========================================================================
     const TRIVIA_QUESTIONS = [
       {
@@ -717,34 +725,22 @@
         fact: "Aloha Isle in Adventureland is the home of the classic Pineapple Dole Whip!"
       },
       {
+        q: "Where on Main Street, U.S.A. are we picking up Sarah's Mickey-Shaped Gingerbread Cookies?",
+        options: ["Cosmic Ray's", "Main Street Bakery & Confectionery", "Casey's Corner", "Pecos Bill"],
+        answer: 1,
+        fact: "Both Main Street Bakery and Main Street Confectionery stock the Mickey-shaped gingerbread cookies!"
+      },
+      {
         q: "In Diagon Alley, which dragon breathes real fire atop Gringotts Bank?",
         options: ["Hungarian Horntail", "Norwegian Ridgeback", "Ukrainian Ironbelly", "Swedish Short-Snout"],
         answer: 2,
-        fact: "A 60-foot Ukrainian Ironbelly sits on top of Gringotts Wizarding Bank and breathes fire!"
-      },
-      {
-        q: "What is the name of the glowing Pandora moon we will explore at dusk on Sunday?",
-        options: ["Endor", "Pandora — The World of Avatar", "Naboo", "Batuu"],
-        answer: 1,
-        fact: "Sunset on Dec 27 is at 5:36 PM—perfect timing to see Pandora's bioluminescent plants glow!"
+        fact: "A 60-foot Ukrainian Ironbelly perches atop Gringotts Wizarding Bank!"
       },
       {
         q: "Who is the celebrity narrator for our 6:30 PM Candlelight Processional at EPCOT on Dec 28?",
         options: ["Neil Patrick Harris", "Eva Longoria", "Josh Gad", "Brendan Fraser"],
         answer: 1,
-        fact: "Eva Longoria is narrating the Candlelight Processional at America Gardens Theatre!"
-      },
-      {
-        q: "Which Magic Kingdom coaster was inspired by Walt Disney's 1937 first full-length animated feature?",
-        options: ["Space Mountain", "Seven Dwarfs Mine Train", "Big Thunder Mountain", "TRON Lightcycle / Run"],
-        answer: 1,
-        fact: "Seven Dwarfs Mine Train features swaying mine carts and the famous cottage scene!"
-      },
-      {
-        q: "What is the name of the dark magic alley hidden inside Diagon Alley?",
-        options: ["Hogsmeade", "Knockturn Alley", "Spinners End", "Godric's Hollow"],
-        answer: 1,
-        fact: "Knockturn Alley is cool, dark, and filled with interactive Dark Arts wand windows!"
+        fact: "Eva Longoria is narrating the 6:30 PM Candlelight Processional at America Gardens Theatre!"
       },
       {
         q: "How many Walt Disney World theme parks are we conquering on Sunday, Dec 27?",
@@ -753,76 +749,28 @@
         fact: "AK → HS → EPCOT → AK at Dusk → Magic Kingdom—all 4 Disney parks in one epic day!"
       },
       {
-        q: "In Guardians of the Galaxy: Cosmic Rewind, what type of coaster launch sends you blasting into space?",
+        q: "In Guardians of the Galaxy: Cosmic Rewind, what type of launch sends you blasting into space?",
         options: ["Vertical Drop", "Reverse Launch", "Corkscrew Lift", "Water Splashdown"],
         answer: 1,
-        fact: "Cosmic Rewind features Disney's first-ever reverse coaster launch and rotating OmniCoaster vehicles!"
+        fact: "Cosmic Rewind features Disney's first-ever reverse coaster launch!"
       },
       {
-        q: "Which classic attraction sits inside the giant geodesic sphere at the front of EPCOT?",
-        options: ["Soarin'", "Spaceship Earth", "Living with the Land", "Test Track"],
-        answer: 1,
-        fact: "Spaceship Earth takes you through the history of human communication inside the 180-foot sphere!"
-      },
-      {
-        q: "Which Hollywood Studios coaster is now Starring The Muppets for our Monday rope drop?",
+        q: "Which Hollywood Studios coaster is Starring The Muppets for our Monday rope drop?",
         options: ["Slinky Dog Dash", "Rock 'n' Roller Coaster", "Tower of Terror", "Star Tours"],
         answer: 1,
         fact: "We're catching the 7:15 AM bus Monday to rope drop Rock 'n' Roller Coaster Starring The Muppets!"
       },
       {
-        q: "How many happy haunts live inside Magic Kingdom's Haunted Mansion?",
-        options: ["99", "500", "999", "1,000"],
-        answer: 2,
-        fact: "999 happy haunts—and there's always room for 1,000 (any volunteers?)."
-      },
-      {
-        q: "What is the name of EPCOT's nighttime fireworks spectacular at 9:15 PM on Monday?",
-        options: ["Harmonious", "Luminous The Symphony of Us", "IllumiNations", "Happily Ever After"],
-        answer: 1,
-        fact: "Luminous lights up World Showcase Lagoon with fireworks, fountains, lasers, and music!"
-      },
-      {
-        q: "In Living with the Land, what holiday overlay lights up the greenhouses at night?",
+        q: "What holiday overlay lights up Living with the Land at EPCOT after dark?",
         options: ["Festival of Lights", "Glimmering Greenhouses", "Winter Wonderland", "Tinsel Gardens"],
         answer: 1,
-        fact: "Glimmering Greenhouses decks out the plants and fish farms in sparkling Christmas lights!"
-      },
-      {
-        q: "Which Star Wars land is home to Star Wars: Rise of the Resistance?",
-        options: ["Tatooine", "Coruscant", "Black Spire Outpost on Batuu", "Hoth"],
-        answer: 2,
-        fact: "Star Wars: Galaxy's Edge is set in Black Spire Outpost on the planet Batuu!"
-      },
-      {
-        q: "What secret currency do wizards exchange at Gringotts Money Exchange in Diagon Alley?",
-        options: ["Muggle Dollars", "Galleons, Sickles & Knuts", "Gold Doubloons", "Chocolate Frogs"],
-        answer: 1,
-        fact: "You can actually exchange Muggle cash for Gringotts bank notes inside Diagon Alley!"
-      },
-      {
-        q: "Which Magic Kingdom fireworks show plays at 8:00 PM on Sunday night?",
-        options: ["Wishes", "Minnie's Wonderful Christmastime Fireworks", "Enchantment", "Fantasmic!"],
-        answer: 1,
-        fact: "Minnie's Wonderful Christmastime Fireworks fills the sky above Cinderella Castle with holiday carols!"
+        fact: "Glimmering Greenhouses decks out the greenhouses in sparkling Christmas lights!"
       },
       {
         q: "Which Disney transportation glides in the air between Hollywood Studios and EPCOT?",
         options: ["Disney Monorail", "Disney Skyliner", "Friendship Boat", "Minnie Van"],
         answer: 1,
         fact: "We ride the Disney Skyliner from Hollywood Studios via Caribbean Beach straight to EPCOT!"
-      },
-      {
-        q: "In Pirates of the Caribbean, what is the skeleton captain steering the ship in the storm?",
-        options: ["Davy Jones", "Captain Barbossa", "A Skeleton Helmsman", "Blackbeard"],
-        answer: 2,
-        fact: "Dead men tell no tales—especially the iconic skeleton at the ship's wheel!"
-      },
-      {
-        q: "Which pavilion in EPCOT serves our hot Fish & Chips on Sunday afternoon?",
-        options: ["France", "United Kingdom", "Norway", "Canada"],
-        answer: 1,
-        fact: "Yorkshire County Fish Shop in the UK Pavilion serves crispy Fish & Chips right on the lagoon!"
       },
       {
         q: "What flight number brings the Lopez family home from MCO to IAH on Tuesday, Dec 29?",
@@ -837,37 +785,91 @@
       "Matching Spirit Jerseys",
       "Wand Casting Spell",
       "Monorail Overhead",
-      "Mickey Pretzel",
-      "Glowing Pandora Plant",
-      "Cast Member Pin Lanyard",
       "Dole Whip Sighting",
-      "Frozen Butterbeer Mustache",
-      "Bubble Wand Cloud",
+      "Glowing Pandora Plant",
+      "Frozen Butterbeer",
       "Christmas Tree Photo",
-      "Skyliner Gondola",
-      "Mickey Ears with Bow",
-      "Popcorn Bucket Carry",
-      "Castle Spire View",
-      "Festive Holiday Sweater"
+      "Mickey Gingerbread"
     ];
 
     const WOULD_YOU_RATHER = [
       { a: "Rope drop Flight of Passage on a banshee", b: "Blast backward on Guardians: Cosmic Rewind" },
       { a: "Sip a Frozen Butterbeer in Diagon Alley", b: "Eat a Pineapple Dole Whip at Aloha Isle" },
       { a: "Walk Pandora's glowing trails at dusk", b: "Watch Minnie's Christmastime Fireworks at MK" },
-      { a: "Conquer all 4 Disney parks in 1 day", b: "Sleep in until 10:00 AM at All-Star Music" },
+      { a: "Sarah's Mickey Gingerbread Cookie on Main St", b: "Fresh croissants at Les Halles in France" },
       { a: "Cast spells in dark Knockturn Alley", b: "Battle Kylo Ren on Rise of the Resistance" },
-      { a: "Ride Space Mountain in total darkness", b: "Sway through Seven Dwarfs Mine Train" },
-      { a: "Fresh croissants at Les Halles in France", b: "Hot Fish & Chips in the UK Pavilion" },
-      { a: "Glide on the Disney Skyliner", b: "Ride the Express Monorail through EPCOT" },
-      { a: "Rock 'n' Roller Coaster Starring The Muppets", b: "Drop 13 stories on Tower of Terror" },
-      { a: "Glimmering Greenhouses Christmas lights", b: "Soarin' Around the World over the Taj Mahal" },
-      { a: "Casey's Corner hot dogs & fries", b: "Late-night Cosmic Ray's Starlight Cafe" },
-      { a: "Candlelight Processional choir & orchestra", b: "Luminous fireworks over World Showcase Lagoon" }
+      { a: "Rock 'n' Roller Coaster Starring The Muppets", b: "Sway through Seven Dwarfs Mine Train" }
     ];
 
     // =========================================================================
-    // 5. VAULT DATA (ZERO GOPRO REFERENCES)
+    // 6. HARRY POTTER / DIAGON ALLEY INTERACTIVE DATA
+    // =========================================================================
+    const WAND_PROFILES = {
+      Adam: {
+        wood: 'Oak & Holly',
+        core: 'Dragon Heartstring',
+        length: '13¼ inches',
+        flex: 'Unyielding',
+        spot: 'Gringotts Bank — Incendio (Dragon Fire)'
+      },
+      Sarah: {
+        wood: 'Vine & Rowan',
+        core: 'Phoenix Feather',
+        length: '11¾ inches',
+        flex: 'Surprisingly Swishy',
+        spot: 'Carkitt Market Fountain — Aguamenti'
+      },
+      Aden: {
+        wood: 'Elder & Ebony',
+        core: 'Thestral Tail Hair',
+        length: '13 inches',
+        flex: 'Rigid',
+        spot: 'Weasleys’ Wizard Wheezes — Descendo'
+      },
+      Brooklyn: {
+        wood: 'Cedar & Cherry',
+        core: 'Unicorn Hair',
+        length: '12¼ inches',
+        flex: 'Pliant',
+        spot: 'Scribbulus Window — Wingardium Leviosa'
+      },
+      Wesley: {
+        wood: 'Ash & Walnut',
+        core: 'Dragon Heartstring',
+        length: '12½ inches',
+        flex: 'Springy',
+        spot: 'Horizont Alley Sign — Meteolojinx'
+      },
+      Elijah: {
+        wood: 'Holly & Maple',
+        core: 'Phoenix Feather',
+        length: '10¾ inches',
+        flex: 'Supple',
+        spot: 'Trackleshanks Locksmith — Alohomora'
+      }
+    };
+
+    const DIAGON_SPELLS = [
+      { id: 'incendio', name: 'Incendio', icon: '🔥', spot: 'Gringotts Dragon' },
+      { id: 'leviosa', name: 'Wingardium Leviosa', icon: '🪶', spot: 'Scribbulus Quills' },
+      { id: 'meteolojinx', name: 'Meteolojinx', icon: '☔', spot: 'Horizont Umbrella' },
+      { id: 'aguamenti', name: 'Aguamenti', icon: '💧', spot: 'Mermaid Fountain' },
+      { id: 'descendo', name: 'Descendo', icon: '🚽', spot: 'Weasleys’ U-NO-POO' },
+      { id: 'alohomora', name: 'Alohomora', icon: '🗝️', spot: 'Trackleshanks Door' }
+    ];
+
+    const DIAGON_CHECKLIST = [
+      { id: 'hp-gringotts', title: 'Ride Harry Potter and the Escape from Gringotts', detail: 'Walk straight back to London & Diagon Alley at 10:15 AM Sat Dec 26.' },
+      { id: 'hp-butterbeer', title: 'Grab Frozen Butterbeers', detail: 'Fountain of Fair Fortune, The Hopping Pot, or Leaky Cauldron.' },
+      { id: 'hp-phone', title: 'Dial 62442 (MAGIC) in the Red London Phone Booth', detail: 'Outside King’s Cross Station in London waterfront — hear the Ministry of Magic!' },
+      { id: 'hp-kreacher', title: 'Spot Kreacher Peeking at 12 Grimmauld Place', detail: 'Watch the upstairs curtains on the London waterfront townhouse every few minutes.' },
+      { id: 'hp-goblin', title: 'Talk to the Gringotts Goblin Banker', detail: 'Inside Gringotts Money Exchange in Carkitt Market — ask him if he’s a house-elf!' },
+      { id: 'hp-wands', title: 'Cast Interactive Wand Medallion Spells', detail: 'Horizont Alley Umbrella (Meteolojinx), Scribbulus (Wingardium Leviosa), Weasleys’ (Descendo) & Mermaid Fountain (Aguamenti).' },
+      { id: 'hp-knockturn', title: 'Explore Dark Knockturn Alley & Borgin and Burkes', detail: 'Cast spells on the Moving Skeleton & Chimney Sweep windows inside the cool dark alley.' }
+    ];
+
+    // =========================================================================
+    // 7. VAULT DATA (ZERO GOPRO REFERENCES)
     // =========================================================================
     const BATTERY_CHECKLIST = [
       {
@@ -892,17 +894,12 @@
       },
       {
         id: 'bat-mb',
-        title: "MagicBands for Adam & Sarah; kids use MDE app",
-        detail: 'Adam & Sarah tap in with MagicBands; Aden, Brooklyn, Wesley & Elijah check wait times and tap in via the My Disney Experience app on their phones.'
+        title: 'MagicBands for Adam & Sarah; kids use MDE app on their phones',
+        detail: 'Adam & Sarah tap in with MagicBands; Aden, Brooklyn, Wesley & Elijah check wait times and tap in via My Disney Experience on their phones.'
       }
     ];
 
     const LOGISTICS_CARDS = [
-      {
-        title: 'Party Roster (All 6 Linked Profiles)',
-        detail: 'Adam, Sarah, Aden, Brooklyn, Wesley, Elijah — MagicBands for Adam & Sarah; MDE app on Aden, Brooklyn, Wesley & Elijah’s phones.',
-        copy: 'Lopez Family (6): Adam, Sarah, Aden, Brooklyn, Wesley, Elijah'
-      },
       {
         title: 'Pre-Trip Alert: Sat, Dec 19 @ 5:55 AM CT',
         detail: '6:00 AM CT (7:00 AM ET) drop — Book Guardians of the Galaxy: Cosmic Rewind LL Single Pass for Mon, Dec 28 (5:15–6:15 PM or 7:30–8:30 PM) for all 6 profiles.',
@@ -910,12 +907,12 @@
       },
       {
         title: "Resort: Disney's All-Star Music Resort",
-        detail: 'Dec 26–29 • Two Connecting (Joined) Rooms • Direct-to-Room check-in + 30-min Early Entry + Free Disney Buses.',
-        copy: "Disney's All-Star Music Resort (Dec 26–29) — Two Connecting (Joined) Rooms, Direct-to-Room Check-In"
+        detail: 'Dec 26–29 • Two Connecting Rooms (Joined) • Direct-to-Room online check-in + 30-min Early Entry + Free Disney Buses.',
+        copy: "Disney's All-Star Music Resort (Dec 26–29) — Two Connecting Rooms (Joined), Direct-to-Room Check-In"
       },
       {
         title: 'Transit: Turo Caravan, Flight 1417 & IAH Valet',
-        detail: 'Turo Dodge Grand Caravan (pick up ~9:15 AM Sat Dec 26; gas near MCO & return by 8:30 AM Tue Dec 29) • Frontier Flight 1417 (10:15 AM–12:11 PM MCO→IAH Terminal A) • Pick up vehicle at Terminal A Valet before 1:00 PM.',
+        detail: 'Turo Dodge Grand Caravan (pick up ~9:15 AM Sat Dec 26; top off gas near MCO & return by 8:30 AM Tue Dec 29) • Frontier Flight 1417 (10:15 AM–12:11 PM MCO→IAH Terminal A) • Valet pickup before 1:00 PM.',
         copy: 'Turo Dodge Grand Caravan (Return 8:30 AM Tue Dec 29) | Frontier Flight 1417 (10:15 AM-12:11 PM MCO->IAH Terminal A) | Valet pickup before 1:00 PM'
       },
       {
@@ -926,9 +923,9 @@
     ];
 
     // =========================================================================
-    // LOCALSTORAGE STATE & PERSISTENCE
+    // SAFE LOCALSTORAGE STATE & PERSISTENCE
     // =========================================================================
-    const STORAGE_KEY = 'lopez_orlando_26_arcade_v5';
+    const STORAGE_KEY = 'lopez_orlando_26_holiday_v8';
 
     let state = {
       activeTab: 'plan',
@@ -937,14 +934,14 @@
       snowOn: true,
       itineraryDone: {},
       ridesDone: {},
-      mealsDone: {},
       batteryDone: {},
+      diagonDone: {},
       snacks: {
-        gingerbread: 0,
         dolewhips: 0,
-        butterbeer: 0,
+        gingerbread: 0,
         popcorn: 0,
-        starbucks: 0
+        starbucks: 0,
+        butterbeer: 0
       },
       trivia: {
         qIndex: 0,
@@ -952,13 +949,23 @@
         activePlayer: 'Adam',
         scores: { Adam: 0, Sarah: 0, Aden: 0, Brooklyn: 0, Wesley: 0, Elijah: 0 }
       },
-      bingo: Array(16).fill(false),
+      bingo: Array(9).fill(false),
       wyrIndex: 0,
       wyrVotes: {},
       snitch: {
         highScore: 0,
         champion: 'None yet',
         activePlayer: 'Adam'
+      },
+      fireworks: {
+        launched: 0,
+        mickeyBurstMode: true,
+        soundOn: false
+      },
+      potter: {
+        spellsCast: 0,
+        selectedWizard: 'Adam',
+        usdAmount: 50
       }
     };
 
@@ -976,14 +983,16 @@
               ...(parsed.trivia || {}),
               scores: { ...state.trivia.scores, ...((parsed.trivia && parsed.trivia.scores) || {}) }
             },
-            snitch: { ...state.snitch, ...(parsed.snitch || {}) }
+            snitch: { ...state.snitch, ...(parsed.snitch || {}) },
+            fireworks: { ...state.fireworks, ...(parsed.fireworks || {}) },
+            potter: { ...state.potter, ...(parsed.potter || {}) }
           };
-          if (!Array.isArray(state.bingo) || state.bingo.length !== 16) {
-            state.bingo = Array(16).fill(false);
+          if (!Array.isArray(state.bingo) || state.bingo.length !== 9) {
+            state.bingo = Array(9).fill(false);
           }
         }
       } catch (e) {
-        console.warn('Storage read error:', e);
+        console.warn('Storage read skipped:', e);
       }
     }
 
@@ -991,7 +1000,7 @@
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
       } catch (e) {
-        console.warn('Storage write error:', e);
+        console.warn('Storage write skipped:', e);
       }
     }
 
@@ -1002,6 +1011,7 @@
 
     function initSnow() {
       const canvas = document.getElementById('snow-canvas');
+      if (!canvas) return;
       const ctx = canvas.getContext('2d');
 
       function resize() {
@@ -1049,10 +1059,10 @@
       const btn = document.getElementById('snow-btn');
       if (!label || !btn) return;
       if (state.snowOn) {
-        label.textContent = 'Snow On';
+        label.textContent = 'On';
         btn.classList.remove('opacity-65');
       } else {
-        label.textContent = 'Snow Off';
+        label.textContent = 'Off';
         btn.classList.add('opacity-65');
       }
     }
@@ -1071,6 +1081,7 @@
     function showToast(msg) {
       const el = document.getElementById('toast');
       const txt = document.getElementById('toast-msg');
+      if (!el || !txt) return;
       txt.textContent = msg;
       el.classList.remove('opacity-0', 'translate-y-2');
       el.classList.add('opacity-100', 'translate-y-0');
@@ -1104,7 +1115,7 @@
       const descEl = document.getElementById('modal-desc');
       if (type === 'bingo') {
         titleEl.textContent = 'Reset Scavenger Bingo?';
-        descEl.textContent = 'This clears all 16 Bingo squares so you can start a new round in line.';
+        descEl.textContent = 'This clears all 9 Bingo squares so you can start a new round in line.';
       } else if (type === 'trivia') {
         titleEl.textContent = 'Reset Trivia Scores?';
         descEl.textContent = 'This resets scores for Adam, Sarah, Aden, Brooklyn, Wesley & Elijah back to 0.';
@@ -1126,7 +1137,7 @@
 
     function confirmModalAction() {
       if (pendingModalAction === 'bingo') {
-        state.bingo = Array(16).fill(false);
+        state.bingo = Array(9).fill(false);
         showToast('Bingo board cleared');
       } else if (pendingModalAction === 'trivia') {
         state.trivia.scores = { Adam: 0, Sarah: 0, Aden: 0, Brooklyn: 0, Wesley: 0, Elijah: 0 };
@@ -1149,20 +1160,33 @@
       if (snitchRunning && tab !== 'games') {
         stopSnitchGame(false);
       }
+      if (fireworksAnimId && tab !== 'fireworks') {
+        cancelAnimationFrame(fireworksAnimId);
+        fireworksAnimId = null;
+      }
+      if (diagonAnimId && tab !== 'potter') {
+        cancelAnimationFrame(diagonAnimId);
+        diagonAnimId = null;
+      }
       state.activeTab = tab;
       saveState();
-      ['plan', 'rides', 'snacks', 'games', 'vault'].forEach(t => {
+      ['plan', 'rides', 'snacks', 'fireworks', 'potter', 'games', 'vault'].forEach(t => {
         const btn = document.getElementById(`tab-${t}`);
         if (!btn) return;
         if (t === tab) {
           btn.classList.remove('text-slate-400');
-          btn.classList.add('text-amber-300');
+          btn.classList.add('text-amber-300', 'bg-red-950/70', 'border', 'border-emerald-400/35');
         } else {
-          btn.classList.remove('text-amber-300');
+          btn.classList.remove('text-amber-300', 'bg-red-950/70', 'border', 'border-emerald-400/35');
           btn.classList.add('text-slate-400');
         }
       });
       render();
+      if (tab === 'fireworks') {
+        initFireworksShow();
+      } else if (tab === 'potter') {
+        initDiagonAlleyStage();
+      }
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
@@ -1193,14 +1217,14 @@
       render();
     }
 
-    function toggleMeal(id) {
-      state.mealsDone[id] = !state.mealsDone[id];
+    function toggleBattery(id) {
+      state.batteryDone[id] = !state.batteryDone[id];
       saveState();
       render();
     }
 
-    function toggleBattery(id) {
-      state.batteryDone[id] = !state.batteryDone[id];
+    function toggleDiagonCheck(id) {
+      state.diagonDone[id] = !state.diagonDone[id];
       saveState();
       render();
     }
@@ -1212,7 +1236,7 @@
     }
 
     // =========================================================================
-    // GAME CONTROLLERS (TRIVIA, BINGO, WOULD YOU RATHER, SNITCH CATCHER)
+    // GAME CONTROLLERS (TRIVIA, 3x3 BINGO, WOULD YOU RATHER, SNITCH CATCHER)
     // =========================================================================
     function setTriviaPlayer(name) {
       state.trivia.activePlayer = name;
@@ -1242,9 +1266,9 @@
 
     function checkBingoWin(board) {
       const lines = [
-        [0,1,2,3], [4,5,6,7], [8,9,10,11], [12,13,14,15],
-        [0,4,8,12], [1,5,9,13], [2,6,10,14], [3,7,11,15],
-        [0,5,10,15], [3,6,9,12]
+        [0, 1, 2], [3, 4, 5], [6, 7, 8],
+        [0, 3, 6], [1, 4, 7], [2, 5, 8],
+        [0, 4, 8], [2, 4, 6]
       ];
       return lines.filter(line => line.every(idx => board[idx])).length;
     }
@@ -1274,7 +1298,6 @@
       render();
     }
 
-    // Mini-Game 4: Catch the Golden Snitch & Holiday Mickey (15s Reflex Arena)
     let snitchRunning = false;
     let snitchScore = 0;
     let snitchTimeLeft = 15.0;
@@ -1329,7 +1352,7 @@
       btn.style.left = `${snitchPos.x}%`;
       btn.style.top = `${snitchPos.y}%`;
       btn.innerHTML = snitchPos.isMickey
-        ? `<div class="w-12 h-12 rounded-full bg-gradient-to-br from-red-500 to-amber-400 border-2 border-white flex flex-col items-center justify-center shadow-lg shadow-amber-400/50">
+        ? `<div class="w-12 h-12 rounded-full bg-gradient-to-br from-red-600 to-amber-400 border-2 border-white flex flex-col items-center justify-center shadow-lg shadow-amber-400/50">
              <span class="text-base leading-none">🎄</span>
              <span class="text-[8px] font-black text-slate-950">+2</span>
            </div>`
@@ -1358,7 +1381,7 @@
           state.snitch.highScore = snitchScore;
           state.snitch.champion = player;
           saveState();
-          showToast(`🏆 New Family Record: ${player} (${snitchScore} pts)!`);
+          showToast(`🏆 New Record: ${player} (${snitchScore} pts)!`);
         } else {
           showToast(`${player} scored ${snitchScore} pts!`);
         }
@@ -1367,27 +1390,970 @@
     }
 
     // =========================================================================
-    // HIDDEN MICKEY ORNAMENT DIVIDER HELPER
+    // MICKEY ORNAMENT HELPERS
     // =========================================================================
+    function mickeySvgHtml(colorClass = 'text-red-400', sizeClass = 'w-3.5 h-3.5') {
+      return `
+        <svg class="${sizeClass} ${colorClass} shrink-0" viewBox="0 0 24 24" fill="currentColor">
+          <circle cx="6.2" cy="6.5" r="4.2"/>
+          <circle cx="17.8" cy="6.5" r="4.2"/>
+          <circle cx="12" cy="14.2" r="6.8"/>
+        </svg>
+      `;
+    }
+
     function mickeyDividerHtml(label) {
       return `
-        <div class="flex items-center gap-2.5 my-1">
-          <div class="h-px flex-1 bg-gradient-to-r from-transparent via-amber-300/35 to-amber-300/35"></div>
+        <div class="flex items-center gap-2 my-1">
+          <div class="h-px flex-1 bg-gradient-to-r from-transparent via-red-400/60 to-emerald-400/60"></div>
           <div class="inline-flex items-center gap-1.5 text-[10px] font-extrabold uppercase tracking-widest text-amber-300">
-            <svg class="w-3 h-3 text-red-400" viewBox="0 0 24 24" fill="currentColor">
-              <circle cx="6.2" cy="6.5" r="4.2"/>
-              <circle cx="17.8" cy="6.5" r="4.2"/>
-              <circle cx="12" cy="14.2" r="6.8"/>
-            </svg>
+            ${mickeySvgHtml('text-red-400', 'w-3.5 h-3.5')}
             <span>${label}</span>
+            ${mickeySvgHtml('text-emerald-400', 'w-3.5 h-3.5')}
           </div>
-          <div class="h-px flex-1 bg-gradient-to-l from-transparent via-amber-300/35 to-amber-300/35"></div>
+          <div class="h-px flex-1 bg-gradient-to-l from-transparent via-red-400/60 to-emerald-400/60"></div>
         </div>
       `;
     }
 
     // =========================================================================
-    // RENDER TAB 1: PLAN (ITINERARY)
+    // INTERACTIVE SPACESHIP EARTH FIREWORKS SHOW (CANVAS + WEB AUDIO SYNTH)
+    // =========================================================================
+    let fireworksAnimId = null;
+    let fwRockets = [];
+    let fwParticles = [];
+    let fwStars = [];
+    let fwMonorailX = -120;
+    let fwAudioCtx = null;
+
+    function playFireworkSound(type) {
+      if (!state.fireworks.soundOn) return;
+      try {
+        if (!fwAudioCtx) {
+          const AudioContext = window.AudioContext || window.webkitAudioContext;
+          fwAudioCtx = new AudioContext();
+        }
+        if (fwAudioCtx.state === 'suspended') {
+          fwAudioCtx.resume();
+        }
+        const now = fwAudioCtx.currentTime;
+        if (type === 'launch') {
+          const osc = fwAudioCtx.createOscillator();
+          const gain = fwAudioCtx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(240, now);
+          osc.frequency.exponentialRampToValueAtTime(760, now + 0.35);
+          gain.gain.setValueAtTime(0.035, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.36);
+          osc.connect(gain);
+          gain.connect(fwAudioCtx.destination);
+          osc.start(now);
+          osc.stop(now + 0.37);
+        } else {
+          const osc = fwAudioCtx.createOscillator();
+          const gain = fwAudioCtx.createGain();
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(115, now);
+          osc.frequency.exponentialRampToValueAtTime(28, now + 0.42);
+          gain.gain.setValueAtTime(0.12, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.44);
+          osc.connect(gain);
+          gain.connect(fwAudioCtx.destination);
+          osc.start(now);
+          osc.stop(now + 0.45);
+        }
+      } catch (e) {
+        // Ignore browser audio restrictions gracefully
+      }
+    }
+
+    function toggleFireworkSound() {
+      state.fireworks.soundOn = !state.fireworks.soundOn;
+      saveState();
+      render();
+      if (state.activeTab === 'fireworks') initFireworksShow();
+      showToast(state.fireworks.soundOn ? '🔊 Firework sound effects ON' : '🔇 Firework sound muted');
+    }
+
+    function toggleMickeyBurstMode() {
+      state.fireworks.mickeyBurstMode = !state.fireworks.mickeyBurstMode;
+      saveState();
+      render();
+      if (state.activeTab === 'fireworks') initFireworksShow();
+      showToast(state.fireworks.mickeyBurstMode ? '🐭 Mickey Bursts: On!' : '✨ Mickey Bursts: Off');
+    }
+
+    function launchFireworkTo(targetX, targetY, canvasW, canvasH, forceMickey = false) {
+      const startX = canvasW * (0.2 + Math.random() * 0.6);
+      const startY = canvasH - 22;
+      const palette = [
+        ['#dc2626', '#fca5a5', '#facc15'],
+        ['#16a34a', '#6ee7b7', '#fde68a'],
+        ['#dc2626', '#16a34a', '#ffffff'],
+        ['#facc15', '#fde047', '#38bdf8']
+      ];
+      const colors = palette[Math.floor(Math.random() * palette.length)];
+      const isMickey = forceMickey || (state.fireworks.mickeyBurstMode && Math.random() < 0.55);
+
+      fwRockets.push({
+        x: startX,
+        y: startY,
+        tx: targetX,
+        ty: targetY,
+        vx: (targetX - startX) / 26,
+        vy: (targetY - startY) / 26,
+        steps: 26,
+        colors,
+        isMickey,
+        trail: []
+      });
+
+      state.fireworks.launched = (state.fireworks.launched || 0) + 1;
+      const countEl = document.getElementById('fw-launched-count');
+      if (countEl) countEl.textContent = state.fireworks.launched;
+      saveState();
+      playFireworkSound('launch');
+    }
+
+    function explodeFirework(rocket) {
+      playFireworkSound('boom');
+      const { tx, ty, colors, isMickey } = rocket;
+
+      if (isMickey) {
+        const rings = [
+          { cx: tx, cy: ty + 6, r: 24, count: 34 },
+          { cx: tx - 21, cy: ty - 16, r: 14, count: 22 },
+          { cx: tx + 21, cy: ty - 16, r: 14, count: 22 }
+        ];
+        rings.forEach((ring, rIdx) => {
+          const ringColor = colors[rIdx % colors.length];
+          for (let i = 0; i < ring.count; i++) {
+            const angle = (Math.PI * 2 * i) / ring.count;
+            const speed = ring.r * 0.085;
+            fwParticles.push({
+              x: ring.cx,
+              y: ring.cy,
+              vx: Math.cos(angle) * speed + (Math.random() - 0.5) * 0.35,
+              vy: Math.sin(angle) * speed + (Math.random() - 0.5) * 0.35,
+              alpha: 1,
+              decay: 0.014 + Math.random() * 0.006,
+              color: ringColor,
+              size: 2.6,
+              gravity: 0.025
+            });
+          }
+        });
+      } else {
+        const count = 56;
+        for (let i = 0; i < count; i++) {
+          const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.12;
+          const speed = 1.4 + Math.random() * 3.4;
+          fwParticles.push({
+            x: tx,
+            y: ty,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed,
+            alpha: 1,
+            decay: 0.015 + Math.random() * 0.01,
+            color: colors[i % colors.length],
+            size: 2.3 + Math.random() * 1.2,
+            gravity: 0.045
+          });
+        }
+      }
+    }
+
+    function triggerGrandFinale() {
+      const canvas = document.getElementById('spaceship-earth-canvas');
+      if (!canvas) return;
+      const w = canvas.clientWidth || 340;
+      const h = canvas.clientHeight || 365;
+      const shots = [
+        { x: w * 0.22, y: h * 0.22, m: true, delay: 0 },
+        { x: w * 0.78, y: h * 0.20, m: true, delay: 160 },
+        { x: w * 0.50, y: h * 0.15, m: true, delay: 320 },
+        { x: w * 0.34, y: h * 0.30, m: false, delay: 480 },
+        { x: w * 0.66, y: h * 0.28, m: false, delay: 620 },
+        { x: w * 0.50, y: h * 0.18, m: true, delay: 800 }
+      ];
+      shots.forEach(s => {
+        setTimeout(() => {
+          if (state.activeTab === 'fireworks') {
+            launchFireworkTo(s.x, s.y, w, h, s.m);
+          }
+        }, s.delay);
+      });
+      showToast('🎆 Holiday Grand Finale!');
+    }
+
+    function drawSpaceshipEarthScene(ctx, w, h, tick) {
+      const sky = ctx.createLinearGradient(0, 0, 0, h);
+      sky.addColorStop(0, '#040818');
+      sky.addColorStop(0.62, '#0d1938');
+      sky.addColorStop(0.88, '#1b1636');
+      sky.addColorStop(1, '#081226');
+      ctx.fillStyle = sky;
+      ctx.fillRect(0, 0, w, h);
+
+      fwStars.forEach(st => {
+        const tw = 0.35 + 0.65 * Math.abs(Math.sin(tick * 0.03 + st.phase));
+        ctx.fillStyle = `rgba(255, 250, 230, ${tw})`;
+        ctx.beginPath();
+        ctx.arc(st.x * w, st.y * (h * 0.68), st.r, 0, Math.PI * 2);
+        ctx.fill();
+      });
+
+      const cx = w * 0.5;
+      const baseLine = h - 22;
+      const radius = Math.min(w * 0.26, h * 0.25);
+      const sphereY = baseLine - radius - 28;
+
+      const beaconColors = ['rgba(220, 38, 38, 0.30)', 'rgba(22, 163, 74, 0.30)', 'rgba(250, 204, 21, 0.28)'];
+      const activeBeacon = beaconColors[Math.floor(tick / 90) % beaconColors.length];
+      const aura = ctx.createRadialGradient(cx, sphereY, radius * 0.2, cx, sphereY, radius * 1.75);
+      aura.addColorStop(0, activeBeacon);
+      aura.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.fillStyle = aura;
+      ctx.beginPath();
+      ctx.arc(cx, sphereY, radius * 1.75, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Support Legs of Spaceship Earth
+      ctx.strokeStyle = '#334155';
+      ctx.lineWidth = 5;
+      ctx.beginPath();
+      ctx.moveTo(cx - radius * 0.48, sphereY + radius * 0.72);
+      ctx.lineTo(cx - radius * 0.68, baseLine);
+      ctx.moveTo(cx + radius * 0.48, sphereY + radius * 0.72);
+      ctx.lineTo(cx + radius * 0.68, baseLine);
+      ctx.moveTo(cx - radius * 0.20, sphereY + radius * 0.90);
+      ctx.lineTo(cx - radius * 0.28, baseLine);
+      ctx.moveTo(cx + radius * 0.20, sphereY + radius * 0.90);
+      ctx.lineTo(cx + radius * 0.28, baseLine);
+      ctx.stroke();
+
+      // Geodesic Sphere Body
+      ctx.save();
+      ctx.beginPath();
+      ctx.arc(cx, sphereY, radius, 0, Math.PI * 2);
+      ctx.clip();
+
+      const sphereGrad = ctx.createRadialGradient(cx - radius * 0.28, sphereY - radius * 0.28, radius * 0.1, cx, sphereY, radius);
+      sphereGrad.addColorStop(0, '#cbd5e1');
+      sphereGrad.addColorStop(0.55, '#64748b');
+      sphereGrad.addColorStop(1, '#1e293b');
+      ctx.fillStyle = sphereGrad;
+      ctx.fillRect(cx - radius, sphereY - radius, radius * 2, radius * 2);
+
+      const rows = 7;
+      const cols = 9;
+      const stepY = (radius * 2) / rows;
+      const stepX = (radius * 2) / cols;
+      for (let r = 0; r <= rows; r++) {
+        const y = sphereY - radius + r * stepY;
+        const offset = (r % 2) * (stepX * 0.5);
+        for (let c = -1; c <= cols + 1; c++) {
+          const x = cx - radius + c * stepX + offset;
+          ctx.strokeStyle = 'rgba(15, 23, 42, 0.48)';
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.moveTo(x, y);
+          ctx.lineTo(x + stepX * 0.5, y + stepY);
+          ctx.lineTo(x - stepX * 0.5, y + stepY);
+          ctx.closePath();
+          ctx.stroke();
+
+          const lightType = (r + c + Math.floor(tick / 35)) % 4;
+          if (lightType === 0) ctx.fillStyle = 'rgba(220, 38, 38, 0.88)';
+          else if (lightType === 1) ctx.fillStyle = 'rgba(22, 163, 74, 0.88)';
+          else if (lightType === 2) ctx.fillStyle = 'rgba(250, 204, 21, 0.90)';
+          else ctx.fillStyle = 'rgba(248, 250, 252, 0.55)';
+          ctx.beginPath();
+          ctx.arc(x, y, 1.7, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      }
+      ctx.restore();
+
+      ctx.strokeStyle = 'rgba(253, 230, 138, 0.48)';
+      ctx.lineWidth = 1.4;
+      ctx.beginPath();
+      ctx.arc(cx, sphereY, radius, 0, Math.PI * 2);
+      ctx.stroke();
+
+      // Holiday Pine Trees Flanking Spaceship Earth
+      const treePositions = [w * 0.12, w * 0.22, w * 0.78, w * 0.88];
+      treePositions.forEach((tx, idx) => {
+        const th = idx % 2 === 0 ? 34 : 26;
+        ctx.fillStyle = '#14532d';
+        ctx.beginPath();
+        ctx.moveTo(tx, baseLine - th);
+        ctx.lineTo(tx - 11, baseLine);
+        ctx.lineTo(tx + 11, baseLine);
+        ctx.closePath();
+        ctx.fill();
+
+        ctx.fillStyle = (idx + Math.floor(tick / 25)) % 2 === 0 ? '#dc2626' : '#facc15';
+        ctx.beginPath();
+        ctx.arc(tx - 3, baseLine - th * 0.42, 1.8, 0, Math.PI * 2);
+        ctx.arc(tx + 3, baseLine - th * 0.25, 1.8, 0, Math.PI * 2);
+        ctx.fill();
+      });
+
+      // Elevated Monorail Beam & Gliding Monorail Silhouette
+      const railY = baseLine - 8;
+      ctx.strokeStyle = '#475569';
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      ctx.moveTo(0, railY);
+      ctx.lineTo(w, railY);
+      ctx.stroke();
+
+      fwMonorailX += 1.1;
+      if (fwMonorailX > w + 90) fwMonorailX = -90;
+      ctx.fillStyle = '#f8fafc';
+      ctx.beginPath();
+      ctx.roundRect(fwMonorailX, railY - 6, 68, 5, 2.5);
+      ctx.fill();
+      ctx.fillStyle = '#dc2626';
+      ctx.fillRect(fwMonorailX + 8, railY - 4.5, 52, 1.8);
+
+      // Ground Promenade Bar
+      ctx.fillStyle = '#090d1e';
+      ctx.fillRect(0, baseLine, w, h - baseLine);
+      ctx.strokeStyle = 'rgba(250, 204, 21, 0.35)';
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(0, baseLine);
+      ctx.lineTo(w, baseLine);
+      ctx.stroke();
+    }
+
+    function initFireworksShow() {
+      const canvas = document.getElementById('spaceship-earth-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+
+      function resizeFw() {
+        if (!canvas.parentElement) return;
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const w = canvas.parentElement.clientWidth;
+        const h = 365;
+        canvas.width = w * dpr;
+        canvas.height = h * dpr;
+        canvas.style.height = `${h}px`;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+      resizeFw();
+
+      if (!fwStars.length) {
+        fwStars = Array.from({ length: 45 }, () => ({
+          x: Math.random(),
+          y: Math.random(),
+          r: Math.random() * 1.4 + 0.5,
+          phase: Math.random() * Math.PI * 2
+        }));
+      }
+
+      let lastDragLaunch = 0;
+      const handleLaunchPointer = (clientX, clientY, isDrag) => {
+        const now = Date.now();
+        if (isDrag && now - lastDragLaunch < 170) return;
+        lastDragLaunch = now;
+        const rect = canvas.getBoundingClientRect();
+        const x = Math.max(24, Math.min(rect.width - 24, clientX - rect.left));
+        const y = Math.max(24, Math.min(rect.height - 65, clientY - rect.top));
+        launchFireworkTo(x, y, rect.width, rect.height, false);
+      };
+
+      canvas.onpointerdown = (e) => {
+        e.preventDefault();
+        handleLaunchPointer(e.clientX, e.clientY, false);
+      };
+      canvas.onpointermove = (e) => {
+        if (e.buttons > 0 || e.pointerType === 'touch') {
+          handleLaunchPointer(e.clientX, e.clientY, true);
+        }
+      };
+
+      if (fwRockets.length === 0 && fwParticles.length === 0) {
+        const w = canvas.parentElement.clientWidth || 340;
+        launchFireworkTo(w * 0.5, 95, w, 365, true);
+      }
+
+      if (fireworksAnimId) cancelAnimationFrame(fireworksAnimId);
+      let tick = 0;
+
+      function frame() {
+        if (state.activeTab !== 'fireworks') return;
+        tick++;
+        const w = canvas.parentElement ? canvas.parentElement.clientWidth : 340;
+        const h = 365;
+
+        drawSpaceshipEarthScene(ctx, w, h, tick);
+
+        for (let i = fwRockets.length - 1; i >= 0; i--) {
+          const r = fwRockets[i];
+          r.trail.push({ x: r.x, y: r.y });
+          if (r.trail.length > 7) r.trail.shift();
+
+          r.x += r.vx;
+          r.y += r.vy;
+          r.steps--;
+
+          for (let t = 0; t < r.trail.length; t++) {
+            const pt = r.trail[t];
+            ctx.fillStyle = `rgba(253, 224, 71, ${(t + 1) / r.trail.length * 0.7})`;
+            ctx.beginPath();
+            ctx.arc(pt.x, pt.y, 1.8, 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          ctx.fillStyle = '#ffffff';
+          ctx.beginPath();
+          ctx.arc(r.x, r.y, 2.5, 0, Math.PI * 2);
+          ctx.fill();
+
+          if (r.steps <= 0) {
+            explodeFirework(r);
+            fwRockets.splice(i, 1);
+          }
+        }
+
+        for (let i = fwParticles.length - 1; i >= 0; i--) {
+          const p = fwParticles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += p.gravity;
+          p.vx *= 0.985;
+          p.alpha -= p.decay;
+
+          if (p.alpha <= 0) {
+            fwParticles.splice(i, 1);
+            continue;
+          }
+
+          ctx.save();
+          ctx.globalAlpha = Math.max(0, p.alpha);
+          ctx.fillStyle = p.color;
+          ctx.shadowBlur = 8;
+          ctx.shadowColor = p.color;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.restore();
+        }
+
+        fireworksAnimId = requestAnimationFrame(frame);
+      }
+      frame();
+    }
+
+    // =========================================================================
+    // INTERACTIVE HARRY POTTER / DIAGON ALLEY WIZARD STAGE (CANVAS + SPELLS)
+    // =========================================================================
+    let diagonAnimId = null;
+    let wandTrail = [];
+    let spellEffects = [];
+    let activeSpellBanner = '';
+    let activeSpellBannerTimer = 0;
+
+    function playWizardChime(spellId) {
+      if (!state.fireworks.soundOn) return;
+      try {
+        if (!fwAudioCtx) {
+          const AudioContext = window.AudioContext || window.webkitAudioContext;
+          fwAudioCtx = new AudioContext();
+        }
+        if (fwAudioCtx.state === 'suspended') {
+          fwAudioCtx.resume();
+        }
+        const now = fwAudioCtx.currentTime;
+        const notes = spellId === 'incendio' ? [220, 330, 440] : [523.25, 659.25, 783.99, 1046.5];
+        notes.forEach((freq, idx) => {
+          const osc = fwAudioCtx.createOscillator();
+          const gain = fwAudioCtx.createGain();
+          osc.type = spellId === 'incendio' ? 'sawtooth' : 'sine';
+          osc.frequency.setValueAtTime(freq, now + idx * 0.06);
+          gain.gain.setValueAtTime(0.045, now + idx * 0.06);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + idx * 0.06 + 0.35);
+          osc.connect(gain);
+          gain.connect(fwAudioCtx.destination);
+          osc.start(now + idx * 0.06);
+          osc.stop(now + idx * 0.06 + 0.36);
+        });
+      } catch (e) {
+        // Ignore audio restrictions silently
+      }
+    }
+
+    function selectWizard(name) {
+      state.potter.selectedWizard = name;
+      saveState();
+      render();
+      if (state.activeTab === 'potter') initDiagonAlleyStage();
+      const w = WAND_PROFILES[name];
+      if (w) {
+        spawnSpellEffect('alohomora', 170, 175);
+        showToast(`🪄 ${name}'s wand: ${w.wood} (${w.core})`);
+      }
+    }
+
+    function updateGalleonUsd(val) {
+      const num = Math.max(0, parseFloat(val) || 0);
+      state.potter.usdAmount = num;
+      saveState();
+      const outEl = document.getElementById('galleon-output');
+      if (outEl) {
+        outEl.innerHTML = formatGalleonBreakdown(num);
+      }
+    }
+
+    function formatGalleonBreakdown(usd) {
+      const totalKnuts = Math.round((usd / 6.75) * 493);
+      const galleons = Math.floor(totalKnuts / 493);
+      const remAfterG = totalKnuts % 493;
+      const sickles = Math.floor(remAfterG / 29);
+      const knuts = remAfterG % 29;
+      return `
+        <div class="grid grid-cols-3 gap-2 text-center pt-1">
+          <div class="p-2.5 rounded-2xl bg-slate-950/85 border border-amber-300/40">
+            <div class="text-lg font-extrabold text-amber-300">${galleons}</div>
+            <div class="text-[10px] font-extrabold uppercase tracking-wider text-amber-100">Galleons</div>
+          </div>
+          <div class="p-2.5 rounded-2xl bg-slate-950/85 border border-slate-400/35">
+            <div class="text-lg font-extrabold text-slate-200">${sickles}</div>
+            <div class="text-[10px] font-extrabold uppercase tracking-wider text-slate-300">Sickles</div>
+          </div>
+          <div class="p-2.5 rounded-2xl bg-slate-950/85 border border-amber-600/40">
+            <div class="text-lg font-extrabold text-amber-500">${knuts}</div>
+            <div class="text-[10px] font-extrabold uppercase tracking-wider text-amber-200">Knuts</div>
+          </div>
+        </div>
+      `;
+    }
+
+    function spawnSpellEffect(spellId, x, y) {
+      const canvas = document.getElementById('diagon-alley-canvas');
+      const w = canvas ? (canvas.parentElement.clientWidth || 340) : 340;
+      const h = 340;
+
+      const spellMeta = DIAGON_SPELLS.find(s => s.id === spellId);
+      activeSpellBanner = spellMeta ? `${spellMeta.icon} ${spellMeta.name}!` : '✨ Lumos Maxima!';
+      activeSpellBannerTimer = 110;
+
+      if (spellId === 'incendio') {
+        const dragonX = w * 0.50;
+        const dragonY = 82;
+        for (let i = 0; i < 65; i++) {
+          const spread = (Math.random() - 0.5) * 0.65;
+          const angle = Math.PI * 0.5 + spread;
+          const speed = 2.0 + Math.random() * 4.2;
+          spellEffects.push({
+            type: 'fire',
+            x: dragonX,
+            y: dragonY,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed,
+            size: 4 + Math.random() * 5,
+            alpha: 1,
+            decay: 0.02 + Math.random() * 0.012,
+            color: ['#ef4444', '#f97316', '#facc15'][i % 3]
+          });
+        }
+      } else if (spellId === 'leviosa') {
+        for (let i = 0; i < 18; i++) {
+          spellEffects.push({
+            type: 'feather',
+            x: w * 0.16 + (Math.random() - 0.5) * 60,
+            y: h - 55 - Math.random() * 40,
+            vx: (Math.random() - 0.5) * 0.6,
+            vy: -(0.7 + Math.random() * 1.1),
+            size: 6,
+            alpha: 1,
+            decay: 0.008,
+            phase: Math.random() * Math.PI * 2,
+            color: i % 2 === 0 ? '#fde68a' : '#ffffff'
+          });
+        }
+      } else if (spellId === 'meteolojinx') {
+        for (let i = 0; i < 55; i++) {
+          spellEffects.push({
+            type: 'rain',
+            x: w * 0.78 + (Math.random() - 0.5) * 52,
+            y: 125 + Math.random() * 35,
+            vx: (Math.random() - 0.5) * 0.4,
+            vy: 3.4 + Math.random() * 2.2,
+            size: 2.2,
+            alpha: 0.95,
+            decay: 0.016,
+            color: '#38bdf8'
+          });
+        }
+      } else if (spellId === 'aguamenti') {
+        for (let i = 0; i < 50; i++) {
+          const angle = -Math.PI * 0.5 + (Math.random() - 0.5) * 1.1;
+          const speed = 2.4 + Math.random() * 2.6;
+          spellEffects.push({
+            type: 'water',
+            x: w * 0.50,
+            y: h - 42,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed,
+            size: 2.6,
+            alpha: 1,
+            decay: 0.016,
+            color: i % 2 === 0 ? '#7dd3fc' : '#e0f2fe'
+          });
+        }
+      } else if (spellId === 'descendo') {
+        for (let i = 0; i < 48; i++) {
+          const ang = (Math.PI * 2 * i) / 48;
+          spellEffects.push({
+            type: 'swirl',
+            cx: w * 0.82,
+            cy: h - 85,
+            angle: ang,
+            radius: 4 + (i % 12) * 2.4,
+            alpha: 1,
+            decay: 0.014,
+            color: i % 2 === 0 ? '#f97316' : '#c084fc'
+          });
+        }
+      } else {
+        const bx = x || w * 0.22;
+        const by = y || h - 80;
+        for (let i = 0; i < 42; i++) {
+          const ang = (Math.PI * 2 * i) / 42;
+          const sp = 1.5 + Math.random() * 3.0;
+          spellEffects.push({
+            type: 'spark',
+            x: bx,
+            y: by,
+            vx: Math.cos(ang) * sp,
+            vy: Math.sin(ang) * sp,
+            size: 2.6,
+            alpha: 1,
+            decay: 0.018,
+            color: i % 2 === 0 ? '#facc15' : '#fef08a'
+          });
+        }
+      }
+    }
+
+    function castDiagonSpell(spellId) {
+      state.potter.spellsCast = (state.potter.spellsCast || 0) + 1;
+      saveState();
+      const countEl = document.getElementById('hp-spells-count');
+      if (countEl) countEl.textContent = state.potter.spellsCast;
+
+      spawnSpellEffect(spellId);
+      playWizardChime(spellId);
+    }
+
+    function castAllSpellsFinale() {
+      DIAGON_SPELLS.forEach((sp, idx) => {
+        setTimeout(() => {
+          if (state.activeTab === 'potter') {
+            castDiagonSpell(sp.id);
+          }
+        }, idx * 240);
+      });
+      showToast('⚡ Diagon Alley Grand Spell Finale!');
+    }
+
+    function drawDiagonAlleyScene(ctx, w, h, tick) {
+      const sky = ctx.createLinearGradient(0, 0, 0, h);
+      sky.addColorStop(0, '#09071a');
+      sky.addColorStop(0.58, '#1e1638');
+      sky.addColorStop(1, '#111827');
+      ctx.fillStyle = sky;
+      ctx.fillRect(0, 0, w, h);
+
+      fwStars.forEach(st => {
+        const tw = 0.3 + 0.7 * Math.abs(Math.sin(tick * 0.035 + st.phase));
+        ctx.fillStyle = `rgba(254, 240, 138, ${tw})`;
+        ctx.beginPath();
+        ctx.arc(st.x * w, st.y * (h * 0.55), st.r, 0, Math.PI * 2);
+        ctx.fill();
+      });
+
+      const baseLine = h - 24;
+      const cx = w * 0.50;
+
+      // Left Building: Ollivanders & Scribbulus
+      ctx.fillStyle = '#1e293b';
+      ctx.fillRect(w * 0.04, baseLine - 155, w * 0.25, 155);
+      ctx.fillStyle = '#0f172a';
+      ctx.beginPath();
+      ctx.moveTo(w * 0.03, baseLine - 155);
+      ctx.lineTo(w * 0.165, baseLine - 185);
+      ctx.lineTo(w * 0.30, baseLine - 155);
+      ctx.closePath();
+      ctx.fill();
+      ctx.fillStyle = 'rgba(251, 191, 36, 0.78)';
+      ctx.fillRect(w * 0.08, baseLine - 75, w * 0.17, 45);
+      ctx.fillRect(w * 0.10, baseLine - 130, w * 0.13, 30);
+
+      // Right Building: Weasleys' Wizard Wheezes
+      ctx.fillStyle = '#7c2d12';
+      ctx.fillRect(w * 0.71, baseLine - 165, w * 0.25, 165);
+      ctx.fillStyle = '#dc2626';
+      ctx.beginPath();
+      ctx.moveTo(w * 0.70, baseLine - 165);
+      ctx.lineTo(w * 0.835, baseLine - 196);
+      ctx.lineTo(w * 0.97, baseLine - 165);
+      ctx.closePath();
+      ctx.fill();
+      ctx.fillStyle = 'rgba(253, 224, 71, 0.85)';
+      ctx.fillRect(w * 0.75, baseLine - 78, w * 0.17, 48);
+      ctx.fillRect(w * 0.77, baseLine - 135, w * 0.13, 32);
+
+      // Horizont Alley Hanging Umbrella Sign
+      ctx.strokeStyle = '#94a3b8';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(w * 0.71, 122);
+      ctx.lineTo(w * 0.82, 122);
+      ctx.stroke();
+      ctx.fillStyle = '#dc2626';
+      ctx.beginPath();
+      ctx.arc(w * 0.78, 132, 14, Math.PI, 0);
+      ctx.fill();
+
+      // Centerpiece: Gringotts Wizarding Bank
+      ctx.fillStyle = '#e2e8f0';
+      ctx.beginPath();
+      ctx.moveTo(cx - 56, baseLine);
+      ctx.lineTo(cx - 50, baseLine - 175);
+      ctx.lineTo(cx + 50, baseLine - 175);
+      ctx.lineTo(cx + 56, baseLine);
+      ctx.closePath();
+      ctx.fill();
+
+      ctx.fillStyle = '#94a3b8';
+      ctx.beginPath();
+      ctx.moveTo(cx - 58, baseLine - 175);
+      ctx.lineTo(cx, baseLine - 224);
+      ctx.lineTo(cx + 58, baseLine - 175);
+      ctx.closePath();
+      ctx.fill();
+
+      ctx.fillStyle = '#cbd5e1';
+      [-36, -14, 14, 36].forEach(offset => {
+        ctx.fillRect(cx + offset - 4, baseLine - 150, 8, 150);
+      });
+      ctx.fillStyle = '#1e1b4b';
+      ctx.fillRect(cx - 16, baseLine - 62, 32, 62);
+
+      // Ukrainian Ironbelly Dragon Perched Atop Gringotts
+      const dragonY = baseLine - 232 + Math.sin(tick * 0.08) * 2;
+      ctx.fillStyle = '#cbd5e1';
+      ctx.beginPath();
+      ctx.moveTo(cx, dragonY);
+      ctx.lineTo(cx - 38, dragonY - 22 + Math.sin(tick * 0.14) * 5);
+      ctx.lineTo(cx - 16, dragonY + 6);
+      ctx.moveTo(cx, dragonY);
+      ctx.lineTo(cx + 38, dragonY - 22 + Math.sin(tick * 0.14) * 5);
+      ctx.lineTo(cx + 16, dragonY + 6);
+      ctx.fill();
+      ctx.beginPath();
+      ctx.arc(cx, dragonY, 8, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = '#ef4444';
+      ctx.beginPath();
+      ctx.arc(cx - 3, dragonY - 1, 1.6, 0, Math.PI * 2);
+      ctx.arc(cx + 3, dragonY - 1, 1.6, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Holiday Garland on Diagon Alley
+      ctx.strokeStyle = '#16a34a';
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.moveTo(w * 0.05, baseLine - 150);
+      ctx.quadraticCurveTo(cx, baseLine - 125, w * 0.95, baseLine - 150);
+      ctx.stroke();
+
+      // Cobblestone Street
+      ctx.fillStyle = '#0f172a';
+      ctx.fillRect(0, baseLine, w, h - baseLine);
+      ctx.strokeStyle = 'rgba(250, 204, 21, 0.35)';
+      ctx.lineWidth = 1;
+      ctx.beginPath();
+      ctx.moveTo(0, baseLine);
+      ctx.lineTo(w, baseLine);
+      ctx.stroke();
+    }
+
+    function initDiagonAlleyStage() {
+      const canvas = document.getElementById('diagon-alley-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+
+      function resizeDiagon() {
+        if (!canvas.parentElement) return;
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        const w = canvas.parentElement.clientWidth;
+        const h = 340;
+        canvas.width = w * dpr;
+        canvas.height = h * dpr;
+        canvas.style.height = `${h}px`;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+      resizeDiagon();
+
+      if (!fwStars.length) {
+        fwStars = Array.from({ length: 45 }, () => ({
+          x: Math.random(),
+          y: Math.random(),
+          r: Math.random() * 1.4 + 0.5,
+          phase: Math.random() * Math.PI * 2
+        }));
+      }
+
+      let lastWandSound = 0;
+      const addWandPoint = (clientX, clientY, isTap) => {
+        const rect = canvas.getBoundingClientRect();
+        const x = clientX - rect.left;
+        const y = clientY - rect.top;
+
+        for (let i = 0; i < (isTap ? 14 : 4); i++) {
+          wandTrail.push({
+            x: x + (Math.random() - 0.5) * 8,
+            y: y + (Math.random() - 0.5) * 8,
+            vx: (Math.random() - 0.5) * 1.4,
+            vy: (Math.random() - 0.5) * 1.4 - 0.3,
+            size: 2.2 + Math.random() * 1.8,
+            alpha: 1,
+            color: i % 2 === 0 ? '#facc15' : '#38bdf8'
+          });
+        }
+
+        if (isTap) {
+          state.potter.spellsCast = (state.potter.spellsCast || 0) + 1;
+          saveState();
+          const countEl = document.getElementById('hp-spells-count');
+          if (countEl) countEl.textContent = state.potter.spellsCast;
+
+          if (y < 140 && Math.abs(x - rect.width * 0.5) < 75) {
+            spawnSpellEffect('incendio', x, y);
+            playWizardChime('incendio');
+          } else {
+            spawnSpellEffect('alohomora', x, y);
+            const now = Date.now();
+            if (now - lastWandSound > 260) {
+              lastWandSound = now;
+              playWizardChime('alohomora');
+            }
+          }
+        }
+      };
+
+      canvas.onpointerdown = (e) => {
+        e.preventDefault();
+        addWandPoint(e.clientX, e.clientY, true);
+      };
+      canvas.onpointermove = (e) => {
+        if (e.buttons > 0 || e.pointerType === 'touch') {
+          addWandPoint(e.clientX, e.clientY, false);
+        }
+      };
+
+      if (diagonAnimId) cancelAnimationFrame(diagonAnimId);
+      let tick = 0;
+
+      function frame() {
+        if (state.activeTab !== 'potter') return;
+        tick++;
+        const w = canvas.parentElement ? canvas.parentElement.clientWidth : 340;
+        const h = 340;
+
+        drawDiagonAlleyScene(ctx, w, h, tick);
+
+        for (let i = spellEffects.length - 1; i >= 0; i--) {
+          const ef = spellEffects[i];
+          ef.alpha -= ef.decay;
+          if (ef.alpha <= 0) {
+            spellEffects.splice(i, 1);
+            continue;
+          }
+
+          ctx.save();
+          ctx.globalAlpha = Math.max(0, ef.alpha);
+          ctx.fillStyle = ef.color;
+          ctx.shadowBlur = 10;
+          ctx.shadowColor = ef.color;
+
+          if (ef.type === 'swirl') {
+            ef.angle += 0.14;
+            const sx = ef.cx + Math.cos(ef.angle) * ef.radius;
+            const sy = ef.cy + Math.sin(ef.angle) * ef.radius;
+            ctx.beginPath();
+            ctx.arc(sx, sy, 3, 0, Math.PI * 2);
+            ctx.fill();
+          } else if (ef.type === 'feather') {
+            ef.y += ef.vy;
+            ef.x += Math.sin(tick * 0.1 + ef.phase) * 0.9;
+            ctx.beginPath();
+            ctx.ellipse(ef.x, ef.y, 6, 2.5, Math.sin(tick * 0.08) * 0.4, 0, Math.PI * 2);
+            ctx.fill();
+          } else {
+            ef.x += ef.vx;
+            ef.y += ef.vy;
+            if (ef.type === 'water') ef.vy += 0.08;
+            ctx.beginPath();
+            ctx.arc(ef.x, ef.y, ef.size, 0, Math.PI * 2);
+            ctx.fill();
+          }
+          ctx.restore();
+        }
+
+        for (let i = wandTrail.length - 1; i >= 0; i--) {
+          const pt = wandTrail[i];
+          pt.x += pt.vx;
+          pt.y += pt.vy;
+          pt.alpha -= 0.025;
+          if (pt.alpha <= 0) {
+            wandTrail.splice(i, 1);
+            continue;
+          }
+          ctx.save();
+          ctx.globalAlpha = pt.alpha;
+          ctx.fillStyle = pt.color;
+          ctx.shadowBlur = 8;
+          ctx.shadowColor = pt.color;
+          ctx.beginPath();
+          ctx.arc(pt.x, pt.y, pt.size, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.restore();
+        }
+
+        if (activeSpellBannerTimer > 0) {
+          activeSpellBannerTimer--;
+          ctx.save();
+          ctx.globalAlpha = Math.min(1, activeSpellBannerTimer / 20);
+          ctx.fillStyle = 'rgba(15, 23, 42, 0.85)';
+          ctx.beginPath();
+          ctx.roundRect(w * 0.5 - 95, 14, 190, 28, 14);
+          ctx.fill();
+          ctx.strokeStyle = '#facc15';
+          ctx.lineWidth = 1;
+          ctx.stroke();
+
+          ctx.fillStyle = '#fef08a';
+          ctx.font = 'bold 12px "Plus Jakarta Sans", sans-serif';
+          ctx.textAlign = 'center';
+          ctx.fillText(activeSpellBanner, w * 0.5, 32);
+          ctx.restore();
+        }
+
+        diagonAnimId = requestAnimationFrame(frame);
+      }
+      frame();
+    }
+
+    // =========================================================================
+    // TAB RENDERERS
     // =========================================================================
     function renderPlan() {
       const day = ITINERARY_DAYS.find(d => d.id === state.activeDay) || ITINERARY_DAYS[3];
@@ -1398,7 +2364,7 @@
           <button onclick="selectDay('${d.id}')"
             class="tap-scale shrink-0 px-3 py-2 rounded-2xl text-xs font-extrabold transition-all ${
               active
-                ? 'bg-gradient-to-r from-red-500 via-amber-500 to-amber-400 text-slate-950 shadow-lg shadow-amber-500/25 border border-amber-200'
+                ? 'bg-gradient-to-r from-red-600 via-amber-500 to-amber-400 text-slate-950 shadow-lg border border-amber-200'
                 : 'bg-slate-900/85 text-slate-200 border border-amber-300/20'
             }">
             ${d.pill}
@@ -1413,7 +2379,7 @@
           <div onclick="toggleItinerary('${ev.id}')"
             class="tap-scale card-frosted rounded-2xl p-4 flex items-start gap-3.5 cursor-pointer transition-opacity ${done ? 'opacity-55' : ''}">
             <div class="mt-0.5 w-6 h-6 rounded-full flex items-center justify-center shrink-0 border-2 transition-colors ${
-              done ? 'bg-emerald-500 border-emerald-300 text-slate-950' : 'border-amber-300/55 bg-slate-950/70'
+              done ? 'bg-emerald-500 border-emerald-300 text-slate-950' : 'border-amber-300/60 bg-slate-950/70'
             }">
               ${done ? '<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>' : ''}
             </div>
@@ -1438,24 +2404,29 @@
 
       return `
         <div class="fade-in space-y-4">
-          <!-- Horizontal Day Switcher Pills -->
           <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
             ${pills}
           </div>
 
-          <!-- Festive Day Header Card -->
-          <div class="card-crimson-gold rounded-3xl p-4 space-y-2.5">
+          <div class="card-crimson-gold rounded-3xl p-4 space-y-2.5 relative overflow-hidden">
             <div class="flex items-start justify-between gap-2">
               <div>
+                <div class="flex items-center gap-1.5 mb-0.5">
+                  ${mickeySvgHtml('text-emerald-300', 'w-3.5 h-3.5')}
+                  <span class="text-[10px] font-extrabold uppercase tracking-widest text-emerald-300">Lopez Holiday Plan</span>
+                </div>
                 <h2 class="font-disney text-base font-extrabold text-white">${day.title}</h2>
                 <p class="text-xs text-amber-200 font-semibold mt-0.5">${day.subtitle}</p>
               </div>
-              <span class="text-lg">🎄</span>
+              <div class="flex flex-col items-center shrink-0">
+                <span class="text-xl">🎄</span>
+                ${mickeySvgHtml('text-amber-300/85', 'w-4 h-4 mt-0.5')}
+              </div>
             </div>
 
             <div class="pt-2 border-t border-amber-300/25 space-y-1.5 text-xs">
               <div class="flex items-start gap-2">
-                <span class="px-2 py-0.5 rounded-md bg-emerald-800/80 text-emerald-100 font-extrabold text-[10px] uppercase tracking-wider border border-emerald-400/40 shrink-0">Outfit</span>
+                <span class="px-2 py-0.5 rounded-md bg-emerald-800/90 text-emerald-100 font-extrabold text-[10px] uppercase tracking-wider border border-emerald-300/50 shrink-0">Outfit</span>
                 <span class="text-white font-semibold">${day.outfit}</span>
               </div>
               <div class="text-[11px] text-amber-100/95 font-medium">
@@ -1466,7 +2437,6 @@
 
           ${mickeyDividerHtml('Daily Schedule • Tap to Check Off')}
 
-          <!-- Timeline Events -->
           <div class="space-y-3">
             ${timelineCards}
           </div>
@@ -1474,9 +2444,6 @@
       `;
     }
 
-    // =========================================================================
-    // RENDER TAB 2: RIDES (MUST-DO VS. OPTIONAL BONUS *)
-    // =========================================================================
     function renderRides() {
       let totalMust = 0;
       let doneMust = 0;
@@ -1504,7 +2471,7 @@
               <div class="flex items-center gap-1.5 flex-wrap mb-1">
                 ${isBonus
                   ? '<span class="px-2 py-0.5 rounded-md text-[9.5px] font-extrabold uppercase tracking-wider bg-slate-800 text-emerald-300 border border-emerald-400/35">OPTIONAL BONUS (*)</span>'
-                  : '<span class="px-2 py-0.5 rounded-md text-[9.5px] font-extrabold uppercase tracking-wider bg-red-900/80 text-amber-200 border border-amber-300/45">MUST-DO</span>'
+                  : '<span class="px-2 py-0.5 rounded-md text-[9.5px] font-extrabold uppercase tracking-wider bg-red-900/85 text-amber-200 border border-amber-300/45">MUST-DO</span>'
                 }
               </div>
               <div class="text-sm font-bold text-white leading-snug ${done ? 'line-through text-slate-400' : ''}">${ride.name}</div>
@@ -1537,7 +2504,6 @@
 
       return `
         <div class="fade-in space-y-5">
-          <!-- Candy-Cane Progress Bar Card -->
           <div class="card-crimson-gold rounded-3xl p-4">
             <div class="flex items-center justify-between mb-2">
               <div class="flex items-center gap-1.5">
@@ -1554,10 +2520,9 @@
 
           ${parksHtml}
 
-          <!-- Reset Button -->
           <div class="pt-1">
             <button onclick="openResetModal('rides')"
-              class="tap-scale w-full py-3.5 rounded-2xl bg-red-950/70 border border-red-400/40 text-xs font-extrabold text-amber-200">
+              class="tap-scale w-full py-3.5 rounded-2xl bg-red-950/75 border border-red-400/40 text-xs font-extrabold text-amber-200">
               Reset All Ride Checklists
             </button>
           </div>
@@ -1565,9 +2530,6 @@
       `;
     }
 
-    // =========================================================================
-    // RENDER TAB 3: SNACKS & QUICK BITES
-    // =========================================================================
     function renderSnacks() {
       const countersHtml = SNACK_COUNTERS.map(item => {
         const val = state.snacks[item.key] || 0;
@@ -1575,8 +2537,11 @@
         return `
           <div class="${cardStyle} rounded-3xl p-4 flex items-center justify-between gap-3">
             <div class="flex items-center gap-3 min-w-0">
-              <div class="w-12 h-12 rounded-2xl bg-slate-950/80 border ${item.featured ? 'border-amber-300/60' : 'border-amber-300/20'} flex items-center justify-center text-2xl shrink-0">
+              <div class="relative w-12 h-12 rounded-2xl bg-slate-950/85 border ${item.featured ? 'border-amber-300/65' : 'border-red-400/35'} flex items-center justify-center text-2xl shrink-0">
                 ${item.emoji}
+                <span class="absolute -top-1.5 -right-1.5 bg-red-600 rounded-full p-0.5 border border-amber-200">
+                  ${mickeySvgHtml('text-amber-200', 'w-2.5 h-2.5')}
+                </span>
               </div>
               <div class="min-w-0">
                 <span class="inline-block text-[9px] font-extrabold uppercase tracking-widest ${item.featured ? 'text-amber-300' : 'text-emerald-300'} mb-0.5">${item.targetLabel}</span>
@@ -1591,30 +2556,9 @@
               </button>
               <span class="w-7 text-center text-lg font-extrabold ${item.accent}">${val}</span>
               <button onclick="adjustSnack('${item.key}', 1)"
-                class="tap-scale w-10 h-10 rounded-2xl bg-gradient-to-br from-red-500 via-amber-500 to-amber-400 text-slate-950 font-extrabold text-lg flex items-center justify-center shadow-md shadow-amber-500/25">
+                class="tap-scale w-10 h-10 rounded-2xl bg-gradient-to-br from-red-600 via-amber-500 to-amber-400 text-slate-950 font-extrabold text-lg flex items-center justify-center shadow-md">
                 +
               </button>
-            </div>
-          </div>
-        `;
-      }).join('');
-
-      const mealsHtml = QUICK_BITES_LIST.map(m => {
-        const done = !!state.mealsDone[m.id];
-        return `
-          <div onclick="toggleMeal('${m.id}')"
-            class="tap-scale p-3 rounded-2xl bg-slate-950/80 border border-amber-300/20 flex items-start gap-3 cursor-pointer ${done ? 'opacity-55' : ''}">
-            <div class="mt-0.5 w-5 h-5 rounded-md flex items-center justify-center shrink-0 border-2 ${
-              done ? 'bg-emerald-500 border-emerald-300 text-slate-950' : 'border-amber-300/60'
-            }">
-              ${done ? '<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>' : ''}
-            </div>
-            <div class="min-w-0 flex-1">
-              <div class="flex items-center justify-between gap-1.5 flex-wrap">
-                <span class="text-xs font-extrabold text-amber-200 ${done ? 'line-through text-slate-400' : ''}">${m.spot}</span>
-                <span class="text-[10px] font-bold text-emerald-300">${m.when}</span>
-              </div>
-              <p class="text-[11px] text-slate-300 mt-0.5 leading-relaxed">${m.detail}</p>
             </div>
           </div>
         `;
@@ -1624,69 +2568,246 @@
         <div class="fade-in space-y-4">
           <div class="flex items-center justify-between px-1">
             <div>
-              <h2 class="font-disney text-sm font-extrabold uppercase tracking-wider text-amber-300">Snacks &amp; Refill Tracker</h2>
-              <p class="text-xs text-slate-300 mt-0.5">Tap +1 as the crew enjoys treats across the parks</p>
+              <h2 class="font-disney text-sm font-extrabold uppercase tracking-wider text-amber-300">Snacks &amp; Treats Tracker</h2>
+              <p class="text-xs text-slate-300 mt-0.5">Tap + / − as the family enjoys treats across the parks</p>
             </div>
-            <span class="text-lg">🍍</span>
+            <span class="text-lg">🍍🍪</span>
           </div>
 
           <div class="space-y-3">
             ${countersHtml}
           </div>
 
-          <!-- Main Street Gingerbread & Dole Whip Pickup Guide -->
-          <div class="card-champagne rounded-3xl p-4 space-y-2.5">
+          <div class="card-holly-gold rounded-3xl p-4 space-y-2.5">
             <div class="flex items-center gap-2">
-              <span class="text-xl">🍪</span>
+              <span class="text-xl">🗺️</span>
               <div>
-                <h3 class="font-disney text-sm font-extrabold text-white">Main Street Gingerbread &amp; Dole Whip Guide</h3>
-                <p class="text-[11px] text-amber-200">Pro tips so Sarah never misses her cookies</p>
+                <h3 class="font-disney text-sm font-extrabold text-white">Dole Whip &amp; Main Street Cookie Locations</h3>
+                <p class="text-[11px] text-emerald-200">Quick reference for our park-hopping stops</p>
               </div>
             </div>
             <div class="space-y-2 text-xs">
               <div class="p-3 rounded-2xl bg-slate-950/80 border border-amber-300/25">
-                <div class="font-extrabold text-amber-300">Main Street Bakery &amp; Main Street Confectionery (MK)</div>
-                <p class="text-[11px] text-slate-200 mt-0.5 leading-relaxed">Grab Sarah's Mickey-Shaped Gingerbread Cookies during our 2:00 PM Main Street Bakery stop on Monday (or scout them Sunday before 7:30 PM)—evening parade and fireworks crowds often sell them out!</p>
+                <div class="font-extrabold text-amber-300">🍍 Dole Whip &amp; Holiday Float Locations</div>
+                <p class="text-[11px] text-slate-200 mt-0.5 leading-relaxed">• <strong>Magic Kingdom:</strong> Aloha Isle (Adventureland) &amp; Sunshine Tree Terrace (Adventureland)<br>• <strong>Animal Kingdom:</strong> Tamu Tamu Refreshments (Africa)<br>• <strong>EPCOT:</strong> Refreshment Outpost (World Showcase)</p>
               </div>
               <div class="p-3 rounded-2xl bg-slate-950/80 border border-amber-300/25">
-                <div class="font-extrabold text-emerald-300">Aloha Isle &amp; Sunshine Tree Terrace (Adventureland, MK)</div>
-                <p class="text-[11px] text-slate-200 mt-0.5 leading-relaxed">Mobile Order Pineapple Dole Whips &amp; Holiday Floats right after Pirates of the Caribbean on Monday midday.</p>
+                <div class="font-extrabold text-amber-300">🍪 Sarah's Mickey-Shaped Gingerbread Cookies</div>
+                <p class="text-[11px] text-slate-200 mt-0.5 leading-relaxed">Available on Main Street, U.S.A. at <strong>Main Street Bakery</strong> and <strong>Main Street Confectionery</strong> (Magic Kingdom). Pick up early afternoon before parade &amp; fireworks crowds sell them out!</p>
               </div>
             </div>
-          </div>
-
-          ${mickeyDividerHtml('Quick Bites & Meals Checklist')}
-
-          <div class="card-holly-gold rounded-3xl p-4 space-y-2.5">
-            <div class="flex items-center gap-2 mb-1">
-              <span class="text-xl">🍽️</span>
-              <div>
-                <h3 class="font-disney text-sm font-extrabold text-white">Planned Park Meals</h3>
-                <p class="text-[11px] text-emerald-200">Tap each meal stop to check it off</p>
-              </div>
-            </div>
-            ${mealsHtml}
           </div>
         </div>
       `;
     }
 
-    // =========================================================================
-    // RENDER TAB 4: GAMES (STANDBY LINE ARCADE)
-    // =========================================================================
+    function renderFireworks() {
+      return `
+        <div class="fade-in space-y-4">
+          <div class="card-crimson-gold rounded-3xl p-4 flex items-center justify-between gap-3">
+            <div class="min-w-0">
+              <div class="flex items-center gap-1.5">
+                ${mickeySvgHtml('text-amber-300', 'w-3.5 h-3.5')}
+                <span class="text-[10px] font-extrabold uppercase tracking-widest text-emerald-300">EPCOT Holiday Nighttime Spectacular</span>
+              </div>
+              <h2 class="font-disney text-base font-extrabold text-white mt-0.5">Spaceship Earth Fireworks</h2>
+              <p class="text-[11px] text-amber-100/90 mt-0.5">Tap or drag anywhere in the sky to launch crimson, holly green, gold &amp; Mickey bursts!</p>
+            </div>
+            <div class="text-right shrink-0 bg-slate-950/75 px-3 py-2 rounded-2xl border border-amber-300/40">
+              <div class="text-[9px] font-extrabold uppercase tracking-wider text-emerald-300">Launched</div>
+              <div id="fw-launched-count" class="text-lg font-extrabold text-amber-300 leading-tight">${state.fireworks.launched || 0}</div>
+            </div>
+          </div>
+
+          <div class="rounded-3xl overflow-hidden border-2 border-amber-300/55 shadow-2xl relative bg-slate-950">
+            <canvas id="spaceship-earth-canvas" class="w-full block touch-none cursor-crosshair"></canvas>
+            <div class="absolute top-3 left-3 pointer-events-none inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-950/75 border border-emerald-400/40 text-[10px] font-bold text-emerald-200">
+              <span>✨</span>
+              <span>Tap or Drag Sky to Launch</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-2">
+            <button onclick="triggerGrandFinale()"
+              class="tap-scale col-span-3 py-3.5 rounded-2xl bg-gradient-to-r from-red-600 via-amber-500 to-emerald-600 text-white font-extrabold text-xs tracking-wide shadow-lg border border-amber-200 flex items-center justify-center gap-2">
+              <span>🎆</span>
+              <span>Grand Finale</span>
+              <span>🎄</span>
+            </button>
+
+            <button onclick="toggleMickeyBurstMode()"
+              class="tap-scale col-span-2 py-3 px-3 rounded-2xl ${state.fireworks.mickeyBurstMode ? 'card-holly-gold text-white' : 'card-frosted text-slate-300'} text-xs font-extrabold flex items-center justify-center gap-1.5">
+              ${mickeySvgHtml('text-amber-300', 'w-3.5 h-3.5')}
+              <span>Mickey Bursts: ${state.fireworks.mickeyBurstMode ? 'On' : 'Off'}</span>
+            </button>
+
+            <button onclick="toggleFireworkSound()"
+              class="tap-scale py-3 px-2 rounded-2xl ${state.fireworks.soundOn ? 'card-champagne text-amber-200' : 'card-frosted text-slate-300'} text-xs font-extrabold flex items-center justify-center gap-1">
+              <span>${state.fireworks.soundOn ? '🔊' : '🔇'}</span>
+              <span>Sound: ${state.fireworks.soundOn ? 'On' : 'Off'}</span>
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderPotter() {
+      const selectedName = state.potter.selectedWizard || 'Adam';
+      const wand = WAND_PROFILES[selectedName] || WAND_PROFILES.Adam;
+
+      const spellButtons = DIAGON_SPELLS.map(sp => `
+        <button onclick="castDiagonSpell('${sp.id}')"
+          class="tap-scale p-2.5 rounded-2xl card-frosted border border-amber-300/35 text-left flex items-center gap-2">
+          <span class="text-lg shrink-0">${sp.icon}</span>
+          <div class="min-w-0">
+            <div class="text-[11px] font-extrabold text-amber-200 truncate">${sp.name}</div>
+            <div class="text-[9.5px] text-slate-300 truncate">${sp.spot}</div>
+          </div>
+        </button>
+      `).join('');
+
+      const wizardButtons = FAMILY_MEMBERS.map(name => {
+        const active = selectedName === name;
+        return `
+          <button onclick="selectWizard('${name}')"
+            class="tap-scale py-2 px-2 rounded-xl text-xs font-extrabold border transition-all ${
+              active
+                ? 'bg-gradient-to-r from-amber-500 to-yellow-400 text-slate-950 border-amber-200 shadow-md'
+                : 'bg-slate-950/85 text-slate-200 border-amber-300/25'
+            }">
+            ${name}
+          </button>
+        `;
+      }).join('');
+
+      const checklistHtml = DIAGON_CHECKLIST.map(item => {
+        const done = !!state.diagonDone[item.id];
+        return `
+          <div onclick="toggleDiagonCheck('${item.id}')"
+            class="tap-scale p-3 rounded-2xl bg-slate-950/80 border border-amber-300/25 flex items-start gap-3 cursor-pointer ${done ? 'opacity-55' : ''}">
+            <div class="mt-0.5 w-5 h-5 rounded-md flex items-center justify-center shrink-0 border-2 ${
+              done ? 'bg-emerald-500 border-emerald-300 text-slate-950' : 'border-amber-300/65'
+            }">
+              ${done ? '<svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>' : ''}
+            </div>
+            <div class="min-w-0">
+              <div class="text-xs font-extrabold text-white leading-snug ${done ? 'line-through text-slate-400' : ''}">${item.title}</div>
+              <p class="text-[11px] text-slate-300 mt-0.5 leading-relaxed">${item.detail}</p>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      return `
+        <div class="fade-in space-y-4">
+          <div class="card-champagne rounded-3xl p-4 flex items-center justify-between gap-3">
+            <div class="min-w-0">
+              <div class="flex items-center gap-1.5">
+                <span class="text-xs">⚡</span>
+                <span class="text-[10px] font-extrabold uppercase tracking-widest text-amber-300">Sat, Dec 26 • 10:15 AM – 1:45 PM</span>
+              </div>
+              <h2 class="font-disney text-base font-extrabold text-white mt-0.5">Diagon Alley Wizard Stage</h2>
+              <p class="text-[11px] text-amber-100/90 mt-0.5">Swipe your wand across the street or tap a spell below to wake the Gringotts Dragon!</p>
+            </div>
+            <div class="text-right shrink-0 bg-slate-950/75 px-3 py-2 rounded-2xl border border-amber-300/45">
+              <div class="text-[9px] font-extrabold uppercase tracking-wider text-amber-300">Spells Cast</div>
+              <div id="hp-spells-count" class="text-lg font-extrabold text-white leading-tight">${state.potter.spellsCast || 0}</div>
+            </div>
+          </div>
+
+          <div class="rounded-3xl overflow-hidden border-2 border-amber-300/55 shadow-2xl relative bg-slate-950">
+            <canvas id="diagon-alley-canvas" class="w-full block touch-none cursor-crosshair"></canvas>
+            <div class="absolute bottom-2 left-3 pointer-events-none inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-950/80 border border-amber-300/40 text-[10px] font-bold text-amber-200">
+              <span>🪄</span>
+              <span>Swipe Wand Trail or Tap Dragon</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-2">
+            ${spellButtons}
+            <button onclick="castAllSpellsFinale()"
+              class="tap-scale col-span-2 py-3.5 rounded-2xl bg-gradient-to-r from-amber-600 via-red-600 to-emerald-600 text-white font-extrabold text-xs tracking-wide shadow-lg border border-amber-200 flex items-center justify-center gap-2">
+              <span>⚡</span>
+              <span>Cast All Spells Finale</span>
+              <span>🐉</span>
+            </button>
+          </div>
+
+          ${mickeyDividerHtml('Ollivanders Wand Ceremony')}
+
+          <div class="card-crimson-gold rounded-3xl p-4 space-y-3">
+            <div class="flex items-center justify-between">
+              <div>
+                <span class="text-[10px] font-extrabold uppercase tracking-widest text-amber-300">Ollivanders Wand Shop</span>
+                <h3 class="font-disney text-sm font-extrabold text-white">The Wand Chooses the Wizard</h3>
+              </div>
+              <span class="text-xl">🪄</span>
+            </div>
+
+            <div class="grid grid-cols-3 gap-1.5">
+              ${wizardButtons}
+            </div>
+
+            <div class="p-3.5 rounded-2xl bg-slate-950/85 border border-amber-300/45 space-y-1.5">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-extrabold text-amber-300">${selectedName}'s Matched Wand</span>
+                <span class="text-[10px] font-bold text-emerald-300">${wand.length} • ${wand.flex}</span>
+              </div>
+              <div class="text-sm font-extrabold text-white">${wand.wood} with ${wand.core}</div>
+              <div class="text-[11px] text-amber-100/90"><strong>Signature Diagon Alley Spot:</strong> ${wand.spot}</div>
+            </div>
+          </div>
+
+          ${mickeyDividerHtml('Diagon & Knockturn Alley Checklist')}
+
+          <div class="card-holly-gold rounded-3xl p-4 space-y-2.5">
+            <div class="flex items-center justify-between mb-1">
+              <div>
+                <h3 class="font-disney text-sm font-extrabold text-white">Wizarding World Must-Dos</h3>
+                <p class="text-[11px] text-emerald-200">Tap each secret &amp; spell location as you find it</p>
+              </div>
+              <span class="text-xl">🍺</span>
+            </div>
+            ${checklistHtml}
+          </div>
+
+          <div class="card-frosted rounded-3xl p-4 space-y-2.5">
+            <div class="flex items-center justify-between">
+              <div>
+                <span class="text-[10px] font-extrabold uppercase tracking-widest text-amber-300">Gringotts Money Exchange</span>
+                <h3 class="font-disney text-sm font-extrabold text-white">USD to Galleons, Sickles &amp; Knuts</h3>
+              </div>
+              <span class="text-xl">🪙</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="text-sm font-extrabold text-amber-300">$</span>
+              <input type="number" inputmode="decimal" min="0" step="1"
+                value="${state.potter.usdAmount}"
+                oninput="updateGalleonUsd(this.value)"
+                class="w-full px-3 py-2 rounded-xl bg-slate-950/90 border border-amber-300/40 text-sm font-extrabold text-white focus:outline-none focus:border-amber-300"
+                placeholder="Enter USD amount" />
+            </div>
+            <div id="galleon-output">
+              ${formatGalleonBreakdown(state.potter.usdAmount)}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
     function renderGames() {
       const subTabs = [
         { id: 'trivia', label: '🧠 Trivia' },
-        { id: 'bingo', label: '🎯 Queue Bingo' },
+        { id: 'bingo', label: '🎯 3×3 Bingo' },
         { id: 'wyr', label: '🤔 Would U Rather' },
-        { id: 'snitch', label: '⚡ Snitch Catch' }
+        { id: 'snitch', label: '⚡ Golden Snitch' }
       ].map(g => {
         const active = state.activeGame === g.id;
         return `
           <button onclick="selectGame('${g.id}')"
             class="tap-scale shrink-0 px-3 py-2 rounded-2xl text-xs font-extrabold transition-all ${
               active
-                ? 'bg-gradient-to-r from-red-500 via-amber-500 to-amber-400 text-slate-950 shadow-md border border-amber-200'
+                ? 'bg-gradient-to-r from-red-600 via-amber-500 to-amber-400 text-slate-950 shadow-md border border-amber-200'
                 : 'bg-slate-900/85 text-slate-200 border border-amber-300/20'
             }">
             ${g.label}
@@ -1738,7 +2859,6 @@
 
         gameBody = `
           <div class="space-y-4">
-            <!-- Family Scoreboard & Active Player Selector -->
             <div class="card-frosted rounded-3xl p-4 space-y-2.5">
               <div class="flex items-center justify-between">
                 <span class="text-[10px] font-extrabold uppercase tracking-widest text-amber-300">Tap Who Is Answering</span>
@@ -1749,7 +2869,6 @@
               </div>
             </div>
 
-            <!-- Question Card -->
             <div class="card-crimson-gold rounded-3xl p-4 space-y-3">
               <div class="flex items-center justify-between text-[11px] font-extrabold text-amber-200">
                 <span>Question ${(state.trivia.qIndex % TRIVIA_QUESTIONS.length) + 1} of ${TRIVIA_QUESTIONS.length}</span>
@@ -1779,13 +2898,13 @@
           const marked = !!state.bingo[idx];
           return `
             <button onclick="toggleBingoTile(${idx})"
-              class="tap-scale aspect-square p-1.5 rounded-2xl border text-center flex flex-col items-center justify-center transition-all ${
+              class="tap-scale aspect-square p-2 rounded-2xl border text-center flex flex-col items-center justify-center transition-all ${
                 marked
-                  ? 'bg-gradient-to-br from-emerald-600/80 to-emerald-800/90 border-amber-300 text-white shadow-md'
-                  : 'bg-slate-950/80 border-amber-300/20 text-slate-200'
+                  ? 'bg-gradient-to-br from-emerald-600/85 to-emerald-800/95 border-amber-300 text-white shadow-md'
+                  : 'bg-slate-950/80 border-amber-300/25 text-slate-200'
               }">
-              <span class="text-xs mb-0.5">${marked ? '⭐' : '❄️'}</span>
-              <span class="text-[10px] font-bold leading-tight">${tile}</span>
+              <span class="text-sm mb-1">${marked ? '⭐' : '🎄'}</span>
+              <span class="text-[11px] font-bold leading-tight">${tile}</span>
             </button>
           `;
         }).join('');
@@ -1794,8 +2913,8 @@
           <div class="space-y-3.5">
             <div class="card-holly-gold rounded-3xl p-4 flex items-center justify-between gap-2">
               <div>
-                <h3 class="font-disney text-sm font-extrabold text-white">Park Queue Scavenger Bingo</h3>
-                <p class="text-[11px] text-emerald-200">${markedCount}/16 spotted • ${wins > 0 ? `🎉 ${wins} BINGO LINE${wins > 1 ? 'S' : ''}!` : 'Spot 4 in a row!'}</p>
+                <h3 class="font-disney text-sm font-extrabold text-white">3×3 Park Queue Scavenger Bingo</h3>
+                <p class="text-[11px] text-emerald-200">${markedCount}/9 spotted • ${wins > 0 ? `🎉 ${wins} BINGO LINE${wins > 1 ? 'S' : ''}!` : 'Spot 3 in a row!'}</p>
               </div>
               <button onclick="openResetModal('bingo')"
                 class="tap-scale px-3 py-2 rounded-xl bg-slate-950/80 border border-amber-300/35 text-[11px] font-extrabold text-amber-200">
@@ -1803,7 +2922,7 @@
               </button>
             </div>
 
-            <div class="grid grid-cols-4 gap-1.5">
+            <div class="grid grid-cols-3 gap-2">
               ${gridHtml}
             </div>
           </div>
@@ -1816,12 +2935,12 @@
         gameBody = `
           <div class="card-champagne rounded-3xl p-4 space-y-3.5">
             <div class="flex items-center justify-between text-[11px] font-extrabold text-amber-200">
-              <span>Orlando Family Debate #${idx + 1} of ${WOULD_YOU_RATHER.length}</span>
+              <span>Orlando Edition #${idx + 1} of ${WOULD_YOU_RATHER.length}</span>
               <span>Tap to Vote!</span>
             </div>
 
             <button onclick="voteWYR('a')"
-              class="tap-scale w-full p-4 rounded-2xl bg-red-950/80 border border-amber-300/40 text-left space-y-1.5">
+              class="tap-scale w-full p-4 rounded-2xl bg-red-950/85 border border-amber-300/40 text-left space-y-1.5">
               <div class="flex items-center justify-between">
                 <span class="text-[10px] font-extrabold uppercase tracking-widest text-amber-300">Option A</span>
                 <span class="px-2 py-0.5 rounded-full bg-amber-400 text-slate-950 text-[11px] font-extrabold">${votes.a} votes</span>
@@ -1832,7 +2951,7 @@
             <div class="text-center font-disney text-xs font-extrabold text-amber-300">— OR —</div>
 
             <button onclick="voteWYR('b')"
-              class="tap-scale w-full p-4 rounded-2xl bg-emerald-950/80 border border-emerald-400/40 text-left space-y-1.5">
+              class="tap-scale w-full p-4 rounded-2xl bg-emerald-950/85 border border-emerald-400/40 text-left space-y-1.5">
               <div class="flex items-center justify-between">
                 <span class="text-[10px] font-extrabold uppercase tracking-widest text-emerald-300">Option B</span>
                 <span class="px-2 py-0.5 rounded-full bg-emerald-400 text-slate-950 text-[11px] font-extrabold">${votes.b} votes</span>
@@ -1842,7 +2961,7 @@
 
             <button onclick="nextWYR()"
               class="tap-scale w-full py-3 rounded-2xl bg-gradient-to-r from-amber-400 to-amber-500 text-slate-950 font-extrabold text-xs shadow-lg">
-              Next Debate Card →
+              Next Prompt →
             </button>
           </div>
         `;
@@ -1885,13 +3004,12 @@
                 </div>
               </div>
 
-              <!-- 15-Second Tap Arena -->
               <div class="relative w-full h-56 rounded-2xl bg-slate-950/90 border border-amber-300/35 overflow-hidden">
                 ${snitchRunning ? `
                   <button id="snitch-target" onclick="tapSnitchTarget()"
                     style="left: ${snitchPos.x}%; top: ${snitchPos.y}%;"
                     class="snitch-flutter absolute transition-all duration-150 focus:outline-none">
-                    <div class="w-11 h-11 rounded-full bg-gradient-to-br from-amber-300 to-yellow-500 border-2 border-white flex flex-col items-center justify-center shadow-lg shadow-amber-300/60">
+                    <div class="w-11 h-11 rounded-full bg-gradient-to-br from-amber-300 to-yellow-500 border-2 border-white flex flex-col items-center justify-center shadow-lg">
                       <span class="text-base leading-none">⚡</span>
                       <span class="text-[8px] font-black text-slate-950">+1</span>
                     </div>
@@ -1903,7 +3021,7 @@
                       Tap the fluttering Golden Snitch (+1) and Holiday Mickey (+2) as many times as possible in 15 seconds!
                     </p>
                     <button onclick="startSnitchGame()"
-                      class="tap-scale px-5 py-2.5 rounded-2xl bg-gradient-to-r from-red-500 via-amber-500 to-amber-400 text-slate-950 font-extrabold text-xs shadow-lg">
+                      class="tap-scale px-5 py-2.5 rounded-2xl bg-gradient-to-r from-red-600 via-amber-500 to-amber-400 text-slate-950 font-extrabold text-xs shadow-lg">
                       Start 15-Sec Round (${state.snitch.activePlayer})
                     </button>
                   </div>
@@ -1918,7 +3036,7 @@
         <div class="fade-in space-y-4">
           <div class="flex items-center justify-between px-1">
             <div>
-              <h2 class="font-disney text-sm font-extrabold uppercase tracking-wider text-amber-300">Standby Line Arcade</h2>
+              <h2 class="font-disney text-sm font-extrabold uppercase tracking-wider text-amber-300">Standby Queue Arcade</h2>
               <p class="text-xs text-slate-300 mt-0.5">Adam, Sarah, Aden, Brooklyn, Wesley &amp; Elijah</p>
             </div>
             <span class="text-lg">🎮</span>
@@ -1933,9 +3051,6 @@
       `;
     }
 
-    // =========================================================================
-    // RENDER TAB 5: VAULT (LOGISTICS, ROOMS & IPHONE BATTERY PROTOCOL)
-    // =========================================================================
     function renderVault() {
       const rosterPills = FAMILY_MEMBERS.map((name, i) => `
         <span class="px-2.5 py-1 rounded-xl bg-slate-950/85 border border-amber-300/35 text-xs font-extrabold text-white">
@@ -1962,10 +3077,10 @@
       }).join('');
 
       const logisticsHtml = LOGISTICS_CARDS.map((card, i) => `
-        <div class="${i === 1 ? 'card-champagne' : i === 2 ? 'card-holly-gold' : 'card-frosted'} rounded-2xl p-3.5 flex items-center justify-between gap-3">
+        <div class="${i === 0 ? 'card-champagne' : i === 1 ? 'card-holly-gold' : 'card-frosted'} rounded-2xl p-3.5 flex items-center justify-between gap-3">
           <div class="min-w-0">
             <h4 class="text-xs font-extrabold text-white">${card.title}</h4>
-            <p class="text-[11px] ${i === 1 ? 'text-amber-100' : i === 2 ? 'text-emerald-100' : 'text-slate-300'} mt-0.5 leading-snug">${card.detail}</p>
+            <p class="text-[11px] ${i === 0 ? 'text-amber-100' : i === 1 ? 'text-emerald-100' : 'text-slate-300'} mt-0.5 leading-snug">${card.detail}</p>
           </div>
           <button onclick="copyText('${card.copy.replace(/'/g, "\\'")}', '${card.title.replace(/'/g, "\\'")}')"
             class="tap-scale shrink-0 px-3 py-2 rounded-xl bg-red-950/90 border border-amber-300/40 text-[11px] font-extrabold text-amber-200 flex items-center gap-1">
@@ -1979,7 +3094,6 @@
 
       return `
         <div class="fade-in space-y-5">
-          <!-- Party Roster Card -->
           <div class="card-crimson-gold rounded-3xl p-4 space-y-2.5">
             <div class="flex items-center justify-between">
               <span class="text-[10px] font-extrabold uppercase tracking-widest text-amber-300">Travel Party (6 Linked Profiles)</span>
@@ -1991,12 +3105,11 @@
             <p class="text-[11px] text-amber-100/90">MagicBands: Adam &amp; Sarah • MDE App: Aden, Brooklyn, Wesley &amp; Elijah</p>
           </div>
 
-          <!-- iPhone & MagicBand All-Day Battery Protocol -->
           <div class="card-champagne rounded-3xl p-4 space-y-3">
             <div class="flex items-center justify-between">
               <div>
                 <span class="text-[10px] font-extrabold uppercase tracking-widest text-amber-300">Open-to-Close Protocol</span>
-                <h2 class="font-disney text-sm font-extrabold text-white">All-Day iPhone Battery &amp; Photo Protocol</h2>
+                <h2 class="font-disney text-sm font-extrabold text-white">iPhone Battery &amp; Photo Strategy</h2>
               </div>
               <span class="text-xl">🔋</span>
             </div>
@@ -2005,24 +3118,10 @@
             </div>
           </div>
 
-          ${mickeyDividerHtml('Resort, Flights & Transit Vault')}
+          ${mickeyDividerHtml('Booking, Resort & Transit Vault')}
 
-          <!-- Quick Copy Logistics Vault -->
           <div class="space-y-2.5">
             ${logisticsHtml}
-          </div>
-
-          <!-- Install to iPhone Home Screen Instructions -->
-          <div class="card-holly-gold rounded-3xl p-4 space-y-2">
-            <div class="flex items-center gap-2">
-              <span class="text-lg">📲</span>
-              <h3 class="font-disney text-sm font-extrabold text-white">Add to Everyone's iPhone Home Screen</h3>
-            </div>
-            <ol class="text-xs text-emerald-100/95 space-y-1.5 pl-4 list-decimal leading-relaxed">
-              <li>Open <strong class="text-white">reaganprep.github.io/orlando26/</strong> in <strong class="text-white">Safari</strong>.</li>
-              <li>Tap the <strong class="text-amber-300">Share</strong> button (square with upward arrow) at the bottom.</li>
-              <li>Tap <strong class="text-amber-300">Add to Home Screen</strong>, ensure <strong class="text-white">Open as Web App</strong> is ON, and tap <strong class="text-white">Add</strong>.</li>
-            </ol>
           </div>
         </div>
       `;
@@ -2030,12 +3129,17 @@
 
     function render() {
       const container = document.getElementById('app-content');
+      if (!container) return;
       if (state.activeTab === 'plan') {
         container.innerHTML = renderPlan();
       } else if (state.activeTab === 'rides') {
         container.innerHTML = renderRides();
       } else if (state.activeTab === 'snacks') {
         container.innerHTML = renderSnacks();
+      } else if (state.activeTab === 'fireworks') {
+        container.innerHTML = renderFireworks();
+      } else if (state.activeTab === 'potter') {
+        container.innerHTML = renderPotter();
       } else if (state.activeTab === 'games') {
         container.innerHTML = renderGames();
       } else if (state.activeTab === 'vault') {
@@ -2043,11 +3147,19 @@
       }
     }
 
-    // Boot Application
-    loadState();
-    updateSnowButton();
-    initSnow();
-    switchTab(state.activeTab || 'plan');
+    // Immediate Boot Execution (Works both in inline previews and live Safari)
+    function bootApp() {
+      loadState();
+      updateSnowButton();
+      initSnow();
+      switchTab(state.activeTab || 'plan');
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', bootApp);
+    } else {
+      bootApp();
+    }
   </script>
 </body>
 </html>
