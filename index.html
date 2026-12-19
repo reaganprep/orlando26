@@ -317,16 +317,16 @@
     }
 
     .check-box {
-      width: 24px;
-      height: 24px;
+      width: 26px;
+      height: 26px;
       border-radius: 50%;
-      border: 2px solid rgba(245, 158, 11, 0.7);
+      border: 2px solid rgba(245, 158, 11, 0.75);
       background: #070b18;
       display: flex;
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
-      margin-top: 2px;
+      margin-top: 1px;
       font-size: 13px;
       font-weight: 900;
       color: #070b18;
@@ -586,10 +586,7 @@
       position: relative;
       z-index: 50;
       flex-shrink: 0;
-      padding-top: 6px;
-      padding-bottom: max(10px, env(safe-area-inset-bottom));
-      padding-left: 2px;
-      padding-right: 2px;
+      padding: 6px 2px max(10px, env(safe-area-inset-bottom)) 2px;
       background: #090e20;
       border-top: 1.5px solid rgba(190, 18, 60, 0.55);
     }
@@ -599,43 +596,108 @@
       margin: 0 auto;
       display: grid;
       grid-template-columns: repeat(8, minmax(0, 1fr));
-      gap: 1px;
+      gap: 2px;
     }
 
     .tab-btn {
+      min-height: 70px;
       background: transparent;
       border: 1px solid transparent;
-      border-radius: 10px;
-      padding: 5px 0;
+      border-radius: 13px;
+      padding: 6px 1px;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 2px;
+      gap: 4px;
       color: #94a3b8;
       min-width: 0;
     }
 
     .tab-btn.active {
-      background: linear-gradient(180deg, rgba(190, 18, 60, 0.42), rgba(21, 128, 61, 0.42));
-      border-color: rgba(245, 158, 11, 0.55);
+      background: linear-gradient(180deg, rgba(190, 18, 60, 0.48), rgba(21, 128, 61, 0.48));
+      border-color: rgba(245, 158, 11, 0.65);
       color: #fde68a;
+      box-shadow: inset 0 1px 0 rgba(253, 230, 138, 0.28);
     }
 
     .tab-btn span {
-      font-size: 8.5px;
+      font-size: 9.5px;
       font-weight: 800;
+      letter-spacing: -0.25px;
       white-space: nowrap;
       overflow: hidden;
-      text-overflow: ellipsis;
+      text-overflow: clip;
       max-width: 100%;
+    }
+
+    /* EXPANDABLE ITINERARY DRAWER */
+    .plan-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .plan-card.done {
+      opacity: 0.58;
+    }
+
+    .plan-card.done .row-title {
+      text-decoration: line-through;
+      color: #94a3b8;
+    }
+
+    .plan-card.done .check-box {
+      background: #22c55e;
+      border-color: #86efac;
+    }
+
+    .expand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(245, 158, 11, 0.16);
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      color: #fde68a;
+      font-size: 10px;
+      font-weight: 800;
+      margin-left: auto;
+      flex-shrink: 0;
+    }
+
+    .plan-drawer {
+      margin-top: 10px;
+      padding: 10px 11px;
+      border-radius: 12px;
+      background: rgba(7, 11, 24, 0.88);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 11.5px;
+      color: #e2e8f0;
+      line-height: 1.45;
+    }
+
+    .plan-drawer-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+    }
+
+    .plan-drawer-lbl {
+      font-weight: 900;
+      color: #fde68a;
+      flex-shrink: 0;
     }
 
     /* TOAST */
     #toast-msg {
       position: fixed;
       left: 50%;
-      bottom: 78px;
+      bottom: 94px;
       transform: translateX(-50%) translateY(12px);
       background: #0f172a;
       border: 1.5px solid #f59e0b;
@@ -716,50 +778,50 @@
     <nav id="bottom-nav">
       <div class="nav-bar-grid">
         <button type="button" class="tab-btn active" data-act="tab" data-val="plan">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
             <path d="M3 21h18M5 21V10l3-2 4 3 4-3 3 2v11M9 21v-5a3 3 0 016 0v5"/>
           </svg>
           <span>Plan</span>
         </button>
         <button type="button" class="tab-btn" data-act="tab" data-val="rides">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
             <path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z"/>
           </svg>
           <span>Rides</span>
         </button>
         <button type="button" class="tab-btn" data-act="tab" data-val="maps">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
             <path d="M9 18l-6 3V6l6-3 6 3 6-3v15l-6 3-6-3zM9 3v15M15 6v15"/>
           </svg>
           <span>Maps</span>
         </button>
         <button type="button" class="tab-btn" data-act="tab" data-val="snacks">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
             <path d="M7 11h10l-1.2 9.2A2 2 0 0113.8 22h-3.6a2 2 0 01-2-1.8L7 11zm2-3c0-1.5 1.5-2.5 3-2.5s3 1 3 2.5"/>
           </svg>
           <span>Snacks</span>
         </button>
         <button type="button" class="tab-btn" data-act="tab" data-val="fireworks">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
             <path d="M12 2v4m0 12v4M4.9 4.9l2.8 2.8m8.6 8.6l2.8 2.8M2 12h4m12 0h4M4.9 19.1l2.8-2.8m8.6-8.6l2.8-2.8"/>
           </svg>
           <span>Fireworks</span>
         </button>
         <button type="button" class="tab-btn" data-act="tab" data-val="potter">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
             <path d="M12 2L6 17H18L12 2ZM3 19C3 17.9 7 17 12 17C17 17 21 17.9 21 19C21 20.1 17 21 12 21C7 21 3 20.1 3 19Z"/>
           </svg>
           <span>Potter</span>
         </button>
         <button type="button" class="tab-btn" data-act="tab" data-val="games">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
             <circle cx="12" cy="12" r="9"/>
             <polygon points="10 8 16 12 10 16 10 8" fill="currentColor"/>
           </svg>
           <span>Games</span>
         </button>
         <button type="button" class="tab-btn" data-act="tab" data-val="vault">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
             <rect x="3" y="8" width="18" height="13" rx="2"/>
             <path d="M12 8v13M3 12h18M8 8a2.5 2.5 0 014-2 2.5 2.5 0 014 2"/>
           </svg>
@@ -773,7 +835,7 @@
     // =========================================================================
     // 1. SANDBOX-SAFE STORAGE WRAPPER
     // =========================================================================
-    const STORE_KEY = "lopez_orlando_26_holiday_v5";
+    const STORE_KEY = "lopez_orlando_26_holiday_v6";
     let memFallback = {};
 
     function readStore() {
@@ -833,76 +895,143 @@
 
     const PLAN_ITEMS = [
       {
+        id: "ev-25-1", day: "dec25", dayLabel: "Fri, Dec 25", time: "Christmas Afternoon / Evening",
+        park: "San Antonio → Houston (IAH)", isWizard: false,
+        title: "Drive San Antonio to Houston (IAH) & Stage 6 Carry-Ons",
+        detail: "Drive ~3h 15m east on I-10 E from San Antonio to Houston (IAH) on Christmas Day, stage all 6 carry-ons, and charge all iPhones and Anker battery packs.",
+        specs: [
+          { lbl: "🚗 Route:", txt: "Take I-10 East from San Antonio to Houston (~3h 15m drive) so you wake up minutes from George Bush Intercontinental Airport (IAH)." },
+          { lbl: "🧳 Carry-On Check:", txt: "Verify all 6 carry-on bags (zero checked bags), coordinated park outfits, MagicBands (Adam & Sarah), and Anker MagSafe battery packs." },
+          { lbl: "🔋 Overnight Charge:", txt: "Charge all 6 iPhones and battery packs to 100% ahead of tomorrow's early flight into Orlando (MCO)." }
+        ]
+      },
+      {
         id: "ev-26-1", day: "dec26", dayLabel: "Sat, Dec 26", time: "8:24 AM – 9:30 AM",
         park: "MCO / Turo Transit", isWizard: false,
         title: "Land at MCO 8:24 AM & Turo Shuttle for Dodge Grand Caravan (~9:15 AM)",
-        detail: "Arrive at MCO at 8:24 AM with 6 carry-ons only, ride the shuttle to Turo (~9:15 AM) to pick up the Dodge Grand Caravan, and stow bags out of sight."
+        detail: "Arrive at MCO at 8:24 AM with 6 carry-ons only, ride the shuttle to Turo (~9:15 AM) to pick up the Dodge Grand Caravan, and stow bags out of sight.",
+        specs: [
+          { lbl: "🚐 Transit:", txt: "Deplane with all 6 carry-ons (zero checked-bag wait) and take the airport shuttle straight to the Turo lot (~9:15 AM) for the Dodge Grand Caravan." },
+          { lbl: "🧳 Trunk Strategy:", txt: "Load all 6 carry-ons flat in the rear stow-and-go well and cover with jackets/bags so nothing is visible while parked at Universal." },
+          { lbl: "🔋 Phone Prep:", txt: "Switch all iPhones to Low Power Mode + LTE before leaving MCO so batteries last straight through evening check-in." }
+        ]
       },
       {
         id: "ev-26-2", day: "dec26", dayLabel: "Sat, Dec 26", time: "10:15 AM – 1:45 PM",
         park: "Universal Studios FL • Diagon Alley", isWizard: true,
         title: "Universal Studios Florida — Diagon Alley, Ollivanders & Knockturn Alley",
-        detail: "Walk straight back through London into Diagon Alley: ride Harry Potter and the Escape from Gringotts, grab Frozen Butterbeers, visit Ollivanders, explore Knockturn Alley, and cast interactive wand spells."
+        detail: "Walk straight back through London into Diagon Alley: ride Harry Potter and the Escape from Gringotts, grab Frozen Butterbeers, visit Ollivanders, explore Knockturn Alley, and cast interactive wand spells.",
+        specs: [
+          { lbl: "⚡ Ride Order:", txt: "Enter Universal Studios Florida, walk past the lagoon to London, slip through the brick wall into Diagon Alley, and ride Harry Potter and the Escape from Gringotts first." },
+          { lbl: "🪄 Wand & Spells:", txt: "Visit Ollivanders Wand Shop for the wand ceremony, then duck into shaded Knockturn Alley to cast Dark Arts window spells out of the midday sun." },
+          { lbl: "🍺 Butterbeer Stop:", txt: "Grab Frozen Butterbeers at Fountain of Fair Fortune or The Hopping Pot and watch the Ukrainian Ironbelly dragon breathe fire atop Gringotts." }
+        ]
       },
       {
         id: "ev-26-3", day: "dec26", dayLabel: "Sat, Dec 26", time: "2:15 PM – 5:30 PM",
         park: "All-Star Music Resort", isWizard: false,
         title: "Check In at Disney's All-Star Music Resort (Two Connecting Rooms)",
-        detail: "Use Direct-to-Room check-in to head straight to your Two Connecting (Joined) Rooms and recharge."
+        detail: "Use Direct-to-Room check-in to head straight to your Two Connecting (Joined) Rooms and recharge.",
+        specs: [
+          { lbl: "🏨 Room Setup:", txt: "Open My Disney Experience for your room numbers and unlock your Two Connecting (Joined) Rooms directly via MagicBands (Adam & Sarah) or linked iPhones." },
+          { lbl: "🔌 Recharge Window:", txt: "Plug in all 6 iPhones, Anker MagSafe battery packs, and MagicBands while everyone rests before tomorrow's 7:30 AM Early Entry rope drop." }
+        ]
       },
       {
         id: "ev-26-4", day: "dec26", dayLabel: "Sat, Dec 26", time: "6:00 PM – 9:30 PM",
         park: "Disney Springs", isWizard: false,
         title: "Bus to Disney Springs for Evening Dinner & Holiday Stroll",
-        detail: "Take the complimentary Disney bus to Disney Springs for dinner and festive holiday lights."
+        detail: "Take the complimentary Disney resort bus to Disney Springs for dinner and festive Christmas Tree Stroll lights.",
+        specs: [
+          { lbl: "🚌 Resort Bus:", txt: "Leave the Dodge Grand Caravan parked at All-Star Music and catch the complimentary Disney bus straight to Disney Springs." },
+          { lbl: "🎄 Evening Pace:", txt: "Enjoy an easy dinner, stroll the Christmas Tree Stroll & holiday lights, and head back on the resort bus by 9:30 PM for sleep." }
+        ]
       },
       {
         id: "ev-27-1", day: "dec27", dayLabel: "Sun, Dec 27", time: "7:30 AM – 10:15 AM",
         park: "Animal Kingdom (4-Park Marathon #1)", isWizard: false,
         title: "Animal Kingdom Rope Drop (7:30 AM Early Entry)",
-        detail: "Catch the 6:45 AM resort bus to rope drop Avatar Flight of Passage, Na'vi River Journey, Kilimanjaro Safaris, and Expedition Everest, plus Starbucks #1 at Creature Comforts."
+        detail: "Catch the 6:45 AM resort bus to rope drop Avatar Flight of Passage, plus optional Na'vi River Journey*, Kilimanjaro Safaris*, Expedition Everest*, and Starbucks #1 at Creature Comforts.",
+        specs: [
+          { lbl: "🚌 Early Bus:", txt: "Board the 6:45 AM All-Star Music bus to Animal Kingdom so you clear security ahead of 7:30 AM Early Entry." },
+          { lbl: "🎢 Ride Strategy:", txt: "Must-Do: Walk briskly with the Pandora rope-drop wave straight to Avatar Flight of Passage. Optional Bonus (*): Na'vi River Journey*, Kilimanjaro Safaris*, and Expedition Everest* as lines allow." },
+          { lbl: "☕ Starbucks #1:", txt: "Mobile Order coffee & breakfast bites at Creature Comforts on Discovery Island before catching the 10:15 AM bus to Hollywood Studios." }
+        ]
       },
       {
         id: "ev-27-2", day: "dec27", dayLabel: "Sun, Dec 27", time: "10:30 AM – 1:15 PM",
         park: "Hollywood Studios (4-Park Marathon #2)", isWizard: false,
         title: "Hollywood Studios — Rise of the Resistance, Slinky Dog, Tower & Toy Story Mania",
-        detail: "Direct bus to Hollywood Studios for Star Wars: Rise of the Resistance, Slinky Dog Dash, Tower of Terror, Toy Story Mania, and Popcorn Refill #1."
+        detail: "Direct bus to Hollywood Studios for Star Wars: Rise of the Resistance, Slinky Dog Dash, Tower of Terror*, Toy Story Mania*, and Popcorn Refill #1.",
+        specs: [
+          { lbl: "🚌 Park Hop:", txt: "Take the direct park-to-park bus from Animal Kingdom to Hollywood Studios (~10:15 AM departure)." },
+          { lbl: "🎢 Ride Order:", txt: "Hit Star Wars: Rise of the Resistance in Galaxy's Edge, then Slinky Dog Dash & Toy Story Mania!* in Toy Story Land, plus Tower of Terror* on Sunset Blvd." },
+          { lbl: "🍿 Snack Stop:", txt: "Grab Popcorn Refill #1 at the Hollywood Blvd hub before walking out to the Skyliner station at ~1:20 PM." }
+        ]
       },
       {
         id: "ev-27-3", day: "dec27", dayLabel: "Sun, Dec 27", time: "1:20 PM – 4:45 PM",
         park: "EPCOT (4-Park Marathon #3)", isWizard: false,
         title: "Skyliner to EPCOT & Guardians LL Single Pass (2:05 PM – 3:05 PM)",
-        detail: "Glide on the Skyliner (~1:20 PM) to EPCOT International Gateway, ride Guardians of the Galaxy: Cosmic Rewind (CONFIRMED 2:05–3:05 PM LL for all 6 guests), grab UK Fish & Chips, and ride Soarin' & Spaceship Earth."
+        detail: "Glide on the Skyliner (~1:20 PM) to EPCOT International Gateway (~1:50 PM), ride Guardians of the Galaxy: Cosmic Rewind (CONFIRMED 2:05–3:05 PM LL for all 6 guests), grab UK Fish & Chips, and ride Soarin' & Spaceship Earth.",
+        specs: [
+          { lbl: "🚡 Skyliner Transit:", txt: "Board the Disney Skyliner at Hollywood Studios around 1:20 PM (transfer at Caribbean Beach) to arrive at EPCOT's International Gateway by ~1:50 PM." },
+          { lbl: "⚡ Confirmed LL:", txt: "Walk straight across to World Discovery to tap into Guardians of the Galaxy: Cosmic Rewind during your 2:05 PM – 3:05 PM Single Pass window (all 6 guests)." },
+          { lbl: "🐟 Lunch & Rides:", txt: "Grab shareable Fish & Chips at Yorkshire County Fish Shop (UK), then ride Soarin' Around the World and Spaceship Earth before exiting the front gate at 4:45 PM." }
+        ]
       },
       {
-        id: "ev-27-4", day: "dec27", dayLabel: "Sun, Dec 27", time: "4:45 PM – 6:15 PM",
+        id: "ev-27-4", day: "dec27", dayLabel: "Sun, Dec 27", time: "5:15 PM – 6:15 PM",
         park: "Animal Kingdom at Dusk", isWizard: false,
-        title: "Bus Back to Animal Kingdom at Dusk (Sunset 5:36 PM)",
-        detail: "Board the ~4:45 PM bus back to Animal Kingdom right before the 5:36 PM sunset to see Pandora — The World of Avatar light up in full bioluminescent glow."
+        title: "Direct Bus Back to Animal Kingdom at Dusk (Sunset 5:36 PM)",
+        detail: "Board the ~4:45 PM direct bus back to Animal Kingdom right before the 5:36 PM sunset to see Pandora — The World of Avatar light up in full bioluminescent glow.",
+        specs: [
+          { lbl: "🌅 Sunset Timing:", txt: "Catch the ~4:45 PM bus from EPCOT's front bus loop back to Animal Kingdom so you enter Pandora right as the 5:36 PM sunset transitions into full dark." },
+          { lbl: "📸 Bioluminescence:", txt: "Walk the glowing Valley of Mo'ara paths and floating mountains for family night photos before hopping the bus to Magic Kingdom." }
+        ]
       },
       {
         id: "ev-27-5", day: "dec27", dayLabel: "Sun, Dec 27", time: "6:45 PM – 11:00 PM",
         park: "Magic Kingdom (4-Park Marathon #4)", isWizard: false,
         title: "Magic Kingdom Fireworks, Haunted Mansion, Pirates & Starlight Fries",
-        detail: "Watch 8:00 PM Minnie's Wonderful Christmastime Fireworks, ride Haunted Mansion & Pirates of the Caribbean right after fireworks, refuel with Cosmic Ray's Starlight Café fries (Classic & Black Garlic Truffle Parmesan), and close out with Space Mountain / Seven Dwarfs Mine Train."
+        detail: "Watch 8:00 PM Minnie's Wonderful Christmastime Fireworks, ride Haunted Mansion & Pirates of the Caribbean right after fireworks, refuel with Cosmic Ray's Starlight Café fries (Classic & Black Garlic Truffle Parmesan), and close out with Space Mountain / Seven Dwarfs Mine Train.",
+        specs: [
+          { lbl: "🎆 8:00 PM Fireworks:", txt: "Take the direct bus from Animal Kingdom to Magic Kingdom (~6:45 PM) and claim a Main Street / Hub spot for Minnie's Wonderful Christmastime Fireworks at 8:00 PM." },
+          { lbl: "👻 Back-to-Back Rides:", txt: "Immediately after the finale, walk straight to Liberty Square for Haunted Mansion, then cut through to Adventureland for Pirates of the Caribbean." },
+          { lbl: "🍟 Starlight Fries & Close:", txt: "Mobile Order Classic French Fries & Black Garlic Truffle Parmesan Fries at Cosmic Ray's Starlight Café in Tomorrowland, then close the park on Space Mountain or Seven Dwarfs Mine Train." }
+        ]
       },
       {
-        id: "ev-28-1", day: "dec28", dayLabel: "Mon, Dec 28", time: "8:00 AM – 4:15 PM",
+        id: "ev-28-1", day: "dec28", dayLabel: "Mon, Dec 28", time: "8:30 AM – 4:00 PM",
         park: "Magic Kingdom", isWizard: false,
-        title: "Magic Kingdom — Rides, Dole Whips, Sarah's Gingerbread & Brooklyn's Castle Photos",
-        detail: "Ride Seven Dwarfs Mine Train, TRON Lightcycle / Run*, Peter Pan's Flight, and Jungle Cruise; grab Dole Whips at Aloha Isle, Sarah's Mickey-Shaped Gingerbread Cookies on Main Street U.S.A. (early afternoon before sellout!), and Brooklyn's Class of 2027 Senior Graduation Photos at Cinderella Castle."
+        title: "Magic Kingdom — Rides, Brooklyn's Castle Photos, Dole Whips & Sarah's Gingerbread",
+        detail: "Morning rope drop for Seven Dwarfs Mine Train, Space Mountain, TRON Lightcycle / Run*, Peter Pan's Flight* & Jungle Cruise*; Brooklyn's Class of 2027 Senior Graduation Photos at Cinderella Castle; Dole Whips at Aloha Isle & Sarah's Mickey-Shaped Gingerbread Cookies on Main Street U.S.A.",
+        specs: [
+          { lbl: "🎢 Morning & Bonus (*):", txt: "Knock out Seven Dwarfs Mine Train and Space Mountain early, plus Optional Bonus (*) rides TRON Lightcycle / Run*, Peter Pan's Flight*, and Jungle Cruise*." },
+          { lbl: "🎓 Senior Photos:", txt: "Take 20 minutes at the East Plaza Cinderella Castle lawn during bright morning light for Brooklyn's Class of 2027 Senior Graduation Photos." },
+          { lbl: "🍍🍪 Snack Priority:", txt: "Mobile Order Pineapple Dole Whips at Aloha Isle, and grab Sarah's Mickey-Shaped Gingerbread Cookies at Main Street Confectionery / Bakery in the early afternoon before they sell out!" }
+        ]
       },
       {
-        id: "ev-28-2", day: "dec28", dayLabel: "Mon, Dec 28", time: "4:45 PM – 9:30 PM",
+        id: "ev-28-2", day: "dec28", dayLabel: "Mon, Dec 28", time: "4:15 PM – 9:30 PM",
         park: "EPCOT Finale", isWizard: false,
         title: "Monorail to EPCOT Evening — Les Halles, Candlelight & Luminous",
-        detail: "Dinner at Les Halles Boulangerie-Patisserie (France), Test Track* (Single Rider/standby), 6:30 PM Candlelight Processional narrated by Eva Longoria, Living with the Land Glimmering Greenhouses holiday lights (before 9:00 PM), and Luminous fireworks at 9:15 PM."
+        detail: "Dinner at Les Halles Boulangerie-Patisserie (France), Test Track* (Single Rider/standby), 6:30 PM Candlelight Processional narrated by Eva Longoria, Living with the Land Glimmering Greenhouses holiday lights (before 9:00 PM), and Luminous fireworks at 9:15 PM.",
+        specs: [
+          { lbl: "🚝 Monorail Hop:", txt: "Ride the Express Monorail from Magic Kingdom to TTC and transfer to the EPCOT Monorail (~4:15 PM) for iconic aerial views of Spaceship Earth." },
+          { lbl: "🥖 Dinner & Show:", txt: "Grab warm baguettes, croissants & pastries at Les Halles in France, then watch the 6:30 PM Candlelight Processional narrated by Eva Longoria." },
+          { lbl: "🎄 Finale Loop:", txt: "Ride Test Track* (Single Rider/standby) and Living with the Land's Glimmering Greenhouses (before the 9:00 PM cutoff), then watch Luminous The Symphony of Us at 9:15 PM." }
+        ]
       },
       {
         id: "ev-29-1", day: "dec29", dayLabel: "Tue, Dec 29", time: "7:15 AM – 4:00 PM",
-        park: "Departure • San Antonio", isWizard: false,
-        title: "Pack Up Two Connecting Rooms, Return Turo Caravan at MCO & Fly Home",
-        detail: "Pack up two connecting rooms at All-Star Music, load all 6 carry-ons, drop off the Dodge Grand Caravan at Turo MCO by 8:30 AM, and fly home."
+        park: "Departure • IAH → San Antonio", isWizard: false,
+        title: "Pack 6 Carry-Ons, Return Turo Caravan at MCO, Fly to IAH & Drive Home",
+        detail: "Pack up two connecting rooms at All-Star Music, load all 6 carry-ons, drop off the Dodge Grand Caravan at Turo MCO by 8:30 AM, fly to Houston (IAH), and drive home to San Antonio.",
+        specs: [
+          { lbl: "🧳 Checkout & Load:", txt: "Do a final sweep of both connecting rooms at All-Star Music by 7:15 AM and load all 6 carry-ons into the Dodge Grand Caravan." },
+          { lbl: "🚐 Turo Drop-Off & Flight:", txt: "Refuel near MCO, return the Dodge Grand Caravan at the Turo lot by 8:30 AM, fly back to IAH, and drive home to San Antonio." }
+        ]
       }
     ];
 
@@ -910,8 +1039,8 @@
       { id: "rd-1", park: "USF", parkLabel: "Universal Studios FL", name: "Harry Potter and the Escape from Gringotts", must: true, isWizard: true, note: "Sat Dec 26 • Diagon Alley headliner" },
       { id: "rd-2", park: "USF", parkLabel: "Universal Studios FL", name: "Ollivanders & Knockturn Alley Interactive Wand Spells", must: true, isWizard: true, note: "Sat Dec 26 • Diagon Alley & Knockturn Alley" },
       { id: "rd-3", park: "AK", parkLabel: "Animal Kingdom", name: "Avatar Flight of Passage", must: true, isWizard: false, note: "Sun Dec 27 • 7:30 AM Early Entry rope drop" },
-      { id: "rd-4", park: "AK", parkLabel: "Animal Kingdom", name: "Na'vi River Journey", must: true, isWizard: false, note: "Sun Dec 27 • Morning Pandora boat ride" },
-      { id: "rd-5", park: "AK", parkLabel: "Animal Kingdom", name: "Kilimanjaro Safaris", must: true, isWizard: false, note: "Sun Dec 27 • Morning savanna expedition" },
+      { id: "rd-4", park: "AK", parkLabel: "Animal Kingdom", name: "Na'vi River Journey*", must: false, isWizard: false, note: "Optional Bonus • Sun morning Pandora boat ride" },
+      { id: "rd-5", park: "AK", parkLabel: "Animal Kingdom", name: "Kilimanjaro Safaris*", must: false, isWizard: false, note: "Optional Bonus • Sun morning savanna expedition" },
       { id: "rd-6", park: "AK", parkLabel: "Animal Kingdom", name: "Expedition Everest*", must: false, isWizard: false, note: "Optional Bonus • Sun morning Yeti coaster" },
       { id: "rd-7", park: "AK", parkLabel: "Animal Kingdom", name: "Pandora Bioluminescent Night Walk", must: true, isWizard: false, note: "Sun Dec 27 • ~4:45 PM bus return (Sunset 5:36 PM)" },
       { id: "rd-8", park: "HS", parkLabel: "Hollywood Studios", name: "Star Wars: Rise of the Resistance", must: true, isWizard: false, note: "Sun Dec 27 • Midday headliner" },
@@ -922,13 +1051,14 @@
       { id: "rd-13", park: "EP", parkLabel: "EPCOT", name: "Soarin' Around the World", must: true, isWizard: false, note: "Sun Dec 27 • The Land Pavilion" },
       { id: "rd-14", park: "EP", parkLabel: "EPCOT", name: "Spaceship Earth", must: true, isWizard: false, note: "Sun Dec 27 • Iconic geodesic sphere" },
       { id: "rd-15", park: "EP", parkLabel: "EPCOT", name: "Living with the Land: Glimmering Greenhouses", must: true, isWizard: false, note: "Mon Dec 28 • Ride before 9:00 PM holiday cutoff" },
-      { id: "rd-16", park: "EP", parkLabel: "EPCOT", name: "Test Track*", must: false, isWizard: false, note: "Optional Bonus • Mon evening Single Rider / standby" },
-      { id: "rd-17", park: "MK", parkLabel: "Magic Kingdom", name: "Haunted Mansion", must: true, isWizard: false, note: "Sun Dec 27 • Immediately after 8:00 PM fireworks" },
-      { id: "rd-18", park: "MK", parkLabel: "Magic Kingdom", name: "Pirates of the Caribbean", must: true, isWizard: false, note: "Sun Dec 27 • Right after Haunted Mansion" },
-      { id: "rd-19", park: "MK", parkLabel: "Magic Kingdom", name: "Seven Dwarfs Mine Train", must: true, isWizard: false, note: "Sun late night or Mon morning" },
-      { id: "rd-20", park: "MK", parkLabel: "Magic Kingdom", name: "Space Mountain", must: true, isWizard: false, note: "Sun late night or Mon morning" },
-      { id: "rd-21", park: "MK", parkLabel: "Magic Kingdom", name: "TRON Lightcycle / Run*", must: false, isWizard: false, note: "Optional Bonus • Mon morning/afternoon Tomorrowland" },
-      { id: "rd-22", park: "MK", parkLabel: "Magic Kingdom", name: "Peter Pan's Flight & Jungle Cruise", must: true, isWizard: false, note: "Mon Dec 28 • Classic Magic Kingdom favorites" }
+      { id: "rd-16", park: "EP", parkLabel: "EPCOT", name: "Remy's Ratatouille Adventure*", must: false, isWizard: false, note: "Optional Bonus • France Pavilion Single Rider / standby" },
+      { id: "rd-17", park: "EP", parkLabel: "EPCOT", name: "Test Track*", must: false, isWizard: false, note: "Optional Bonus • Mon evening Single Rider / standby" },
+      { id: "rd-18", park: "MK", parkLabel: "Magic Kingdom", name: "Haunted Mansion", must: true, isWizard: false, note: "Sun Dec 27 • Immediately after 8:00 PM fireworks" },
+      { id: "rd-19", park: "MK", parkLabel: "Magic Kingdom", name: "Pirates of the Caribbean", must: true, isWizard: false, note: "Sun Dec 27 • Right after Haunted Mansion" },
+      { id: "rd-20", park: "MK", parkLabel: "Magic Kingdom", name: "Seven Dwarfs Mine Train", must: true, isWizard: false, note: "Sun late night or Mon morning" },
+      { id: "rd-21", park: "MK", parkLabel: "Magic Kingdom", name: "Space Mountain", must: true, isWizard: false, note: "Sun late night or Mon morning" },
+      { id: "rd-22", park: "MK", parkLabel: "Magic Kingdom", name: "TRON Lightcycle / Run*", must: false, isWizard: false, note: "Optional Bonus • Mon morning/afternoon Tomorrowland" },
+      { id: "rd-23", park: "MK", parkLabel: "Magic Kingdom", name: "Peter Pan's Flight & Jungle Cruise*", must: false, isWizard: false, note: "Optional Bonus • Mon classic Magic Kingdom favorites" }
     ];
 
     // =========================================================================
@@ -959,12 +1089,12 @@
           </svg>
         `,
         pins: [
-          { id: "mk1", num: "1", x: 300, y: 202, type: "photo", catLabel: "Photo Spot", title: "Brooklyn's Class of 2027 Castle Senior Photos", land: "Cinderella Castle Hub", tip: "Mon Afternoon: 20-minute senior graduation photo shoot at the East Plaza Castle lawn.", restroom: "Restrooms along path between Main Street & Tomorrowland" },
+          { id: "mk1", num: "1", x: 300, y: 202, type: "photo", catLabel: "Photo Spot", title: "Brooklyn's Class of 2027 Castle Senior Photos", land: "Cinderella Castle Hub", tip: "Mon Morning: 20-minute senior graduation photo shoot at the East Plaza Castle lawn.", restroom: "Restrooms along path between Main Street & Tomorrowland" },
           { id: "mk2", num: "2", x: 300, y: 336, type: "food", catLabel: "Snack & Bakery", title: "Sarah's Mickey Gingerbread Cookies & Main St Bakery", land: "Main Street, U.S.A.", tip: "Grab Sarah's Mickey-Shaped Gingerbread Cookies early afternoon before evening crowds sell them out!", restroom: "Large restrooms right beside Casey's Corner" },
           { id: "mk3", num: "3", x: 236, y: 184, type: "ride", catLabel: "Must-Do Ride", title: "Haunted Mansion", land: "Liberty Square", tip: "Sun Night: Walk straight here immediately after the 8:00 PM fireworks.", restroom: "Tangled Restrooms between Liberty Square & Fantasyland" },
-          { id: "mk4", num: "4", x: 112, y: 322, type: "ride", catLabel: "Must-Do Ride", title: "Pirates of the Caribbean & Jungle Cruise", land: "Adventureland", tip: "Sun Night: Ride Pirates back-to-back right after Haunted Mansion; Jungle Cruise Mon morning.", restroom: "Adventureland Restrooms right outside Pirates exit" },
+          { id: "mk4", num: "4", x: 112, y: 322, type: "ride", catLabel: "Must-Do & Bonus (*)", title: "Pirates of the Caribbean & Jungle Cruise*", land: "Adventureland", tip: "Sun Night: Ride Pirates (Must-Do) right after Haunted Mansion; Jungle Cruise* is an optional Mon bonus.", restroom: "Adventureland Restrooms right outside Pirates exit" },
           { id: "mk5", num: "5", x: 178, y: 300, type: "food", catLabel: "Snack & Dole Whip", title: "Aloha Isle (Pineapple Dole Whips)", land: "Adventureland Entrance", tip: "Mon Midday: Mobile Order Dole Whips & floats.", restroom: "Restrooms near Sunshine Tree Terrace / Pirates exit" },
-          { id: "mk6", num: "6", x: 326, y: 108, type: "ride", catLabel: "Must-Do Ride", title: "Seven Dwarfs Mine Train & Peter Pan's Flight", land: "Fantasyland", tip: "Sun late night or Mon morning Fantasyland headliners.", restroom: "Pinocchio Village Haus or Tangled Restrooms" },
+          { id: "mk6", num: "6", x: 326, y: 108, type: "ride", catLabel: "Must-Do & Bonus (*)", title: "Seven Dwarfs Mine Train & Peter Pan's Flight*", land: "Fantasyland", tip: "Seven Dwarfs (Must-Do) Sun late night or Mon morning; Peter Pan's Flight* is an optional Mon bonus.", restroom: "Pinocchio Village Haus or Tangled Restrooms" },
           { id: "mk7", num: "7", x: 416, y: 215, type: "food", catLabel: "Meal & Fries", title: "Cosmic Ray's Starlight Café (Dinner & Fries)", land: "Tomorrowland", tip: "Sun Night: Classic Fries & Black Garlic Truffle Parmesan Fries after Pirates.", restroom: "Indoor restrooms right inside Cosmic Ray's" },
           { id: "mk8", num: "8", x: 506, y: 198, type: "ride", catLabel: "Must-Do & Bonus (*)", title: "Space Mountain & TRON Lightcycle / Run*", land: "Tomorrowland East", tip: "Space Mountain Sun late night / Mon morning; TRON* optional bonus.", restroom: "Restrooms directly beside Space Mountain exit" }
         ]
@@ -992,12 +1122,12 @@
           </svg>
         `,
         pins: [
-          { id: "ep1", num: "1", x: 446, y: 168, type: "ride", catLabel: "Must-Do LL Ride", title: "Guardians of the Galaxy: Cosmic Rewind [CONFIRMED LL]", land: "World Discovery", tip: "Sun Dec 27 (2:05–3:05 PM LL): Head straight here after arriving on the Skyliner (~1:20 PM)!", restroom: "Restrooms right outside Guardians exit / Connections Eatery" },
-          { id: "ep2", num: "2", x: 126, y: 332, type: "food", catLabel: "Meal & Bakery", title: "Les Halles Boulangerie-Patisserie (France)", land: "France Pavilion (Skyliner Gateway)", tip: "Mon Evening: Baguettes, croissants & pastries right beside the Skyliner.", restroom: "Restrooms tucked beside Les Halles Bakery exit" },
-          { id: "ep3", num: "3", x: 160, y: 268, type: "food", catLabel: "Meal & Fish/Chips", title: "Yorkshire County Fish Shop (Fish & Chips)", land: "United Kingdom Pavilion", tip: "Sun Afternoon: Shareable hot Fish & Chips on the lagoon.", restroom: "Restrooms behind Rose & Crown Pub" },
-          { id: "ep4", num: "4", x: 160, y: 168, type: "ride", catLabel: "Must-Do Ride", title: "Soarin' & Living with the Land (Christmas Lights)", land: "The Land Pavilion", tip: "Soarin' Sun afternoon; Living with the Land Mon evening before 9:00 PM.", restroom: "Lower level restrooms inside The Land next to Sunshine Seasons" },
-          { id: "ep5", num: "5", x: 458, y: 222, type: "bonus", catLabel: "Optional Bonus (*)", title: "Test Track* (Single Rider / Standby)", land: "World Discovery", tip: "Mon Evening: Ride before 9:00 PM cutoff.", restroom: "Connections Eatery restrooms nearby" },
-          { id: "ep6", num: "6", x: 300, y: 406, type: "photo", catLabel: "Holiday Show", title: "6:30 PM Candlelight Processional (Eva Longoria)", land: "America Gardens Theatre", tip: "Mon 6:30 PM: Watch from the promenade walkway behind the seating area.", restroom: "Restrooms on the west side of The American Adventure" }
+          { id: "ep1", num: "1", x: 468, y: 158, type: "ride", catLabel: "CONFIRMED LL 2:05 PM", title: "Guardians of the Galaxy: Cosmic Rewind", land: "World Discovery", tip: "CONFIRMED Sun Dec 27 LL Single Pass (2:05 PM – 3:05 PM for all 6 guests)! Arrive via Skyliner ~1:50 PM.", restroom: "Restrooms right outside Guardians & Creations Shop" },
+          { id: "ep2", num: "2", x: 162, y: 168, type: "ride", catLabel: "Must-Do Rides", title: "Soarin' & Living with the Land (Glimmering Greenhouses)", land: "The Land Pavilion", tip: "Sun afternoon Soarin'; Mon evening ride Living with the Land before 9:00 PM holiday lights cutoff.", restroom: "Large indoor restrooms on lower level of The Land" },
+          { id: "ep3", num: "3", x: 300, y: 74, type: "ride", catLabel: "Must-Do Ride", title: "Spaceship Earth", land: "World Celebration", tip: "Sun afternoon before exiting the front gate (~4:45 PM) for the Animal Kingdom bus.", restroom: "Restrooms just east of Spaceship Earth" },
+          { id: "ep4", num: "4", x: 446, y: 204, type: "bonus", catLabel: "Optional Bonus (*)", title: "Test Track*", land: "World Discovery", tip: "Mon Evening: Optional bonus Single Rider or standby before Candlelight.", restroom: "Restrooms next to Test Track exit" },
+          { id: "ep5", num: "5", x: 154, y: 312, type: "food", catLabel: "Dinner & Fish/Chips", title: "UK Fish & Chips + France Les Halles & Remy*", land: "UK & France Pavilions", tip: "Sun lunch Fish & Chips (UK); Mon dinner at Les Halles + optional Remy's Ratatouille Adventure*.", restroom: "Restrooms between UK & France / International Gateway" },
+          { id: "ep6", num: "6", x: 300, y: 408, type: "photo", catLabel: "Show & Fireworks", title: "Candlelight Processional (6:30 PM) & Luminous (9:15 PM)", land: "America Gardens & Lagoon", tip: "Mon Evening: Eva Longoria narrates at 6:30 PM; Luminous fireworks at 9:15 PM.", restroom: "Restrooms right beside American Adventure" }
         ]
       },
       HS: {
@@ -1045,9 +1175,9 @@
           </svg>
         `,
         pins: [
-          { id: "ak1", num: "1", x: 108, y: 222, type: "ride", catLabel: "Must-Do Rides", title: "Flight of Passage, Na'vi River & Pandora Dusk Walk", land: "Pandora — The World of Avatar", tip: "7:30 AM Early Entry rope drop; return via ~4:45 PM bus (Sunset 5:36 PM) for glowing trails!", restroom: "Pandora Restrooms right outside Flight of Passage exit" },
+          { id: "ak1", num: "1", x: 108, y: 222, type: "ride", catLabel: "Must-Do & Bonus (*)", title: "Flight of Passage, Pandora Dusk Walk & Na'vi River*", land: "Pandora — The World of Avatar", tip: "7:30 AM Early Entry rope drop for Flight of Passage (Must-Do) + optional Na'vi River Journey*; return via ~4:45 PM bus (Sunset 5:36 PM) for glowing trails!", restroom: "Pandora Restrooms right outside Flight of Passage exit" },
           { id: "ak2", num: "2", x: 270, y: 268, type: "food", catLabel: "Starbucks #1", title: "Creature Comforts (Starbucks #1)", land: "Discovery Island", tip: "Sun Morning: Grab coffee before boarding the bus to Hollywood Studios.", restroom: "Discovery Island restrooms near Flame Tree Barbecue" },
-          { id: "ak3", num: "3", x: 488, y: 130, type: "bonus", catLabel: "Must-Do & Bonus (*)", title: "Kilimanjaro Safaris & Expedition Everest*", land: "Africa & Asia", tip: "Sun Morning: Safaris & optional Yeti coaster.", restroom: "Restrooms near Anandapur / Everest entrance" }
+          { id: "ak3", num: "3", x: 488, y: 130, type: "bonus", catLabel: "Optional Bonus (*)", title: "Kilimanjaro Safaris* & Expedition Everest*", land: "Africa & Asia", tip: "Sun Morning: Optional bonus savanna & Yeti coaster rides if lines are short.", restroom: "Restrooms near Anandapur / Everest entrance" }
         ]
       },
       USF: {
@@ -1135,13 +1265,13 @@
       { id: "bat1", title: "Turn on Low Power Mode at 100% each morning", detail: "Halts background app refresh without lowering iPhone camera quality." },
       { id: "bat2", title: "Switch Cellular Data from 5G to LTE", detail: "Settings > Cellular > Cellular Data Options > Voice & Data > LTE (saves huge battery in crowded parks)." },
       { id: "bat3", title: "Toggle off Always On Display", detail: "Settings > Display & Brightness > Always On Display > Off." },
-      { id: "bat4", title: "Carry 5,000–10,000mAh MagSafe pack or FuelRod", detail: "Snap on in standby lines or swap a pre-bought FuelRod free at kiosks inside all 4 parks." }
+      { id: "bat4", title: "Carry 5,000–10,000mAh Anker MagSafe pack or FuelRod", detail: "Snap on in standby lines or swap a pre-bought FuelRod free at kiosks inside all 4 parks." }
     ];
 
     const PACKING_LIST = [
       { id: "pk1", title: "6 Carry-On Bags Only (Zero Checked Bags)", detail: "All 6 carry-ons fit cleanly inside the Turo Dodge Grand Caravan trunk." },
       { id: "pk2", title: "MagicBands (Adam & Sarah) + MDE App on Kids' Phones", detail: "Aden, Brooklyn, Wesley & Elijah have linked profiles in My Disney Experience." },
-      { id: "pk3", title: "MagSafe Battery Packs & Charging Cables", detail: "Charge overnight in your Two Connecting Rooms at All-Star Music." },
+      { id: "pk3", title: "Anker MagSafe Battery Packs & Charging Cables", detail: "Charge overnight in your Two Connecting Rooms at All-Star Music." },
       { id: "pk4", title: "Coordinated Family Outfits by Day", detail: "Sat = Harry Potter | Sun = Custom Etsy Sweaters | Mon = Spirit Jerseys & Disney Tees." }
     ];
 
@@ -1156,6 +1286,7 @@
       mapPark: "MK",
       mapCat: "ALL",
       selectedPin: "mk3",
+      expandedPlan: {},
       donePlan: {},
       doneRides: {},
       donePotter: {},
@@ -1504,7 +1635,6 @@
               const x1 = x0 + colW;
               const xm = x0 + colW * 0.5;
 
-              // Upward triangle (xm, y0) -> (x0, y1) -> (x1, y1)
               const shadeUp = ((r + c) % 3 === 0) ? "rgba(255,255,255,0.16)" : "rgba(15,23,42,0.18)";
               ctx.fillStyle = shadeUp;
               ctx.beginPath();
@@ -1517,7 +1647,6 @@
               ctx.lineWidth = 0.85;
               ctx.stroke();
 
-              // Downward triangle (xm, y0) -> (x1, y1) -> (xm + colW, y0)
               const shadeDn = ((r * 2 + c) % 3 === 0) ? "rgba(226,232,240,0.14)" : "rgba(30,41,59,0.22)";
               ctx.fillStyle = shadeDn;
               ctx.beginPath();
@@ -1571,11 +1700,9 @@
           ctx.closePath();
           ctx.fill();
 
-          // Iconic Red Stripe
           ctx.fillStyle = "#be123c";
           ctx.fillRect(monoX + 6, railY - 4.2, 74, 2);
 
-          // Illuminated Passenger Windows
           ctx.fillStyle = "#fde047";
           for (let win = 0; win < 7; win++) {
             ctx.fillRect(monoX + 12 + win * 9, railY - 6.8, 5.5, 2);
@@ -1732,18 +1859,14 @@
           // Helper for 2-tone lit/shadow Hogwarts tower with crisp moonlit rim edge
           const drawTower = (x, baseY, width, height, spireH) => {
             const half = width * 0.5;
-            // Lit left stone face
             ctx.fillStyle = "#263058";
             ctx.fillRect(x - width * 0.5, baseY - height, width * 0.55, height);
-            // Shadow right stone face
             ctx.fillStyle = "#18203f";
             ctx.fillRect(x + width * 0.05, baseY - height, width * 0.45, height);
-            // Crisp moonlit rim outline
             ctx.strokeStyle = "#7dd3fc";
             ctx.lineWidth = 1.2;
             ctx.strokeRect(x - width * 0.5, baseY - height, width, height);
 
-            // Conical pointed roof
             ctx.fillStyle = "#263058";
             ctx.beginPath();
             ctx.moveTo(x - half - 4, baseY - height);
@@ -1775,9 +1898,9 @@
           });
 
           // Bell Towers & Astronomy Tower & Grand Staircase Tower
-          drawTower(cx - 56, cliffY, 24, 68, 30); // Left Bell Tower
-          drawTower(cx - 24, cliffY, 32, 98, 42); // Grand Staircase Tower
-          drawTower(cx + 12, cliffY, 22, 114, 46); // Tallest Astronomy Tower
+          drawTower(cx - 56, cliffY, 24, 68, 30);
+          drawTower(cx - 24, cliffY, 32, 98, 42);
+          drawTower(cx + 12, cliffY, 22, 114, 46);
 
           // Great Hall with pitched roof & outer battlements (Right Wing)
           ctx.fillStyle = "#263058";
@@ -1786,7 +1909,6 @@
           ctx.lineWidth = 1.2;
           ctx.strokeRect(cx + 24, cliffY - 52, 68, 52);
 
-          // Great Hall Pitched Roof
           ctx.fillStyle = "#18203f";
           ctx.beginPath();
           ctx.moveTo(cx + 21, cliffY - 52);
@@ -1798,7 +1920,6 @@
           ctx.lineWidth = 1.3;
           ctx.stroke();
 
-          // Outer Battlements Turret
           drawTower(cx + 94, cliffY, 18, 44, 22);
 
           // Warm Glowing Amber/Gold Windows & Tall Gothic Stained-Glass Great Hall Windows
@@ -1807,7 +1928,6 @@
           ctx.shadowColor = "#fbbf24";
           ctx.shadowBlur = 7;
 
-          // Tall Gothic Stained-Glass Windows on the Great Hall
           [cx + 34, cx + 48, cx + 62, cx + 76].forEach(gx => {
             ctx.beginPath();
             ctx.arc(gx, cliffY - 34, 3.5, Math.PI, 0);
@@ -1817,7 +1937,6 @@
             ctx.fill();
           });
 
-          // Tower & Turret Windows
           const towerWins = [
             [cx - 58, cliffY - 54], [cx - 58, cliffY - 36], [cx - 58, cliffY - 18],
             [cx - 28, cliffY - 84], [cx - 20, cliffY - 84],
@@ -1846,14 +1965,12 @@
           ctx.lineTo(w, lakeTop);
           ctx.stroke();
 
-          // Rippling golden castle window reflections & moon reflection across the Black Lake
           for (let r = 0; r < 6; r++) {
             const rw = 54 + Math.sin(t * 0.055 + r * 1.1) * 20;
             const rx = cx + Math.cos(t * 0.04 + r) * 6;
             ctx.fillStyle = `rgba(251, 191, 36, ${0.28 - r * 0.035})`;
             ctx.fillRect(rx - rw * 0.5, lakeTop + 9 + r * 11, rw, 2.4);
 
-            // Moon shimmer on right side of lake
             const mw = 18 + Math.sin(t * 0.06 + r) * 7;
             ctx.fillStyle = `rgba(254, 249, 195, ${0.24 - r * 0.03})`;
             ctx.fillRect(moonX - mw * 0.5, lakeTop + 8 + r * 11, mw, 2);
@@ -1918,6 +2035,7 @@
     function renderPlan() {
       const days = [
         { id: "ALL", label: "All Days" },
+        { id: "dec25", label: "Dec 25" },
         { id: "dec26", label: "Dec 26" },
         { id: "dec27", label: "Dec 27" },
         { id: "dec28", label: "Dec 28" },
@@ -1930,18 +2048,32 @@
       const items = state.dayFilter === "ALL" ? PLAN_ITEMS : PLAN_ITEMS.filter(x => x.day === state.dayFilter);
       const cards = items.map(ev => {
         const done = !!state.donePlan[ev.id];
+        const isOpen = !!state.expandedPlan[ev.id];
         const bCls = ev.isWizard ? "badge-potter" : "badge-park";
         const ic = ev.isWizard ? wizardHatIcon("#d8b4fe", 12) : mickeyIcon("#f87171", 11);
+        const specsHtml = isOpen ? `
+          <div class="plan-drawer">
+            ${(ev.specs || []).map(sp => `
+              <div class="plan-drawer-item">
+                <span class="plan-drawer-lbl">${sp.lbl}</span>
+                <span>${sp.txt}</span>
+              </div>
+            `).join("")}
+          </div>
+        ` : "";
+
         return `
-          <div class="card check-row ${done ? "done" : ""}" data-act="togglePlan" data-val="${ev.id}">
-            <div class="check-box">${done ? "✓" : ""}</div>
-            <div style="flex:1; min-width:0;">
+          <div class="card plan-card ${done ? "done" : ""}">
+            <div class="check-box" data-act="togglePlan" data-val="${ev.id}" role="checkbox" aria-checked="${done}" aria-label="Mark ${ev.title} complete">${done ? "✓" : ""}</div>
+            <div style="flex:1; min-width:0;" data-act="expandPlan" data-val="${ev.id}">
               <div style="display:flex; flex-wrap:wrap; gap:5px; align-items:center; margin-bottom:5px;">
                 <span class="badge badge-time">${ev.dayLabel} • ${ev.time}</span>
                 <span class="badge ${bCls}">${ic}<span>${ev.park}</span></span>
+                <span class="expand-pill">${isOpen ? "Hide ▴" : "Details ▾"}</span>
               </div>
               <div class="row-title" style="font-size:13.5px; font-weight:800; color:#ffffff; line-height:1.35;">${ev.title}</div>
               <p style="margin:5px 0 0; font-size:12px; color:#cbd5e1; line-height:1.45;">${ev.detail}</p>
+              ${specsHtml}
             </div>
           </div>
         `;
@@ -1957,6 +2089,7 @@
           <div style="font-size:12px; font-weight:800; color:#fde68a; margin-top:2px;">Sunday, Dec 27 • 2:05 PM – 3:05 PM (6 Guests)</div>
         </div>
         <div class="pill-strip">${pills}</div>
+        <div style="font-size:10.5px; font-weight:800; color:#94a3b8; text-align:center;">Tap any schedule card for step-by-step details • Tap circle to check off</div>
         ${cards}
       `;
     }
@@ -2412,11 +2545,11 @@
             <div>⚡ <strong>Guardians LL Single Pass:</strong> Sunday, Dec 27 • 2:05 PM – 3:05 PM (Adam, Sarah, Aden, Brooklyn, Wesley, Elijah)</div>
             <div>🏨 <strong>Disney's All-Star Music Resort:</strong> Dec 26–29 • Two Connecting (Joined) Rooms • Direct-to-Room Check-In</div>
             <div>🚐 <strong>Turo Dodge Grand Caravan:</strong> Pick up Sat Dec 26 ~9:15 AM • Drop off at MCO Tue Dec 29 by 8:30 AM</div>
-            <div>✈️ <strong>Return Home:</strong> Tue Dec 29 • Fly home from MCO with 6 carry-ons</div>
+            <div>✈️ <strong>Return Home:</strong> Tue Dec 29 • Fly MCO → IAH and drive home to San Antonio with 6 carry-ons</div>
           </div>
         </div>
 
-        ${dividerHtml("iPhone & MagicBand Battery Protocol", false)}
+        ${dividerHtml("iPhone & Anker Battery Protocol", false)}
         ${batCards}
 
         ${dividerHtml("Family Carry-On Packing Checklist", false)}
@@ -2470,6 +2603,10 @@
           render();
         } else if (act === "togglePlan") {
           state.donePlan[val] = !state.donePlan[val];
+          save();
+          render();
+        } else if (act === "expandPlan") {
+          state.expandedPlan[val] = !state.expandedPlan[val];
           save();
           render();
         } else if (act === "rideFilter") {
