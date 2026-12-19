@@ -6,16 +6,16 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="Lopez Orlando '26" />
-  <meta name="theme-color" content="#090d16" />
+  <meta name="theme-color" content="#070b18" />
   <title>Lopez Orlando '26 — Holiday Edition</title>
   <style>
     :root {
-      --bg-dark: #090d16;
-      --card-bg: #111827;
-      --crimson: #b91c1c;
+      --bg-base: #070b18;
+      --surface: #111827;
+      --crimson: #be123c;
       --holly: #15803d;
       --gold: #f59e0b;
-      --gold-light: #fde68a;
+      --gold-soft: #fde68a;
       --text-main: #f8fafc;
       --text-sub: #cbd5e1;
       --text-muted: #94a3b8;
@@ -27,19 +27,32 @@
     }
 
     html, body {
+      width: 100%;
+      height: 100%;
       margin: 0;
       padding: 0;
-      height: 100dvh;
-      max-height: 100dvh;
       overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      background: #090d16;
+      background: #070b18;
       color: #f8fafc;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
 
-    /* CRITICAL MOBILE TAP RELIABILITY */
+    /* EDGE-TO-EDGE FULL-SCREEN APP SHELL (ZERO BOTTOM GAP ON iOS) */
+    #app-shell {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 18% 8%, rgba(190, 18, 60, 0.22), transparent 44%),
+        radial-gradient(circle at 82% 14%, rgba(21, 128, 61, 0.22), transparent 46%),
+        #070b18;
+    }
+
+    /* MOBILE TAP RELIABILITY */
     button, [data-act], a.ext-btn {
       cursor: pointer;
       touch-action: manipulation;
@@ -57,19 +70,22 @@
       position: relative;
       z-index: 50;
       flex-shrink: 0;
-      padding-top: env(safe-area-inset-top, 0px);
+      padding-top: max(10px, env(safe-area-inset-top));
       background: linear-gradient(135deg, #450a0a 0%, #0f172a 50%, #052e16 100%);
       border-bottom: 1.5px solid rgba(245, 158, 11, 0.45);
       box-shadow: 0 4px 16px rgba(0, 0, 0, 0.65);
     }
 
     .holiday-lights {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
       height: 4px;
-      width: 100%;
       pointer-events: none;
       background: repeating-linear-gradient(
         90deg,
-        #b91c1c 0px, #b91c1c 14px,
+        #be123c 0px, #be123c 14px,
         #f59e0b 14px, #f59e0b 20px,
         #15803d 20px, #15803d 34px,
         #f59e0b 34px, #f59e0b 40px
@@ -79,7 +95,7 @@
     .header-bar {
       max-width: 540px;
       margin: 0 auto;
-      padding: 8px 10px;
+      padding: 6px 10px 8px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -97,7 +113,7 @@
       width: 38px;
       height: 38px;
       border-radius: 11px;
-      background: linear-gradient(145deg, rgba(185, 28, 28, 0.55), #0f172a, rgba(21, 128, 61, 0.55));
+      background: linear-gradient(145deg, rgba(190, 18, 60, 0.55), #0f172a, rgba(21, 128, 61, 0.55));
       border: 1.5px solid rgba(253, 230, 138, 0.65);
       display: flex;
       align-items: center;
@@ -158,21 +174,18 @@
     }
 
     .qp-fireworks {
-      background: linear-gradient(135deg, #b91c1c, #15803d);
+      background: linear-gradient(135deg, #be123c, #15803d);
     }
 
     /* SCROLLABLE MIDDLE CONTENT VIEWPORT */
     main#app-scroll {
-      flex: 1;
+      flex: 1 1 auto;
+      min-height: 0;
       overflow-y: auto;
       -webkit-overflow-scrolling: touch;
       position: relative;
       z-index: 10;
-      padding: 12px 12px 28px;
-      background:
-        radial-gradient(circle at 12% 6%, rgba(185, 28, 28, 0.22) 0%, transparent 45%),
-        radial-gradient(circle at 88% 10%, rgba(21, 128, 61, 0.22) 0%, transparent 45%),
-        #090d16;
+      padding: 12px 12px 24px;
     }
 
     .shell {
@@ -193,7 +206,7 @@
     }
 
     .card-festive {
-      background: linear-gradient(145deg, rgba(185, 28, 28, 0.42), rgba(15, 23, 42, 0.96) 55%, rgba(21, 128, 61, 0.42));
+      background: linear-gradient(145deg, rgba(190, 18, 60, 0.42), rgba(15, 23, 42, 0.96) 55%, rgba(21, 128, 61, 0.42));
       border: 1.5px solid rgba(245, 158, 11, 0.55);
     }
 
@@ -235,8 +248,8 @@
     }
 
     .chip-btn.active {
-      background: linear-gradient(135deg, #b91c1c, #f59e0b);
-      color: #090d16;
+      background: linear-gradient(135deg, #be123c, #f59e0b);
+      color: #070b18;
       border-color: #fde68a;
     }
 
@@ -276,7 +289,7 @@
     }
 
     .badge-must {
-      background: rgba(185, 28, 28, 0.88);
+      background: rgba(190, 18, 60, 0.88);
       color: #fef08a;
       border: 1px solid rgba(253, 224, 71, 0.45);
     }
@@ -308,7 +321,7 @@
       height: 24px;
       border-radius: 50%;
       border: 2px solid rgba(245, 158, 11, 0.7);
-      background: #090d16;
+      background: #070b18;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -316,7 +329,7 @@
       margin-top: 2px;
       font-size: 13px;
       font-weight: 900;
-      color: #090d16;
+      color: #070b18;
     }
 
     .check-row.done .check-box {
@@ -329,7 +342,7 @@
       width: 100%;
       height: 14px;
       border-radius: 999px;
-      background: #090d16;
+      background: #070b18;
       border: 1px solid rgba(245, 158, 11, 0.45);
       padding: 2px;
       overflow: hidden;
@@ -340,7 +353,7 @@
       border-radius: 999px;
       background-image: repeating-linear-gradient(
         -45deg,
-        #b91c1c 0px, #b91c1c 9px,
+        #be123c 0px, #be123c 9px,
         #ffffff 9px, #ffffff 18px,
         #15803d 18px, #15803d 25px,
         #ffffff 25px, #ffffff 34px
@@ -354,7 +367,7 @@
       padding: 11px 13px;
       border-radius: 13px;
       border: 1px solid #fde68a;
-      background: linear-gradient(135deg, #b91c1c, #f59e0b 55%, #15803d);
+      background: linear-gradient(135deg, #be123c, #f59e0b 55%, #15803d);
       color: #ffffff;
       font-size: 12.5px;
       font-weight: 900;
@@ -405,8 +418,8 @@
     }
 
     .step-plus {
-      background: linear-gradient(135deg, #b91c1c, #f59e0b);
-      color: #090d16;
+      background: linear-gradient(135deg, #be123c, #f59e0b);
+      color: #070b18;
     }
 
     /* DIVIDERS */
@@ -488,7 +501,7 @@
       animation: pinGlowRing 1.5s infinite ease-in-out;
     }
 
-    .pin-ride { background: #b91c1c; }
+    .pin-ride { background: #be123c; }
     .pin-bonus { background: #0284c7; }
     .pin-food { background: #15803d; }
     .pin-photo { background: #d97706; }
@@ -522,7 +535,7 @@
       border-radius: 16px;
       overflow: hidden;
       border: 2px solid rgba(245, 158, 11, 0.55);
-      background: #050814;
+      background: #070b18;
       position: relative;
       box-shadow: 0 10px 24px rgba(0, 0, 0, 0.65);
     }
@@ -547,7 +560,7 @@
     }
 
     .hud-tag {
-      background: rgba(9, 13, 22, 0.82);
+      background: rgba(7, 11, 24, 0.84);
       border: 1px solid rgba(245, 158, 11, 0.45);
       border-radius: 999px;
       padding: 4px 9px;
@@ -568,17 +581,17 @@
       gap: 6px;
     }
 
-    /* LOCKED BOTTOM 8-TAB NAVIGATION BAR */
+    /* LOCKED BOTTOM 8-TAB NAVIGATION BAR FLUSH TO BOTTOM EDGE */
     nav#bottom-nav {
       position: relative;
       z-index: 50;
       flex-shrink: 0;
-      padding-top: 5px;
-      padding-bottom: calc(env(safe-area-inset-bottom, 4px) + 4px);
+      padding-top: 6px;
+      padding-bottom: max(10px, env(safe-area-inset-bottom));
       padding-left: 2px;
       padding-right: 2px;
-      background: linear-gradient(180deg, rgba(15, 23, 42, 0.99), #090d16);
-      border-top: 1.5px solid rgba(185, 28, 28, 0.55);
+      background: #090e20;
+      border-top: 1.5px solid rgba(190, 18, 60, 0.55);
     }
 
     .nav-bar-grid {
@@ -604,7 +617,7 @@
     }
 
     .tab-btn.active {
-      background: linear-gradient(180deg, rgba(185, 28, 28, 0.42), rgba(21, 128, 61, 0.42));
+      background: linear-gradient(180deg, rgba(190, 18, 60, 0.42), rgba(21, 128, 61, 0.42));
       border-color: rgba(245, 158, 11, 0.55);
       color: #fde68a;
     }
@@ -622,7 +635,7 @@
     #toast-msg {
       position: fixed;
       left: 50%;
-      bottom: 74px;
+      bottom: 78px;
       transform: translateX(-50%) translateY(12px);
       background: #0f172a;
       border: 1.5px solid #f59e0b;
@@ -647,118 +660,120 @@
 </head>
 <body>
 
-  <!-- LOCKED TOP HEADER -->
-  <header id="top-header">
-    <div class="holiday-lights"></div>
-    <div class="header-bar">
-      <div class="brand-group">
-        <div class="castle-emblem">
-          <svg width="26" height="26" viewBox="0 0 64 64" fill="none">
-            <path d="M8 34C16 12 48 12 56 34" stroke="#fde68a" stroke-width="1.8" stroke-dasharray="3 3" stroke-linecap="round"/>
-            <path d="M32 6L29 15H35L32 6Z" fill="#f59e0b"/>
-            <rect x="29.5" y="15" width="5" height="12" fill="#f8fafc"/>
-            <path d="M21 15L18.5 22H23.5L21 15Z" fill="#dc2626"/>
-            <rect x="19" y="22" width="4" height="11" fill="#e2e8f0"/>
-            <path d="M43 15L40.5 22H45.5L43 15Z" fill="#dc2626"/>
-            <rect x="41" y="22" width="4" height="11" fill="#e2e8f0"/>
-            <path d="M14 33H50V53H36V44C36 41.8 34.2 40 32 40C29.8 40 28 41.8 28 44V53H14V33Z" fill="#f8fafc"/>
-            <circle cx="28.3" cy="27.5" r="2.2" fill="#15803d" stroke="#fde68a" stroke-width="0.7"/>
-            <circle cx="35.7" cy="27.5" r="2.2" fill="#15803d" stroke="#fde68a" stroke-width="0.7"/>
-            <circle cx="32" cy="31.2" r="3.7" fill="#15803d" stroke="#fde68a" stroke-width="0.8"/>
-            <circle cx="32" cy="31.2" r="1.4" fill="#090d16"/>
-            <path d="M10 53H54" stroke="#fde68a" stroke-width="2.4" stroke-linecap="round"/>
-          </svg>
+  <div id="app-shell">
+    <!-- LOCKED TOP HEADER -->
+    <header id="top-header">
+      <div class="holiday-lights"></div>
+      <div class="header-bar">
+        <div class="brand-group">
+          <div class="castle-emblem">
+            <svg width="26" height="26" viewBox="0 0 64 64" fill="none">
+              <path d="M8 34C16 12 48 12 56 34" stroke="#fde68a" stroke-width="1.8" stroke-dasharray="3 3" stroke-linecap="round"/>
+              <path d="M32 6L29 15H35L32 6Z" fill="#f59e0b"/>
+              <rect x="29.5" y="15" width="5" height="12" fill="#f8fafc"/>
+              <path d="M21 15L18.5 22H23.5L21 15Z" fill="#dc2626"/>
+              <rect x="19" y="22" width="4" height="11" fill="#e2e8f0"/>
+              <path d="M43 15L40.5 22H45.5L43 15Z" fill="#dc2626"/>
+              <rect x="41" y="22" width="4" height="11" fill="#e2e8f0"/>
+              <path d="M14 33H50V53H36V44C36 41.8 34.2 40 32 40C29.8 40 28 41.8 28 44V53H14V33Z" fill="#f8fafc"/>
+              <circle cx="28.3" cy="27.5" r="2.2" fill="#15803d" stroke="#fde68a" stroke-width="0.7"/>
+              <circle cx="35.7" cy="27.5" r="2.2" fill="#15803d" stroke="#fde68a" stroke-width="0.7"/>
+              <circle cx="32" cy="31.2" r="3.7" fill="#15803d" stroke="#fde68a" stroke-width="0.8"/>
+              <circle cx="32" cy="31.2" r="1.4" fill="#070b18"/>
+              <path d="M10 53H54" stroke="#fde68a" stroke-width="2.4" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <h1>LOPEZ ORLANDO '26</h1>
+            <p>Adam • Sarah • Aden • Brooklyn • Wesley • Elijah</p>
+          </div>
         </div>
-        <div class="brand-text">
-          <h1>LOPEZ ORLANDO '26</h1>
-          <p>Adam • Sarah • Aden • Brooklyn • Wesley • Elijah</p>
+
+        <div class="header-pills">
+          <button type="button" class="quick-pill qp-hogwarts" data-act="tab" data-val="potter">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2L6 17H18L12 2ZM3 19C3 17.9 7 17 12 17C17 17 21 17.9 21 19C21 20.1 17 21 12 21C7 21 3 20.1 3 19Z"/>
+            </svg>
+            <span>Hogwarts</span>
+          </button>
+          <button type="button" class="quick-pill qp-fireworks" data-act="tab" data-val="fireworks">
+            <span>🎆</span>
+            <span>Fireworks</span>
+          </button>
         </div>
       </div>
+    </header>
 
-      <div class="header-pills">
-        <button type="button" class="quick-pill qp-hogwarts" data-act="tab" data-val="potter">
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M12 2L6 17H18L12 2ZM3 19C3 17.9 7 17 12 17C17 17 21 17.9 21 19C21 20.1 17 21 12 21C7 21 3 20.1 3 19Z"/>
+    <!-- SCROLLABLE MIDDLE CONTENT -->
+    <main id="app-scroll">
+      <div id="view-container" class="shell"></div>
+    </main>
+
+    <!-- TOAST -->
+    <div id="toast-msg">Saved</div>
+
+    <!-- LOCKED BOTTOM 8-TAB NAVIGATION BAR -->
+    <nav id="bottom-nav">
+      <div class="nav-bar-grid">
+        <button type="button" class="tab-btn active" data-act="tab" data-val="plan">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+            <path d="M3 21h18M5 21V10l3-2 4 3 4-3 3 2v11M9 21v-5a3 3 0 016 0v5"/>
           </svg>
-          <span>Hogwarts</span>
+          <span>Plan</span>
         </button>
-        <button type="button" class="quick-pill qp-fireworks" data-act="tab" data-val="fireworks">
-          <span>🎆</span>
+        <button type="button" class="tab-btn" data-act="tab" data-val="rides">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+            <path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z"/>
+          </svg>
+          <span>Rides</span>
+        </button>
+        <button type="button" class="tab-btn" data-act="tab" data-val="maps">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+            <path d="M9 18l-6 3V6l6-3 6 3 6-3v15l-6 3-6-3zM9 3v15M15 6v15"/>
+          </svg>
+          <span>Maps</span>
+        </button>
+        <button type="button" class="tab-btn" data-act="tab" data-val="snacks">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+            <path d="M7 11h10l-1.2 9.2A2 2 0 0113.8 22h-3.6a2 2 0 01-2-1.8L7 11zm2-3c0-1.5 1.5-2.5 3-2.5s3 1 3 2.5"/>
+          </svg>
+          <span>Snacks</span>
+        </button>
+        <button type="button" class="tab-btn" data-act="tab" data-val="fireworks">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+            <path d="M12 2v4m0 12v4M4.9 4.9l2.8 2.8m8.6 8.6l2.8 2.8M2 12h4m12 0h4M4.9 19.1l2.8-2.8m8.6-8.6l2.8-2.8"/>
+          </svg>
           <span>Fireworks</span>
         </button>
+        <button type="button" class="tab-btn" data-act="tab" data-val="potter">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2L6 17H18L12 2ZM3 19C3 17.9 7 17 12 17C17 17 21 17.9 21 19C21 20.1 17 21 12 21C7 21 3 20.1 3 19Z"/>
+          </svg>
+          <span>Potter</span>
+        </button>
+        <button type="button" class="tab-btn" data-act="tab" data-val="games">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+            <circle cx="12" cy="12" r="9"/>
+            <polygon points="10 8 16 12 10 16 10 8" fill="currentColor"/>
+          </svg>
+          <span>Games</span>
+        </button>
+        <button type="button" class="tab-btn" data-act="tab" data-val="vault">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
+            <rect x="3" y="8" width="18" height="13" rx="2"/>
+            <path d="M12 8v13M3 12h18M8 8a2.5 2.5 0 014-2 2.5 2.5 0 014 2"/>
+          </svg>
+          <span>Vault</span>
+        </button>
       </div>
-    </div>
-  </header>
-
-  <!-- SCROLLABLE MIDDLE CONTENT -->
-  <main id="app-scroll">
-    <div id="view-container" class="shell"></div>
-  </main>
-
-  <!-- TOAST -->
-  <div id="toast-msg">Saved</div>
-
-  <!-- LOCKED BOTTOM 8-TAB NAVIGATION BAR -->
-  <nav id="bottom-nav">
-    <div class="nav-bar-grid">
-      <button type="button" class="tab-btn active" data-act="tab" data-val="plan">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
-          <path d="M3 21h18M5 21V10l3-2 4 3 4-3 3 2v11M9 21v-5a3 3 0 016 0v5"/>
-        </svg>
-        <span>Plan</span>
-      </button>
-      <button type="button" class="tab-btn" data-act="tab" data-val="rides">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
-          <path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z"/>
-        </svg>
-        <span>Rides</span>
-      </button>
-      <button type="button" class="tab-btn" data-act="tab" data-val="maps">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
-          <path d="M9 18l-6 3V6l6-3 6 3 6-3v15l-6 3-6-3zM9 3v15M15 6v15"/>
-        </svg>
-        <span>Maps</span>
-      </button>
-      <button type="button" class="tab-btn" data-act="tab" data-val="snacks">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
-          <path d="M7 11h10l-1.2 9.2A2 2 0 0113.8 22h-3.6a2 2 0 01-2-1.8L7 11zm2-3c0-1.5 1.5-2.5 3-2.5s3 1 3 2.5"/>
-        </svg>
-        <span>Snacks</span>
-      </button>
-      <button type="button" class="tab-btn" data-act="tab" data-val="fireworks">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
-          <path d="M12 2v4m0 12v4M4.9 4.9l2.8 2.8m8.6 8.6l2.8 2.8M2 12h4m12 0h4M4.9 19.1l2.8-2.8m8.6-8.6l2.8-2.8"/>
-        </svg>
-        <span>Fireworks</span>
-      </button>
-      <button type="button" class="tab-btn" data-act="tab" data-val="potter">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M12 2L6 17H18L12 2ZM3 19C3 17.9 7 17 12 17C17 17 21 17.9 21 19C21 20.1 17 21 12 21C7 21 3 20.1 3 19Z"/>
-        </svg>
-        <span>Potter</span>
-      </button>
-      <button type="button" class="tab-btn" data-act="tab" data-val="games">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
-          <circle cx="12" cy="12" r="9"/>
-          <polygon points="10 8 16 12 10 16 10 8" fill="currentColor"/>
-        </svg>
-        <span>Games</span>
-      </button>
-      <button type="button" class="tab-btn" data-act="tab" data-val="vault">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
-          <rect x="3" y="8" width="18" height="13" rx="2"/>
-          <path d="M12 8v13M3 12h18M8 8a2.5 2.5 0 014-2 2.5 2.5 0 014 2"/>
-        </svg>
-        <span>Vault</span>
-      </button>
-    </div>
-  </nav>
+    </nav>
+  </div>
 
   <script>
     // =========================================================================
     // 1. SANDBOX-SAFE STORAGE WRAPPER
     // =========================================================================
-    const STORE_KEY = "lopez_orlando_26_holiday_v4";
+    const STORE_KEY = "lopez_orlando_26_holiday_v5";
     let memFallback = {};
 
     function readStore() {
@@ -1306,10 +1321,88 @@
       }
     }
 
+    // -------------------------------------------------------------------------
+    // SPACESHIP EARTH CANVAS (FULL GEODESIC TRIANGLES + TWINKLING TREE LIGHTS)
+    // -------------------------------------------------------------------------
+    function drawStar(ctx, cx, cy, spikes, outerR, innerR, color) {
+      let rot = Math.PI / 2 * 3;
+      let step = Math.PI / spikes;
+      ctx.save();
+      ctx.beginPath();
+      ctx.moveTo(cx, cy - outerR);
+      for (let i = 0; i < spikes; i++) {
+        ctx.lineTo(cx + Math.cos(rot) * outerR, cy + Math.sin(rot) * outerR);
+        rot += step;
+        ctx.lineTo(cx + Math.cos(rot) * innerR, cy + Math.sin(rot) * innerR);
+        rot += step;
+      }
+      ctx.closePath();
+      ctx.fillStyle = color;
+      ctx.shadowColor = "#fde047";
+      ctx.shadowBlur = 8;
+      ctx.fill();
+      ctx.restore();
+    }
+
+    function drawFestiveTree(ctx, tx, baseY, scale, tick, phaseOffset) {
+      const tiers = [
+        { w: 28 * scale, h: 18 * scale, yOff: 4 * scale },
+        { w: 22 * scale, h: 16 * scale, yOff: 15 * scale },
+        { w: 15 * scale, h: 14 * scale, yOff: 25 * scale }
+      ];
+
+      // Trunk
+      ctx.fillStyle = "#5c3317";
+      ctx.fillRect(tx - 3 * scale, baseY - 5 * scale, 6 * scale, 5 * scale);
+
+      // Layered pine boughs
+      tiers.forEach((tr, idx) => {
+        ctx.fillStyle = idx === 0 ? "#14532d" : idx === 1 ? "#15803d" : "#16a34a";
+        ctx.beginPath();
+        ctx.moveTo(tx, baseY - tr.yOff - tr.h);
+        ctx.lineTo(tx - tr.w * 0.5, baseY - tr.yOff);
+        ctx.lineTo(tx + tr.w * 0.5, baseY - tr.yOff);
+        ctx.closePath();
+        ctx.fill();
+        ctx.strokeStyle = "#22c55e";
+        ctx.lineWidth = 0.8;
+        ctx.stroke();
+      });
+
+      // Glowing golden star topper
+      const topY = baseY - (25 + 14) * scale - 2;
+      drawStar(ctx, tx, topY, 5, 4.5 * scale, 2.0 * scale, "#fde047");
+
+      // Twinkling multi-color Christmas lights with radial glow halos
+      const bulbs = [
+        { dx: -7, dy: -9, col: "#ef4444" },
+        { dx: 0, dy: -7, col: "#fde047" },
+        { dx: 7, dy: -10, col: "#38bdf8" },
+        { dx: -5, dy: -18, col: "#4ade80" },
+        { dx: 4, dy: -19, col: "#ef4444" },
+        { dx: -2, dy: -28, col: "#fde047" },
+        { dx: 2, dy: -31, col: "#f472b6" }
+      ];
+      bulbs.forEach((b, i) => {
+        const pulse = 0.45 + 0.55 * Math.abs(Math.sin(tick * 0.08 + i * 1.3 + phaseOffset));
+        const bx = tx + b.dx * scale;
+        const by = baseY + b.dy * scale;
+        ctx.save();
+        ctx.globalAlpha = pulse;
+        ctx.fillStyle = b.col;
+        ctx.shadowColor = b.col;
+        ctx.shadowBlur = 7;
+        ctx.beginPath();
+        ctx.arc(bx, by, 2.1 * scale, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      });
+    }
+
     function initEpcotCanvas() {
       try {
         stopCanvas();
-        const canvas = document.getElementById("epcot-fw-canvas");
+        const canvas = document.getElementById("epcot-canvas");
         if (!canvas) return;
         const ctx = canvas.getContext("2d");
         const dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -1319,7 +1412,7 @@
         canvas.height = h * dpr;
         ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-        let monoX = -75;
+        let monoX = -95;
         let t = 0;
 
         const fireAt = (clientX, clientY) => {
@@ -1341,86 +1434,169 @@
           fireAt(e.clientX, e.clientY);
         };
 
-        launchShell(w * 0.5, 92, w, h, ["#dc2626", "#16a34a", "#f59e0b"], "mickey");
+        launchShell(w * 0.5, 86, w, h, ["#dc2626", "#16a34a", "#f59e0b"], "mickey");
 
         function loop() {
           if (state.tab !== "fireworks") return;
           t++;
           const sky = ctx.createLinearGradient(0, 0, 0, h);
-          sky.addColorStop(0, "#040714");
-          sky.addColorStop(0.65, "#0f172a");
+          sky.addColorStop(0, "#050919");
+          sky.addColorStop(0.58, "#0f172a");
           sky.addColorStop(1, "#1e1b4b");
           ctx.fillStyle = sky;
           ctx.fillRect(0, 0, w, h);
 
-          for (let s = 0; s < 26; s++) {
+          // Twinkling night stars
+          for (let s = 0; s < 30; s++) {
             const sx = ((s * 73) % 100) * 0.01 * w;
             const sy = ((s * 41) % 58) * 0.01 * h;
-            ctx.fillStyle = `rgba(255, 250, 220, ${0.3 + 0.5 * Math.abs(Math.sin(t * 0.04 + s))})`;
+            ctx.fillStyle = `rgba(255, 250, 220, ${0.3 + 0.55 * Math.abs(Math.sin(t * 0.04 + s))})`;
             ctx.fillRect(sx, sy, 1.8, 1.8);
           }
 
           const cx = w * 0.5;
           const base = h - 22;
-          const rad = 74;
+          const rad = 76;
           const sy = base - rad - 24;
 
-          ctx.strokeStyle = "#475569";
-          ctx.lineWidth = 4;
+          // Three sturdy metallic support legs anchored to ground plaza
+          ctx.lineCap = "round";
+          ctx.strokeStyle = "#64748b";
+          ctx.lineWidth = 5.5;
           ctx.beginPath();
-          ctx.moveTo(cx - 34, sy + 54); ctx.lineTo(cx - 50, base);
-          ctx.moveTo(cx + 34, sy + 54); ctx.lineTo(cx + 50, base);
+          ctx.moveTo(cx - 38, sy + 52); ctx.lineTo(cx - 56, base);
+          ctx.moveTo(cx + 38, sy + 52); ctx.lineTo(cx + 56, base);
           ctx.stroke();
 
+          ctx.strokeStyle = "#94a3b8";
+          ctx.lineWidth = 4.5;
+          ctx.beginPath();
+          ctx.moveTo(cx, sy + 64); ctx.lineTo(cx, base);
+          ctx.stroke();
+
+          // Geodesic Sphere clipped to dome with interlocking Alucobond silver-blue triangular facets
           ctx.save();
           ctx.beginPath();
           ctx.arc(cx, sy, rad, 0, Math.PI * 2);
           ctx.clip();
-          const sg = ctx.createRadialGradient(cx - 22, sy - 22, 8, cx, sy, rad);
-          sg.addColorStop(0, "#e2e8f0");
-          sg.addColorStop(0.6, "#64748b");
-          sg.addColorStop(1, "#1e293b");
+
+          const sg = ctx.createRadialGradient(cx - 24, sy - 24, 8, cx, sy, rad);
+          sg.addColorStop(0, "#f1f5f9");
+          sg.addColorStop(0.55, "#94a3b8");
+          sg.addColorStop(1, "#334155");
           ctx.fillStyle = sg;
           ctx.fillRect(cx - rad, sy - rad, rad * 2, rad * 2);
 
-          for (let r = -3; r <= 3; r++) {
-            for (let c = -4; c <= 4; c++) {
-              const px = cx + c * 19 + (r % 2) * 9;
-              const py = sy + r * 18;
-              const led = (r + c + Math.floor(t / 30)) % 3;
-              ctx.fillStyle = led === 0 ? "#dc2626" : led === 1 ? "#16a34a" : "#f59e0b";
+          // Latitude bands and alternating upward/downward triangles
+          const rowH = 15;
+          const colW = 18;
+          const rows = Math.ceil((rad * 2) / rowH) + 1;
+          const cols = Math.ceil((rad * 2) / colW) + 2;
+          const startY = sy - rad;
+          const startX = cx - rad - colW;
+
+          for (let r = 0; r < rows; r++) {
+            const y0 = startY + r * rowH;
+            const y1 = y0 + rowH;
+            const shift = (r % 2) * (colW * 0.5);
+            for (let c = 0; c < cols; c++) {
+              const x0 = startX + c * colW + shift;
+              const x1 = x0 + colW;
+              const xm = x0 + colW * 0.5;
+
+              // Upward triangle (xm, y0) -> (x0, y1) -> (x1, y1)
+              const shadeUp = ((r + c) % 3 === 0) ? "rgba(255,255,255,0.16)" : "rgba(15,23,42,0.18)";
+              ctx.fillStyle = shadeUp;
               ctx.beginPath();
-              ctx.arc(px, py, 1.9, 0, Math.PI * 2);
+              ctx.moveTo(xm, y0);
+              ctx.lineTo(x0, y1);
+              ctx.lineTo(x1, y1);
+              ctx.closePath();
+              ctx.fill();
+              ctx.strokeStyle = "#cbd5e1";
+              ctx.lineWidth = 0.85;
+              ctx.stroke();
+
+              // Downward triangle (xm, y0) -> (x1, y1) -> (xm + colW, y0)
+              const shadeDn = ((r * 2 + c) % 3 === 0) ? "rgba(226,232,240,0.14)" : "rgba(30,41,59,0.22)";
+              ctx.fillStyle = shadeDn;
+              ctx.beginPath();
+              ctx.moveTo(xm, y0);
+              ctx.lineTo(x1, y1);
+              ctx.lineTo(xm + colW, y0);
+              ctx.closePath();
+              ctx.fill();
+              ctx.strokeStyle = "#94a3b8";
+              ctx.lineWidth = 0.85;
+              ctx.stroke();
+
+              // Beacon of Magic Holiday LED points at triangle vertices
+              const ledMod = (r + c + Math.floor(t / 26)) % 4;
+              const ledCol = ledMod === 0 ? "#ef4444" : ledMod === 1 ? "#22c55e" : ledMod === 2 ? "#fbbf24" : "#38bdf8";
+              ctx.fillStyle = ledCol;
+              ctx.beginPath();
+              ctx.arc(xm, y0, 1.85, 0, Math.PI * 2);
               ctx.fill();
             }
           }
           ctx.restore();
 
-          [w * 0.14, w * 0.86].forEach(tx => {
-            ctx.fillStyle = "#15803d";
-            ctx.beginPath();
-            ctx.moveTo(tx, base - 32);
-            ctx.lineTo(tx - 11, base);
-            ctx.lineTo(tx + 11, base);
-            ctx.closePath();
-            ctx.fill();
-          });
-
-          ctx.strokeStyle = "#475569";
-          ctx.lineWidth = 2.5;
+          // Crisp rim highlight on Spaceship Earth
+          ctx.strokeStyle = "rgba(226, 232, 240, 0.75)";
+          ctx.lineWidth = 1.5;
           ctx.beginPath();
-          ctx.moveTo(0, base - 8);
-          ctx.lineTo(w, base - 8);
+          ctx.arc(cx, sy, rad, 0, Math.PI * 2);
           ctx.stroke();
-          monoX += 1.25;
-          if (monoX > w + 75) monoX = -75;
-          ctx.fillStyle = "#f8fafc";
-          ctx.fillRect(monoX, base - 13, 60, 5);
-          ctx.fillStyle = "#b91c1c";
-          ctx.fillRect(monoX + 5, base - 11, 50, 1.8);
 
-          ctx.fillStyle = "#090d16";
+          // Elevated Monorail Beam
+          const railY = base - 10;
+          ctx.strokeStyle = "#64748b";
+          ctx.lineWidth = 3;
+          ctx.beginPath();
+          ctx.moveTo(0, railY);
+          ctx.lineTo(w, railY);
+          ctx.stroke();
+
+          // Sleek White-and-Red Walt Disney World Monorail with illuminated passenger windows
+          monoX += 1.35;
+          if (monoX > w + 95) monoX = -95;
+          ctx.save();
+          ctx.fillStyle = "#f8fafc";
+          ctx.beginPath();
+          ctx.moveTo(monoX + 8, railY - 8);
+          ctx.lineTo(monoX + 76, railY - 8);
+          ctx.quadraticCurveTo(monoX + 86, railY - 8, monoX + 88, railY - 1);
+          ctx.lineTo(monoX, railY - 1);
+          ctx.quadraticCurveTo(monoX + 2, railY - 8, monoX + 8, railY - 8);
+          ctx.closePath();
+          ctx.fill();
+
+          // Iconic Red Stripe
+          ctx.fillStyle = "#be123c";
+          ctx.fillRect(monoX + 6, railY - 4.2, 74, 2);
+
+          // Illuminated Passenger Windows
+          ctx.fillStyle = "#fde047";
+          for (let win = 0; win < 7; win++) {
+            ctx.fillRect(monoX + 12 + win * 9, railY - 6.8, 5.5, 2);
+          }
+          ctx.restore();
+
+          // Tiered Evergreen Christmas Trees with Gold Star Toppers & Twinkling Lights
+          drawFestiveTree(ctx, w * 0.11, base, 1.05, t, 0);
+          drawFestiveTree(ctx, w * 0.21, base, 0.85, t, 1.7);
+          drawFestiveTree(ctx, w * 0.79, base, 0.85, t, 3.1);
+          drawFestiveTree(ctx, w * 0.89, base, 1.05, t, 4.4);
+
+          // Ground Plaza
+          ctx.fillStyle = "#070b18";
           ctx.fillRect(0, base, w, h - base);
+          ctx.strokeStyle = "rgba(245, 158, 11, 0.45)";
+          ctx.lineWidth = 1.2;
+          ctx.beginPath();
+          ctx.moveTo(0, base);
+          ctx.lineTo(w, base);
+          ctx.stroke();
 
           stepParticles(ctx);
           rafId = requestAnimationFrame(loop);
@@ -1429,7 +1605,9 @@
       } catch (e) {}
     }
 
-    // Hogwarts Castle & Black Lake Fireworks + 20s House Cup Game
+    // -------------------------------------------------------------------------
+    // HOGWARTS CASTLE & BLACK LAKE CANVAS (MOONLIT RIM LIGHT + STAINED GLASS)
+    // -------------------------------------------------------------------------
     let cupActive = false;
     let cupScore = 0;
     let cupTime = 20.0;
@@ -1439,7 +1617,7 @@
     function initPotterCanvas() {
       try {
         stopCanvas();
-        const canvas = document.getElementById("hogwarts-fw-canvas");
+        const canvas = document.getElementById("hogwarts-canvas");
         if (!canvas) return;
         const ctx = canvas.getContext("2d");
         const dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -1451,7 +1629,7 @@
 
         let t = 0;
         const housePals = {
-          Gryffindor: ["#b91c1c", "#f59e0b", "#fef08a"],
+          Gryffindor: ["#be123c", "#f59e0b", "#fef08a"],
           Slytherin: ["#15803d", "#cbd5e1", "#86efac"],
           Ravenclaw: ["#2563eb", "#d97706", "#93c5fd"],
           Hufflepuff: ["#eab308", "#1e293b", "#fef08a"],
@@ -1487,78 +1665,201 @@
           save();
         };
 
-        launchShell(w * 0.5, 86, w, h, housePals.Snitch, "snitch");
+        launchShell(w * 0.5, 82, w, h, housePals.Snitch, "snitch");
 
         function loop() {
           if (state.tab !== "potter") return;
           t++;
           const lakeTop = h - 76;
 
+          // Atmospheric twilight-to-midnight sky gradient + warm golden horizon haze
           const sky = ctx.createLinearGradient(0, 0, 0, lakeTop);
-          sky.addColorStop(0, "#050414");
-          sky.addColorStop(0.55, "#1e1b4b");
-          sky.addColorStop(1, "#311042");
+          sky.addColorStop(0, "#0b1128");
+          sky.addColorStop(0.55, "#2b245c");
+          sky.addColorStop(1, "#43326b");
           ctx.fillStyle = sky;
           ctx.fillRect(0, 0, w, lakeTop);
 
-          ctx.fillStyle = "rgba(254, 249, 195, 0.9)";
-          ctx.beginPath();
-          ctx.arc(w * 0.82, 46, 15, 0, Math.PI * 2);
-          ctx.fill();
-
+          // Warm golden horizon glow behind Hogwarts silhouette
           const cx = w * 0.5;
-          ctx.fillStyle = "#0f172a";
+          const halo = ctx.createRadialGradient(cx, lakeTop - 52, 12, cx, lakeTop - 52, 155);
+          halo.addColorStop(0, "rgba(251, 191, 36, 0.34)");
+          halo.addColorStop(0.55, "rgba(125, 211, 252, 0.14)");
+          halo.addColorStop(1, "rgba(67, 50, 107, 0)");
+          ctx.fillStyle = halo;
+          ctx.fillRect(0, 0, w, lakeTop);
+
+          // Twinkling stars
+          for (let s = 0; s < 32; s++) {
+            const sx = ((s * 67 + 19) % 100) * 0.01 * w;
+            const sy = ((s * 37 + 11) % 52) * 0.01 * lakeTop;
+            ctx.fillStyle = `rgba(254, 249, 195, ${0.35 + 0.6 * Math.abs(Math.sin(t * 0.035 + s))})`;
+            ctx.fillRect(sx, sy, 1.8, 1.8);
+          }
+
+          // Glowing Full Moon with soft halo
+          const moonX = w * 0.82;
+          const moonY = 44;
+          const moonGlow = ctx.createRadialGradient(moonX, moonY, 8, moonX, moonY, 34);
+          moonGlow.addColorStop(0, "rgba(254, 249, 195, 0.95)");
+          moonGlow.addColorStop(0.45, "rgba(253, 230, 138, 0.35)");
+          moonGlow.addColorStop(1, "rgba(253, 230, 138, 0)");
+          ctx.fillStyle = moonGlow;
           ctx.beginPath();
-          ctx.moveTo(cx - 116, lakeTop);
-          ctx.lineTo(cx - 88, lakeTop - 32);
-          ctx.lineTo(cx + 88, lakeTop - 32);
-          ctx.lineTo(cx + 116, lakeTop);
-          ctx.closePath();
+          ctx.arc(moonX, moonY, 34, 0, Math.PI * 2);
           ctx.fill();
 
-          ctx.fillStyle = "#1e1b4b";
-          ctx.fillRect(cx - 15, lakeTop - 124, 30, 92);
+          ctx.fillStyle = "#fef9c3";
           ctx.beginPath();
-          ctx.moveTo(cx - 19, lakeTop - 124); ctx.lineTo(cx, lakeTop - 154); ctx.lineTo(cx + 19, lakeTop - 124);
-          ctx.closePath();
+          ctx.arc(moonX, moonY, 15, 0, Math.PI * 2);
           ctx.fill();
 
-          ctx.fillRect(cx - 56, lakeTop - 94, 24, 62);
+          // Rocky Crag Base overlooking the Black Lake
+          ctx.fillStyle = "#141a33";
+          ctx.strokeStyle = "#7dd3fc";
+          ctx.lineWidth = 1.2;
           ctx.beginPath();
-          ctx.moveTo(cx - 60, lakeTop - 94); ctx.lineTo(cx - 44, lakeTop - 120); ctx.lineTo(cx - 28, lakeTop - 94);
+          ctx.moveTo(cx - 134, lakeTop);
+          ctx.lineTo(cx - 108, lakeTop - 22);
+          ctx.lineTo(cx - 86, lakeTop - 34);
+          ctx.lineTo(cx + 88, lakeTop - 34);
+          ctx.lineTo(cx + 114, lakeTop - 20);
+          ctx.lineTo(cx + 136, lakeTop);
           ctx.closePath();
           ctx.fill();
+          ctx.stroke();
 
-          ctx.fillRect(cx + 32, lakeTop - 90, 24, 58);
-          ctx.beginPath();
-          ctx.moveTo(cx + 28, lakeTop - 90); ctx.lineTo(cx + 44, lakeTop - 116); ctx.lineTo(cx + 60, lakeTop - 90);
-          ctx.closePath();
-          ctx.fill();
+          // Helper for 2-tone lit/shadow Hogwarts tower with crisp moonlit rim edge
+          const drawTower = (x, baseY, width, height, spireH) => {
+            const half = width * 0.5;
+            // Lit left stone face
+            ctx.fillStyle = "#263058";
+            ctx.fillRect(x - width * 0.5, baseY - height, width * 0.55, height);
+            // Shadow right stone face
+            ctx.fillStyle = "#18203f";
+            ctx.fillRect(x + width * 0.05, baseY - height, width * 0.45, height);
+            // Crisp moonlit rim outline
+            ctx.strokeStyle = "#7dd3fc";
+            ctx.lineWidth = 1.2;
+            ctx.strokeRect(x - width * 0.5, baseY - height, width, height);
 
-          ctx.fillRect(cx - 34, lakeTop - 70, 68, 38);
+            // Conical pointed roof
+            ctx.fillStyle = "#263058";
+            ctx.beginPath();
+            ctx.moveTo(x - half - 4, baseY - height);
+            ctx.lineTo(x, baseY - height - spireH);
+            ctx.lineTo(x + half + 4, baseY - height);
+            ctx.closePath();
+            ctx.fill();
+            ctx.strokeStyle = "#cbd5e1";
+            ctx.lineWidth = 1.3;
+            ctx.stroke();
+          };
 
-          ctx.fillStyle = "#f59e0b";
-          [[cx - 4, lakeTop - 108], [cx - 4, lakeTop - 88], [cx - 48, lakeTop - 76], [cx + 42, lakeTop - 72], [cx - 18, lakeTop - 54], [cx + 12, lakeTop - 54]].forEach(([wx, wy]) => {
-            ctx.fillRect(wx, wy, 5, 8);
+          const cliffY = lakeTop - 34;
+
+          // Viaduct Bridge Arches (Left Wing)
+          ctx.fillStyle = "#263058";
+          ctx.fillRect(cx - 104, cliffY - 26, 46, 26);
+          ctx.strokeStyle = "#7dd3fc";
+          ctx.lineWidth = 1.1;
+          ctx.strokeRect(cx - 104, cliffY - 26, 46, 26);
+          ctx.fillStyle = "#0b1128";
+          [-95, -83, -71].forEach(ax => {
+            ctx.beginPath();
+            ctx.arc(ax, cliffY - 7, 4, Math.PI, 0);
+            ctx.lineTo(ax + 4, cliffY);
+            ctx.lineTo(ax - 4, cliffY);
+            ctx.closePath();
+            ctx.fill();
           });
 
+          // Bell Towers & Astronomy Tower & Grand Staircase Tower
+          drawTower(cx - 56, cliffY, 24, 68, 30); // Left Bell Tower
+          drawTower(cx - 24, cliffY, 32, 98, 42); // Grand Staircase Tower
+          drawTower(cx + 12, cliffY, 22, 114, 46); // Tallest Astronomy Tower
+
+          // Great Hall with pitched roof & outer battlements (Right Wing)
+          ctx.fillStyle = "#263058";
+          ctx.fillRect(cx + 24, cliffY - 52, 68, 52);
+          ctx.strokeStyle = "#7dd3fc";
+          ctx.lineWidth = 1.2;
+          ctx.strokeRect(cx + 24, cliffY - 52, 68, 52);
+
+          // Great Hall Pitched Roof
+          ctx.fillStyle = "#18203f";
+          ctx.beginPath();
+          ctx.moveTo(cx + 21, cliffY - 52);
+          ctx.lineTo(cx + 58, cliffY - 74);
+          ctx.lineTo(cx + 95, cliffY - 52);
+          ctx.closePath();
+          ctx.fill();
+          ctx.strokeStyle = "#cbd5e1";
+          ctx.lineWidth = 1.3;
+          ctx.stroke();
+
+          // Outer Battlements Turret
+          drawTower(cx + 94, cliffY, 18, 44, 22);
+
+          // Warm Glowing Amber/Gold Windows & Tall Gothic Stained-Glass Great Hall Windows
+          ctx.save();
+          ctx.fillStyle = "#fbbf24";
+          ctx.shadowColor = "#fbbf24";
+          ctx.shadowBlur = 7;
+
+          // Tall Gothic Stained-Glass Windows on the Great Hall
+          [cx + 34, cx + 48, cx + 62, cx + 76].forEach(gx => {
+            ctx.beginPath();
+            ctx.arc(gx, cliffY - 34, 3.5, Math.PI, 0);
+            ctx.lineTo(gx + 3.5, cliffY - 12);
+            ctx.lineTo(gx - 3.5, cliffY - 12);
+            ctx.closePath();
+            ctx.fill();
+          });
+
+          // Tower & Turret Windows
+          const towerWins = [
+            [cx - 58, cliffY - 54], [cx - 58, cliffY - 36], [cx - 58, cliffY - 18],
+            [cx - 28, cliffY - 84], [cx - 20, cliffY - 84],
+            [cx - 28, cliffY - 64], [cx - 20, cliffY - 64],
+            [cx - 28, cliffY - 44], [cx - 20, cliffY - 44],
+            [cx - 24, cliffY - 22],
+            [cx + 10, cliffY - 98], [cx + 10, cliffY - 78], [cx + 10, cliffY - 58],
+            [cx + 92, cliffY - 32], [cx + 92, cliffY - 16]
+          ];
+          towerWins.forEach(([wx, wy]) => {
+            ctx.fillRect(wx, wy, 4.5, 7.5);
+          });
+          ctx.restore();
+
+          // Black Lake Water + Shimmering Golden Water Reflections
           const lake = ctx.createLinearGradient(0, lakeTop, 0, h);
-          lake.addColorStop(0, "#090d16");
-          lake.addColorStop(1, "#020617");
+          lake.addColorStop(0, "#0b132b");
+          lake.addColorStop(1, "#050814");
           ctx.fillStyle = lake;
           ctx.fillRect(0, lakeTop, w, h - lakeTop);
-          ctx.strokeStyle = "rgba(245, 158, 11, 0.35)";
+
+          ctx.strokeStyle = "rgba(125, 211, 252, 0.45)";
+          ctx.lineWidth = 1.2;
           ctx.beginPath();
           ctx.moveTo(0, lakeTop);
           ctx.lineTo(w, lakeTop);
           ctx.stroke();
 
-          for (let r = 0; r < 5; r++) {
-            const rw = 36 + Math.sin(t * 0.05 + r) * 14;
-            ctx.fillStyle = "rgba(245, 158, 11, 0.16)";
-            ctx.fillRect(cx - rw * 0.5, lakeTop + 11 + r * 12, rw, 2);
+          // Rippling golden castle window reflections & moon reflection across the Black Lake
+          for (let r = 0; r < 6; r++) {
+            const rw = 54 + Math.sin(t * 0.055 + r * 1.1) * 20;
+            const rx = cx + Math.cos(t * 0.04 + r) * 6;
+            ctx.fillStyle = `rgba(251, 191, 36, ${0.28 - r * 0.035})`;
+            ctx.fillRect(rx - rw * 0.5, lakeTop + 9 + r * 11, rw, 2.4);
+
+            // Moon shimmer on right side of lake
+            const mw = 18 + Math.sin(t * 0.06 + r) * 7;
+            ctx.fillStyle = `rgba(254, 249, 195, ${0.24 - r * 0.03})`;
+            ctx.fillRect(moonX - mw * 0.5, lakeTop + 8 + r * 11, mw, 2);
           }
 
+          // Flying Golden Snitch target during 20s House Cup Game
           if (cupActive) {
             const sx = cupSnitch.x * w;
             const sy = cupSnitch.y * h;
@@ -1741,7 +2042,6 @@
       const visiblePins = state.mapCat === "ALL" ? park.pins : park.pins.filter(p => p.type === state.mapCat);
       const activePin = visiblePins.find(p => p.id === state.selectedPin) || visiblePins[0] || park.pins[0];
 
-      // Real native HTML <button> overlays positioned via exact percentage coordinates over the 600x440 SVG
       const htmlPinButtons = visiblePins.map(p => {
         const isSel = activePin.id === p.id;
         const leftPct = ((p.x / 600) * 100).toFixed(2);
@@ -1782,7 +2082,7 @@
           </div>
 
           <div class="map-legend">
-            <span><i class="legend-dot" style="background:#b91c1c;"></i>Must-Do Ride</span>
+            <span><i class="legend-dot" style="background:#be123c;"></i>Must-Do Ride</span>
             <span><i class="legend-dot" style="background:#0284c7;"></i>Optional Bonus (*)</span>
             <span><i class="legend-dot" style="background:#15803d;"></i>Snack / Meal</span>
             <span><i class="legend-dot" style="background:#d97706;"></i>Photo / Show</span>
@@ -1801,7 +2101,7 @@
           </div>
           <div style="font-size:14.5px; font-weight:900; color:#ffffff;">${activePin.title}</div>
           <p style="margin:5px 0 8px; font-size:12px; color:#e2e8f0; line-height:1.45;">${activePin.tip}</p>
-          <div style="padding:8px 10px; border-radius:11px; background:rgba(9,13,22,0.8); border:1px solid rgba(56,189,248,0.38); font-size:11.5px; color:#bae6fd;">
+          <div style="padding:8px 10px; border-radius:11px; background:rgba(7,11,24,0.84); border:1px solid rgba(56,189,248,0.38); font-size:11.5px; color:#bae6fd;">
             <strong>🚻 Nearest Restroom:</strong> ${activePin.restroom}
           </div>
         </div>
@@ -1820,7 +2120,7 @@
         return `
           <div class="card ${s.hot ? "card-festive" : ""}" style="display:flex; align-items:center; justify-content:space-between; gap:10px;">
             <div style="display:flex; align-items:center; gap:10px; min-width:0;">
-              <div style="position:relative; width:44px; height:44px; border-radius:13px; background:#090d16; border:1px solid rgba(245,158,11,0.45); display:flex; align-items:center; justify-content:center; font-size:21px; flex-shrink:0;">
+              <div style="position:relative; width:44px; height:44px; border-radius:13px; background:#070b18; border:1px solid rgba(245,158,11,0.45); display:flex; align-items:center; justify-content:center; font-size:21px; flex-shrink:0;">
                 ${s.emoji}
                 <span style="position:absolute; top:-5px; right:-5px; background:#1e293b; border-radius:999px; padding:2px; border:1px solid #f59e0b;">${badgeIcon}</span>
               </div>
@@ -1862,14 +2162,14 @@
             <div style="font-size:15px; font-weight:900; color:#ffffff; margin-top:2px;">Spaceship Earth Fireworks</div>
             <div style="font-size:11px; color:#fde68a;">Tap anywhere on the night sky to launch fireworks!</div>
           </div>
-          <div style="background:#090d16; border:1px solid rgba(245,158,11,0.45); border-radius:13px; padding:6px 11px; text-align:center;">
+          <div style="background:#070b18; border:1px solid rgba(245,158,11,0.45); border-radius:13px; padding:6px 11px; text-align:center;">
             <div style="font-size:9px; font-weight:800; color:#86efac;">LAUNCHED</div>
             <div id="fw-count" style="font-size:17px; font-weight:900; color:#fde68a;">${state.fw.launched}</div>
           </div>
         </div>
 
         <div class="canvas-box">
-          <canvas id="epcot-fw-canvas"></canvas>
+          <canvas id="epcot-canvas"></canvas>
           <div class="canvas-overlay-hud">
             <span class="hud-tag">✨ Tap Sky to Launch</span>
             <span class="hud-tag">${state.fw.mickeyMode ? "🐭 Mickey Burst ON" : "🎆 Classic Starburst"}</span>
@@ -1937,7 +2237,7 @@
             <div style="font-size:15px; font-weight:900; color:#ffffff; margin-top:2px;">Hogwarts Castle &amp; Black Lake</div>
             <div style="font-size:11px; color:#fde68a;">Tap the sky to launch House, Patronus &amp; Golden Snitch bursts!</div>
           </div>
-          <div style="background:#090d16; border:1px solid rgba(245,158,11,0.45); border-radius:13px; padding:6px 11px; text-align:center;">
+          <div style="background:#070b18; border:1px solid rgba(245,158,11,0.45); border-radius:13px; padding:6px 11px; text-align:center;">
             <div style="font-size:9px; font-weight:800; color:#d8b4fe;">CASTS</div>
             <div id="potter-count" style="font-size:17px; font-weight:900; color:#fde68a;">${state.potter.launched}</div>
           </div>
@@ -1946,7 +2246,7 @@
         <div class="pill-strip">${houseBtns}</div>
 
         <div class="canvas-box">
-          <canvas id="hogwarts-fw-canvas"></canvas>
+          <canvas id="hogwarts-canvas"></canvas>
           <div class="canvas-overlay-hud">
             <span class="hud-tag">${cupActive ? "⚡ Tap the Flying Snitch!" : "🪄 Tap Sky to Cast"}</span>
             <span class="hud-tag" id="cup-time-val">${cupActive ? cupTime.toFixed(1) + "s" : "Spell: " + state.potter.house}</span>
@@ -1982,7 +2282,7 @@
               `).join("")}
             </div>
           </div>
-          <div style="margin-top:9px; padding:9px; border-radius:11px; background:#090d16; text-align:center; font-size:13px; font-weight:900; color:#fde68a;">
+          <div style="margin-top:9px; padding:9px; border-radius:11px; background:#070b18; text-align:center; font-size:13px; font-weight:900; color:#fde68a;">
             $${usd} USD = ${gal} Galleons • ${sic} Sickles • ${knu} Knuts
           </div>
         </div>
@@ -2003,11 +2303,11 @@
         const q = TRIVIA_LIST[state.games.qIdx % TRIVIA_LIST.length];
         const answered = state.games.picked !== null;
         const opts = q.opts.map((o, idx) => {
-          let bg = "#090d16";
+          let bg = "#070b18";
           let bdr = "rgba(245,158,11,0.35)";
           if (answered) {
             if (idx === q.ans) { bg = "rgba(21,128,61,0.55)"; bdr = "#4ade80"; }
-            else if (idx === state.games.picked) { bg = "rgba(185,28,28,0.55)"; bdr = "#f87171"; }
+            else if (idx === state.games.picked) { bg = "rgba(190,18,60,0.55)"; bdr = "#f87171"; }
           }
           return `
             <button type="button" data-act="triviaPick" data-val="${idx}"
@@ -2026,7 +2326,7 @@
             <div style="font-size:14px; font-weight:900; color:#ffffff; line-height:1.35;">${q.q}</div>
             ${opts}
             ${answered ? `
-              <div style="padding:9px; border-radius:11px; background:#090d16; font-size:11.5px; color:#fde68a;">${q.fact}</div>
+              <div style="padding:9px; border-radius:11px; background:#070b18; font-size:11.5px; color:#fde68a;">${q.fact}</div>
               <button type="button" class="btn-action" data-act="triviaNext">Next Trivia Question →</button>
             ` : ""}
           </div>
@@ -2040,11 +2340,11 @@
               Would You Rather #${(state.games.wyrIdx % WYR_LIST.length) + 1} of ${WYR_LIST.length}
             </div>
             <button type="button" data-act="wyrPick" data-val="A"
-              style="width:100%; text-align:left; padding:12px; border-radius:13px; background:${state.games.wyrPick === "A" ? "rgba(185,28,28,0.65)" : "#090d16"}; border:1.5px solid ${state.games.wyrPick === "A" ? "#fde68a" : "rgba(245,158,11,0.35)"}; color:#ffffff; font-size:13px; font-weight:800;">
+              style="width:100%; text-align:left; padding:12px; border-radius:13px; background:${state.games.wyrPick === "A" ? "rgba(190,18,60,0.65)" : "#070b18"}; border:1.5px solid ${state.games.wyrPick === "A" ? "#fde68a" : "rgba(245,158,11,0.35)"}; color:#ffffff; font-size:13px; font-weight:800;">
               🅰️ ${w.a}
             </button>
             <button type="button" data-act="wyrPick" data-val="B"
-              style="width:100%; text-align:left; padding:12px; border-radius:13px; background:${state.games.wyrPick === "B" ? "rgba(21,128,61,0.65)" : "#090d16"}; border:1.5px solid ${state.games.wyrPick === "B" ? "#fde68a" : "rgba(245,158,11,0.35)"}; color:#ffffff; font-size:13px; font-weight:800;">
+              style="width:100%; text-align:left; padding:12px; border-radius:13px; background:${state.games.wyrPick === "B" ? "rgba(21,128,61,0.65)" : "#070b18"}; border:1.5px solid ${state.games.wyrPick === "B" ? "#fde68a" : "rgba(245,158,11,0.35)"}; color:#ffffff; font-size:13px; font-weight:800;">
               🅱️ ${w.b}
             </button>
             <button type="button" class="btn-action" data-act="wyrNext">Next Debate →</button>
@@ -2061,7 +2361,7 @@
               "${item.clue}"
             </div>
             ${state.games.revealPrompt ? `
-              <div style="padding:11px; border-radius:12px; background:#090d16; border:1px solid #4ade80; font-size:13.5px; font-weight:900; color:#86efac;">
+              <div style="padding:11px; border-radius:12px; background:#070b18; border:1px solid #4ade80; font-size:13.5px; font-weight:900; color:#86efac;">
                 Answer: ${item.answer}
               </div>
             ` : `
@@ -2222,7 +2522,7 @@
           save();
           render();
         } else if (act === "fwFinale") {
-          const c = document.getElementById("epcot-fw-canvas");
+          const c = document.getElementById("epcot-canvas");
           const w = c ? c.clientWidth : 340;
           const h = 340;
           [[w * 0.25, 85, true, 0], [w * 0.75, 80, true, 160], [w * 0.5, 70, true, 320], [w * 0.35, 110, false, 480], [w * 0.65, 105, false, 620]].forEach(([x, y, m, delay]) => {
@@ -2250,7 +2550,7 @@
           save();
           render();
         } else if (act === "potterSnitchBurst") {
-          const c = document.getElementById("hogwarts-fw-canvas");
+          const c = document.getElementById("hogwarts-canvas");
           const w = c ? c.clientWidth : 340;
           launchShell(w * 0.5, 80, w, 340, ["#f59e0b", "#fef3c7", "#fbbf24"], "snitch");
           state.potter.launched++;
@@ -2258,10 +2558,10 @@
           if (el) el.textContent = state.potter.launched;
           save();
         } else if (act === "weasleyFinale") {
-          const c = document.getElementById("hogwarts-fw-canvas");
+          const c = document.getElementById("hogwarts-canvas");
           const w = c ? c.clientWidth : 340;
           const h = 340;
-          [[w * 0.22, 80, ["#b91c1c", "#f59e0b"], "star", 0], [w * 0.78, 75, ["#15803d", "#cbd5e1"], "star", 160], [w * 0.5, 70, ["#f59e0b", "#fef3c7"], "snitch", 320], [w * 0.36, 100, ["#2563eb", "#d97706"], "star", 480], [w * 0.64, 95, ["#eab308", "#fef08a"], "snitch", 620]].forEach(([x, y, cols, shp, delay]) => {
+          [[w * 0.22, 80, ["#be123c", "#f59e0b"], "star", 0], [w * 0.78, 75, ["#15803d", "#cbd5e1"], "star", 160], [w * 0.5, 70, ["#f59e0b", "#fef3c7"], "snitch", 320], [w * 0.36, 100, ["#2563eb", "#d97706"], "star", 480], [w * 0.64, 95, ["#eab308", "#fef08a"], "snitch", 620]].forEach(([x, y, cols, shp, delay]) => {
             setTimeout(() => {
               if (state.tab === "potter") {
                 launchShell(x, y, w, h, cols, shp);
