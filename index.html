@@ -20,6 +20,8 @@
       padding: 0;
       width: 100%;
       height: 100%;
+      min-height: 100vh;
+      min-height: -webkit-fill-available;
       background: #090e20;
       color: #f8fafc;
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -133,14 +135,32 @@
       flex-direction: column;
       gap: 11px;
     }
+    #app-scroll > * {
+      flex-shrink: 0;
+    }
+    .day-filter-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      flex-shrink: 0;
+    }
+    .day-filter-grid .chip-btn {
+      min-height: 40px;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8px 6px;
+      text-align: center;
+    }
     #bottom-nav {
       position: relative;
-      z-index: 50;
+      z-index: 60;
       flex-shrink: 0;
       display: grid;
       grid-template-columns: repeat(8, 1fr);
       gap: 2px;
-      padding: 6px 4px max(10px, env(safe-area-inset-bottom)) 4px;
+      padding: 8px 4px calc(18px + env(safe-area-inset-bottom, 16px)) 4px;
       background: #090e20;
       border-top: 1px solid rgba(245, 158, 11, 0.35);
     }
@@ -892,7 +912,7 @@
           "<div style=\"font-size:14.5px; font-weight:900; color:#ffffff; margin-top:2px;\">Guardians of the Galaxy: Cosmic Rewind</div>" +
           "<div style=\"font-size:12px; font-weight:800; color:#fde68a; margin-top:2px;\">Sunday, Dec 27 • 2:05 PM – 3:05 PM (6 Guests)</div>" +
         "</div>" +
-        "<div class=\"chip-row\">" + chips + "</div>" +
+        "<div class=\"day-filter-grid\">" + chips + "</div>" +
         "<div style=\"text-align:center; font-size:11px; font-weight:700; color:#94a3b8;\">Tap any schedule card for step-by-step details • Tap circle to check off</div>" +
         cards;
     }
